@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html class='v2' dir='ltr' lang='en'>
+<head>
+<link href='https://www.blogger.com/static/v1/widgets/2872013778-css_bundle_v2.css' rel='stylesheet' type='text/css'/>
+<meta content='width=1100' name='viewport'/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<meta content='blogger' name='generator'/>
+<link href='https://nocomputerbutphone.blogspot.com/favicon.ico' rel='icon' type='image/x-icon'/>
+<link href='https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html' rel='canonical'/>
+<link rel="alternate" type="application/atom+xml" title="Phones, Networks, And The Red Pill - Atom" href="https://nocomputerbutphone.blogspot.com/feeds/posts/default" />
+<link rel="alternate" type="application/rss+xml" title="Phones, Networks, And The Red Pill - RSS" href="https://nocomputerbutphone.blogspot.com/feeds/posts/default?alt=rss" />
+<link rel="service.post" type="application/atom+xml" title="Phones, Networks, And The Red Pill - Atom" href="https://www.blogger.com/feeds/2280375022478929221/posts/default" />
+
+<link rel="alternate" type="application/atom+xml" title="Phones, Networks, And The Red Pill - Atom" href="https://nocomputerbutphone.blogspot.com/feeds/2066613901053180032/comments/default" />
+<link href='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/w991-h570/PXL_20260730_215316211~3.jpg' rel='image_src'/>
+<meta content='https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html' property='og:url'/>
+<meta content='Converged AIoT Developer Kit' property='og:title'/>
+<meta content='In my AIoT research, I put a utility drone motor and a racing drone motor onto a helicopter just to see what would happen. It entered a vert...' property='og:description'/>
+<meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/w1200-h630-p-k-no-nu/PXL_20260730_215316211~3.jpg' property='og:image'/>
+<title>Phones, Networks, And The Red Pill: Converged AIoT Developer Kit</title>
+<style id='page-skin-1' type='text/css'>
+/*
+-----------------------------------------------
+Blogger Template Style
+Name:     Simple
+Designer: Blogger
+URL:      www.blogger.com
+----------------------------------------------- */
+/* Content
+----------------------------------------------- */
+body {
+font: normal normal 14px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #222222;
+background: #66bbdd none repeat scroll top left;
+padding: 0 40px 40px 40px;
+}
+html body .region-inner {
+min-width: 0;
+max-width: 100%;
+width: auto;
+}
+h2 {
+font-size: 22px;
+}
+a:link {
+text-decoration:none;
+color: #2288bb;
+}
+a:visited {
+text-decoration:none;
+color: #888888;
+}
+a:hover {
+text-decoration:underline;
+color: #33aaff;
+}
+.body-fauxcolumn-outer .fauxcolumn-inner {
+background: transparent url(https://resources.blogblog.com/blogblog/data/1kt/simple/body_gradient_tile_light.png) repeat scroll top left;
+_background-image: none;
+}
+.body-fauxcolumn-outer .cap-top {
+position: absolute;
+z-index: 1;
+height: 400px;
+width: 100%;
+}
+.body-fauxcolumn-outer .cap-top .cap-left {
+width: 100%;
+background: transparent url(https://resources.blogblog.com/blogblog/data/1kt/simple/gradients_light.png) repeat-x scroll top left;
+_background-image: none;
+}
+.content-outer {
+-moz-box-shadow: 0 0 40px rgba(0, 0, 0, .15);
+-webkit-box-shadow: 0 0 5px rgba(0, 0, 0, .15);
+-goog-ms-box-shadow: 0 0 10px #333333;
+box-shadow: 0 0 40px rgba(0, 0, 0, .15);
+margin-bottom: 1px;
+}
+.content-inner {
+padding: 10px 10px;
+}
+.content-inner {
+background-color: #ffffff;
+}
+/* Header
+----------------------------------------------- */
+.header-outer {
+background: transparent none repeat-x scroll 0 -400px;
+_background-image: none;
+}
+.Header h1 {
+font: normal normal 60px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #3399bb;
+text-shadow: -1px -1px 1px rgba(0, 0, 0, .2);
+}
+.Header h1 a {
+color: #3399bb;
+}
+.Header .description {
+font-size: 140%;
+color: #777777;
+}
+.header-inner .Header .titlewrapper {
+padding: 22px 30px;
+}
+.header-inner .Header .descriptionwrapper {
+padding: 0 30px;
+}
+/* Tabs
+----------------------------------------------- */
+.tabs-inner .section:first-child {
+border-top: 1px solid #eeeeee;
+}
+.tabs-inner .section:first-child ul {
+margin-top: -1px;
+border-top: 1px solid #eeeeee;
+border-left: 0 solid #eeeeee;
+border-right: 0 solid #eeeeee;
+}
+.tabs-inner .widget ul {
+background: #f5f5f5 url(https://resources.blogblog.com/blogblog/data/1kt/simple/gradients_light.png) repeat-x scroll 0 -800px;
+_background-image: none;
+border-bottom: 1px solid #eeeeee;
+margin-top: 0;
+margin-left: -30px;
+margin-right: -30px;
+}
+.tabs-inner .widget li a {
+display: inline-block;
+padding: .6em 1em;
+font: normal normal 14px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #999999;
+border-left: 1px solid #ffffff;
+border-right: 1px solid #eeeeee;
+}
+.tabs-inner .widget li:first-child a {
+border-left: none;
+}
+.tabs-inner .widget li.selected a, .tabs-inner .widget li a:hover {
+color: #000000;
+background-color: #eeeeee;
+text-decoration: none;
+}
+/* Columns
+----------------------------------------------- */
+.main-outer {
+border-top: 0 solid #eeeeee;
+}
+.fauxcolumn-left-outer .fauxcolumn-inner {
+border-right: 1px solid #eeeeee;
+}
+.fauxcolumn-right-outer .fauxcolumn-inner {
+border-left: 1px solid #eeeeee;
+}
+/* Headings
+----------------------------------------------- */
+div.widget > h2,
+div.widget h2.title {
+margin: 0 0 1em 0;
+font: normal bold 11px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #000000;
+}
+/* Widgets
+----------------------------------------------- */
+.widget .zippy {
+color: #999999;
+text-shadow: 2px 2px 1px rgba(0, 0, 0, .1);
+}
+.widget .popular-posts ul {
+list-style: none;
+}
+/* Posts
+----------------------------------------------- */
+h2.date-header {
+font: normal bold 11px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+}
+.date-header span {
+background-color: transparent;
+color: #222222;
+padding: inherit;
+letter-spacing: inherit;
+margin: inherit;
+}
+.main-inner {
+padding-top: 30px;
+padding-bottom: 30px;
+}
+.main-inner .column-center-inner {
+padding: 0 15px;
+}
+.main-inner .column-center-inner .section {
+margin: 0 15px;
+}
+.post {
+margin: 0 0 25px 0;
+}
+h3.post-title, .comments h4 {
+font: normal normal 22px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+margin: .75em 0 0;
+}
+.post-body {
+font-size: 110%;
+line-height: 1.4;
+position: relative;
+}
+.post-body img, .post-body .tr-caption-container, .Profile img, .Image img,
+.BlogList .item-thumbnail img {
+padding: 2px;
+background: #ffffff;
+border: 1px solid #eeeeee;
+-moz-box-shadow: 1px 1px 5px rgba(0, 0, 0, .1);
+-webkit-box-shadow: 1px 1px 5px rgba(0, 0, 0, .1);
+box-shadow: 1px 1px 5px rgba(0, 0, 0, .1);
+}
+.post-body img, .post-body .tr-caption-container {
+padding: 5px;
+}
+.post-body .tr-caption-container {
+color: #222222;
+}
+.post-body .tr-caption-container img {
+padding: 0;
+background: transparent;
+border: none;
+-moz-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+-webkit-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+}
+.post-header {
+margin: 0 0 1.5em;
+line-height: 1.6;
+font-size: 90%;
+}
+.post-footer {
+margin: 20px -2px 0;
+padding: 5px 10px;
+color: #666666;
+background-color: #f9f9f9;
+border-bottom: 1px solid #eeeeee;
+line-height: 1.6;
+font-size: 90%;
+}
+#comments .comment-author {
+padding-top: 1.5em;
+border-top: 1px solid #eeeeee;
+background-position: 0 1.5em;
+}
+#comments .comment-author:first-child {
+padding-top: 0;
+border-top: none;
+}
+.avatar-image-container {
+margin: .2em 0 0;
+}
+#comments .avatar-image-container img {
+border: 1px solid #eeeeee;
+}
+/* Comments
+----------------------------------------------- */
+.comments .comments-content .icon.blog-author {
+background-repeat: no-repeat;
+background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEgAACxIB0t1+/AAAAAd0SU1FB9sLFwMeCjjhcOMAAAD+SURBVDjLtZSvTgNBEIe/WRRnm3U8RC1neQdsm1zSBIU9VVF1FkUguQQsD9ITmD7ECZIJSE4OZo9stoVjC/zc7ky+zH9hXwVwDpTAWWLrgS3QAe8AZgaAJI5zYAmc8r0G4AHYHQKVwII8PZrZFsBFkeRCABYiMh9BRUhnSkPTNCtVXYXURi1FpBDgArj8QU1eVXUzfnjv7yP7kwu1mYrkWlU33vs1QNu2qU8pwN0UpKoqokjWwCztrMuBhEhmh8bD5UDqur75asbcX0BGUB9/HAMB+r32hznJgXy2v0sGLBcyAJ1EK3LFcbo1s91JeLwAbwGYu7TP/3ZGfnXYPgAVNngtqatUNgAAAABJRU5ErkJggg==);
+}
+.comments .comments-content .loadmore a {
+border-top: 1px solid #999999;
+border-bottom: 1px solid #999999;
+}
+.comments .comment-thread.inline-thread {
+background-color: #f9f9f9;
+}
+.comments .continue {
+border-top: 2px solid #999999;
+}
+/* Accents
+---------------------------------------------- */
+.section-columns td.columns-cell {
+border-left: 1px solid #eeeeee;
+}
+.blog-pager {
+background: transparent none no-repeat scroll top center;
+}
+.blog-pager-older-link, .home-link,
+.blog-pager-newer-link {
+background-color: #ffffff;
+padding: 5px;
+}
+.footer-outer {
+border-top: 0 dashed #bbbbbb;
+}
+/* Mobile
+----------------------------------------------- */
+body.mobile  {
+background-size: auto;
+}
+.mobile .body-fauxcolumn-outer {
+background: transparent none repeat scroll top left;
+}
+.mobile .body-fauxcolumn-outer .cap-top {
+background-size: 100% auto;
+}
+.mobile .content-outer {
+-webkit-box-shadow: 0 0 3px rgba(0, 0, 0, .15);
+box-shadow: 0 0 3px rgba(0, 0, 0, .15);
+}
+.mobile .tabs-inner .widget ul {
+margin-left: 0;
+margin-right: 0;
+}
+.mobile .post {
+margin: 0;
+}
+.mobile .main-inner .column-center-inner .section {
+margin: 0;
+}
+.mobile .date-header span {
+padding: 0.1em 10px;
+margin: 0 -10px;
+}
+.mobile h3.post-title {
+margin: 0;
+}
+.mobile .blog-pager {
+background: transparent none no-repeat scroll top center;
+}
+.mobile .footer-outer {
+border-top: none;
+}
+.mobile .main-inner, .mobile .footer-inner {
+background-color: #ffffff;
+}
+.mobile-index-contents {
+color: #222222;
+}
+.mobile-link-button {
+background-color: #2288bb;
+}
+.mobile-link-button a:link, .mobile-link-button a:visited {
+color: #ffffff;
+}
+.mobile .tabs-inner .section:first-child {
+border-top: none;
+}
+.mobile .tabs-inner .PageList .widget-content {
+background-color: #eeeeee;
+color: #000000;
+border-top: 1px solid #eeeeee;
+border-bottom: 1px solid #eeeeee;
+}
+.mobile .tabs-inner .PageList .widget-content .pagelist-arrow {
+border-left: 1px solid #eeeeee;
+}
+
+</style>
+<style id='template-skin-1' type='text/css'>
+body {
+min-width: 1080px;
+}
+.content-outer, .content-fauxcolumn-outer, .region-inner {
+min-width: 1080px;
+max-width: 1080px;
+_width: 1080px;
+}
+.main-inner .columns {
+padding-left: 0px;
+padding-right: 0px;
+}
+.main-inner .fauxcolumn-center-outer {
+left: 0px;
+right: 0px;
+/* IE6 does not respect left and right together */
+_width: expression(this.parentNode.offsetWidth -
+parseInt("0px") -
+parseInt("0px") + 'px');
+}
+.main-inner .fauxcolumn-left-outer {
+width: 0px;
+}
+.main-inner .fauxcolumn-right-outer {
+width: 0px;
+}
+.main-inner .column-left-outer {
+width: 0px;
+right: 100%;
+margin-left: -0px;
+}
+.main-inner .column-right-outer {
+width: 0px;
+margin-right: -0px;
+}
+#layout {
+min-width: 0;
+}
+#layout .content-outer {
+min-width: 0;
+width: 800px;
+}
+#layout .region-inner {
+min-width: 0;
+width: auto;
+}
+body#layout div.add_widget {
+padding: 8px;
+}
+body#layout div.add_widget a {
+margin-left: 32px;
+}
+</style>
+<link href='https://www.blogger.com/dyncss/2280375022478929221/authorization.css?zx=6823ce53-cde6-4cff-9964-31dd64e26f57' media='none' onload='if(media!=&#39;all&#39;)media=&#39;all&#39;' rel='stylesheet'/><noscript><link href='https://www.blogger.com/dyncss/2280375022478929221/authorization.css?zx=6823ce53-cde6-4cff-9964-31dd64e26f57' rel='stylesheet'/></noscript>
+<meta name='google-adsense-platform-account' content='ca-host-pub-1556223355139109'/>
+<meta name='google-adsense-platform-domain' content='blogspot.com'/>
+
+</head>
+<body class='loading variant-pale'>
+<div class='navbar section' id='navbar' name='Navbar'><div class='widget Navbar' data-version='1' id='Navbar1'><script type="text/javascript">
+    function setAttributeOnload(object, attribute, val) {
+      if(window.addEventListener) {
+        window.addEventListener('load',
+          function(){ object[attribute] = val; }, false);
+      } else {
+        window.attachEvent('onload', function(){ object[attribute] = val; });
+      }
+    }
+  </script>
+<div id="navbar-iframe-container"></div>
+<script type="text/javascript" src="https://apis.google.com/js/platform.js"></script>
+<script type="text/javascript">
+      gapi.load("gapi.iframes:gapi.iframes.style.bubble", function() {
+        if (gapi.iframes && gapi.iframes.getContext) {
+          gapi.iframes.getContext().openChild({
+              url: 'https://www.blogger.com/navbar/2280375022478929221?po\x3d2066613901053180032\x26origin\x3dhttps://nocomputerbutphone.blogspot.com',
+              where: document.getElementById("navbar-iframe-container"),
+              id: "navbar-iframe"
+          });
+        }
+      });
+    </script><script type="text/javascript">
+(function() {
+var script = document.createElement('script');
+script.type = 'text/javascript';
+script.src = '//pagead2.googlesyndication.com/pagead/js/google_top_exp.js';
+var head = document.getElementsByTagName('head')[0];
+if (head) {
+head.appendChild(script);
+}})();
+</script>
+</div></div>
+<div class='body-fauxcolumns'>
+<div class='fauxcolumn-outer body-fauxcolumn-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</div>
+<div class='content'>
+<div class='content-fauxcolumns'>
+<div class='fauxcolumn-outer content-fauxcolumn-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</div>
+<div class='content-outer'>
+<div class='content-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left content-fauxborder-left'>
+<div class='fauxborder-right content-fauxborder-right'></div>
+<div class='content-inner'>
+<header>
+<div class='header-outer'>
+<div class='header-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left header-fauxborder-left'>
+<div class='fauxborder-right header-fauxborder-right'></div>
+<div class='region-inner header-inner'>
+<div class='header section' id='header' name='Header'><div class='widget Header' data-version='1' id='Header1'>
+<div id='header-inner'>
+<div class='titlewrapper'>
+<h1 class='title'>
+<a href='https://nocomputerbutphone.blogspot.com/'>
+Phones, Networks, And The Red Pill
+</a>
+</h1>
+</div>
+<div class='descriptionwrapper'>
+<p class='description'><span>
+</span></p>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<div class='header-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</header>
+<div class='tabs-outer'>
+<div class='tabs-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left tabs-fauxborder-left'>
+<div class='fauxborder-right tabs-fauxborder-right'></div>
+<div class='region-inner tabs-inner'>
+<div class='tabs no-items section' id='crosscol' name='Cross-Column'></div>
+<div class='tabs no-items section' id='crosscol-overflow' name='Cross-Column 2'></div>
+</div>
+</div>
+<div class='tabs-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<div class='main-outer'>
+<div class='main-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left main-fauxborder-left'>
+<div class='fauxborder-right main-fauxborder-right'></div>
+<div class='region-inner main-inner'>
+<div class='columns fauxcolumns'>
+<div class='fauxcolumn-outer fauxcolumn-center-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<div class='fauxcolumn-outer fauxcolumn-left-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<div class='fauxcolumn-outer fauxcolumn-right-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<!-- corrects IE6 width calculation -->
+<div class='columns-inner'>
+<div class='column-center-outer'>
+<div class='column-center-inner'>
+<div class='main section' id='main' name='Main'><div class='widget Blog' data-version='1' id='Blog1'>
+<div class='blog-posts hfeed'>
+
+          <div class="date-outer">
+        
+<h2 class='date-header'><span>Thursday, December 28, 2017</span></h2>
+
+          <div class="date-posts">
+        
+<div class='post-outer'>
+<div class='post hentry uncustomized-post-template' itemprop='blogPost' itemscope='itemscope' itemtype='http://schema.org/BlogPosting'>
+<meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/w991-h570/PXL_20260730_215316211~3.jpg' itemprop='image_url'/>
+<meta content='2280375022478929221' itemprop='blogId'/>
+<meta content='2066613901053180032' itemprop='postId'/>
+<a name='2066613901053180032'></a>
+<h3 class='post-title entry-title' itemprop='name'>
+Converged AIoT Developer Kit
+</h3>
+<div class='post-header'>
+<div class='post-header-line-1'></div>
+</div>
+<div class='post-body entry-content' id='post-body-2066613901053180032' itemprop='description articleBody'>
+<br />In my AIoT research, I put a utility drone motor and a racing drone motor onto a helicopter just to see what would happen. It entered a vertical flip-dive, hit terminal velocity, pulled out low to the ground, and then cruised for <a href="https://web.archive.org/web/20260000000000*/https://nocomputerbutphone.blogspot.com/2020/04/iot-platform-endurance.html" rel="nofollow" target="_blank">35 minutes straight</a>&#8212;beating the next-best commercial platform by over 50% in mission time. The airframe uses a Blade Fusion 180 fuselage with a 2806 main motor borrowed from utility inspection drones. The&nbsp;avionics computer comes from an <a href="https://youtu.be/pJA-1pZfTF4?si=lVJGC4UJJe2C2_5p&amp;t=315s" rel="nofollow" target="_blank">HGLRC Sector25CR</a> (a 250g real-estate filming drone), and the tail motor comes from an <a href="https://www.youtube.com/watch?v=797Rq2NA4PY&amp;pp=ygUWZHJvbmUgY2FtcCBwZXRyZWwgMTIweNIHCQm9AIO1pN6f1A%3D%3D" rel="nofollow" target="_blank">HGLRC Petrel 120X</a> racing quad.&nbsp;Shouldn't camera drones patrol highways and broadcast live video of traffic accidents, letting an AI server alert motorists to exit at least two stops ahead before they get stuck in a jam? Google Maps relies on cell phone travel speeds, which lag behind sudden crashes&#8212;whereas drones seeing the accident firsthand can react right away. We can't put a camera pole every 100 meters (300 feet) along every major highway, and that short range isn't enough for cameras to reliably spot collisions on the fly. At best, we might get one pole per mile, leaving a mile-long backup of about 1,000 cars with nowhere to go.<div><div>The entire series on this topic has 9 blogs (all 9 documents are optimized to print out on legal paper with minimal/zero margins):</div><div><a href="https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html" rel="nofollow" target="_blank">Converged AIoT Developer Kit</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/09/converged-iot-platform-build-notes.html" rel="nofollow" target="_blank">Build Notes</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/09/converted-iot-drone-operation-notes.html" rel="nofollow" target="_blank">Operating Notes</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html" rel="nofollow" target="_blank">Ground Station Setup</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/08/converged-drone-at-edge-of-space.html" rel="nofollow" target="_blank">Near The Edge Of Space</a> |<a href="https://nocomputerbutphone.blogspot.com/2020/04/iot-platform-endurance.html" rel="nofollow" target="_blank"> Endurance</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/08/iot-drone-weight-breakdown.html" rel="nofollow" target="_blank">Weight 250 Grams Breakdown</a> | <a href="https://nocomputerbutphone.blogspot.com/2021/04/spool-up-transient-programming.html" rel="nofollow" target="_blank">Build and Operation Substitutes</a>&nbsp;| <a href="https://nocomputerbutphone.blogspot.com/2024/09/prototype-of-converged-iot-platform.html" rel="nofollow" target="_blank">Prototype</a>| all 9 documents are optimized to print out on legal paper with minimal/zero margins</div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/s2312/PXL_20260730_215316211~3.jpg" style="margin-left: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="1331" data-original-width="2312" height="570" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/w991-h570/PXL_20260730_215316211~3.jpg" width="991" /></a>
+  
+  <div>The AIoT computer consumes roughly 3 Watts of power when actively streaming 1280x720p video, 60 fps. This is true regardless of whether the computer minimally processes the video, adding a crosshair, or is under <a href="https://nocomputerbutphone.blogspot.com/2018/09/converted-iot-drone-operation-notes.html" rel="nofollow" target="_blank">extreme NPU load</a>, pictured below on the left.<br />
+   
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQy7ywJco55AzlBiA4jOtncpoPraLMPUb6Li25UPkYDwDEa8tSxidjao_Uf0GHMsipzCWFvsCuXgOoj2qiy1nkBZD40w25U9uWn5aKSFRWUELBfdHNMTYnfePn5UW0bxaEs2jtdG042x17sHUZuDA4BI9_alKZc-qOAwGGnw-2xls_rD4ShjUs1aUYhVc/s1805/PXL_20260730_013419847~3.jpg" style="clear: left; float: left; margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1805" data-original-width="1681" height="448" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQy7ywJco55AzlBiA4jOtncpoPraLMPUb6Li25UPkYDwDEa8tSxidjao_Uf0GHMsipzCWFvsCuXgOoj2qiy1nkBZD40w25U9uWn5aKSFRWUELBfdHNMTYnfePn5UW0bxaEs2jtdG042x17sHUZuDA4BI9_alKZc-qOAwGGnw-2xls_rD4ShjUs1aUYhVc/w418-h448/PXL_20260730_013419847~3.jpg" width="418" /></a>
+ &nbsp; The first test mission footage is here.
+    
+  <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="313" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-XgRYk4spb_s.jpg" style="padding: 0em;" width="557" />
+    <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -1.5em;"><br />https://archive.org/download/yt-XgRYk4spb_s/yt-XgRYk4spb_s.mp4<br />https://archive.org/download/yt-XgRYk4spb_s/yt-XgRYk4spb_s.ia.mp4</div>
+    </td></tr></tbody></table>
+
+
+    <div class="separator" style="clear: both; text-align: center;"><div style="text-align: center;"><br /></div>
+  
+  <h2 id="world" style="text-align: left;">The World Is The Local Supply Chain, Including Specialty Parts-Cusped Airfoil, Rebranded ESC</h2><div style="text-align: left;">
+  <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-Dbek3YmDYk0.jpg" style="padding: 0em;" width="518" />
+    <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -1.5em;"><br />https://archive.org/download/yt-Dbek3YmDYk0/yt-Dbek3YmDYk0.mp4<br />
+      Messed up with https://archive.org/download/yt-Dbek3YmDYk0/yt-Dbek3YmDYk0-messedup.mp4</div>
+    </td></tr></tbody></table>
+  Cusped airfoil 10.5% thickness (joukowsky10.5) rotor blades are interchangeable with conventional parts for all purposes for this 250-gram craft: The production build's cusped airfoil on the rotor blades is known to extend the efficient angle of attack range for thin blades, discussed in <a href="https://web.archive.org/web/20260822173854/https://estebanhufstedler.com/2020/09/24/joukowski-airfoil-l-d/" rel="nofollow" target="_blank">https://web.archive.org/web/20260822173854/https://estebanhufstedler.com/2020/09/24/joukowski-airfoil-l-d/</a>&nbsp;and&nbsp;<a href="https://web.archive.org/web/20260822173854/https://estebanhufstedler.com/2020/07/14/improving-the-naca-00xx-airfoil/" rel="nofollow" target="_blank">https://web.archive.org/web/20260822173854/https://estebanhufstedler.com/2020/07/14/improving-the-naca-00xx-airfoil/</a>.&nbsp; The Fusion 180mm blade is modified from the NACA0010.5 thin airfoil with a cusped trailing edge. The result is that its fuel economy is nearly identical to that of the NACA0012 medium-thickness airfoil under the same operating parameters (blade speed and alpha). The reduced drag for high angles of attack also keeps the stall angle of attack outside the operating angle of 10 degrees, similar to NACA0012. The NACA0012 blades operate&nbsp;<span style="box-sizing: border-box; margin: 0px; padding: 0px;">most efficiently at 5.5 degrees of alpha for stationary hovering, and due to&nbsp;<a href="" target="_blank">translational lift</a>, the optimal cruising angle of attack is 0.7 degrees higher than in</span>&nbsp;the static test. Since the cusped blades perform nearly identically to NACA0012 blades, the production build's endurance cruising test was done with 5+0.7=6.2 degrees of collective pitch; video footage evidence is in the&nbsp;<a href="https://nocomputerbutphone.blogspot.com/2020/04/iot-platform-endurance.html" rel="nofollow" target="_blank">Endurance note</a>. All production parts are delivered within 6 days, including substituting the specialty cuspid airfoil blades with common NACA0012 blades.</div><div class="separator" style="clear: both; text-align: center;"></div><div class="separator" style="clear: both; text-align: left;"><br /></div><div class="separator" style="clear: both; text-align: left;">Extraneous (10.5 degrees alpha) test with high headwind video is here. Go to 2:05 and 3:52.</div></div></div>
+
+    <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px; text-align: left;"><tbody><tr><td>
+      <img src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-rbFKjv07jQ8.jpg" style="padding: 0em;" width="1024" /><div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-rbFKjv07jQ8/yt-rbFKjv07jQ8.mp4<br />https://archive.org/download/yt-rbFKjv07jQ8/yt-rbFKjv07jQ8.ia.mp4</div></td></tr></tbody></table>
+  
+  <br /><br /></div><div>
+  The part listing is in the following table.</div>
+
+<img border="0" data-original-height="914" data-original-width="1556" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUyYrJwcGV5oZbvPjqHtp7t2rFtiIJkwqlxM0vyAeA-D5mXVAv_uBC6bnStF8HBmb7MkfWa21oxDycbeEhCwMGUd9112a_0WJWd7UKviyJEZGL94jLSgEaOB39MJv0Q0_IkQKQlYySX0NkUq2ccp98GMHu_SRcHNVrY9WoBIUCN0CH1yi4WZ9n8HXWsRI/s1600/Screenshot%202026-12-12%2002.49.02.png" style="border-color: currentcolor; border-image: none; border-style: none; border-width: medium; border: none; display: block; height: auto; margin: 0px; padding: 0px; width: 1150px;" />
+<img border="0" data-original-height="912" data-original-width="1556" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEithLGLMLbBVTlSULjZbLgZCgjiMc5M17Ym8m_Q_H-t2kg9lSgE5F0yX1iGEVlQv57y9EfNYwJuuuakmC9C7trOBhNIKMXHIXJNWuRa37U-c87sqlW75dR1L38j937zwQV_RsyEfTXJgjmHoXbmdwiDcMOitkzLVzTbGLg7o-9RUUEHOslfABRYEgExsnQ/s1600/Screenshot%202026-12-12%2002.50.25.png" style="border-color: currentcolor; border-image: none; border-style: none; border-width: medium; border: none; display: block; height: auto; margin: 0px; padding: 0px; width: 1150px;" />
+<img border="0" data-original-height="687" data-original-width="1556" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEP1K-M-E4F3pwWcLG4ZuAqUVUJjZQ5ANjpAZMM1LkzelWL-jsJzXJ8QWRjCV2d_I2_-MrD7lbvtakRUhDiC322lbb_OjuY7pt8XnTM27w0vmvYsQ4q5-e3OMjVcT3WCvm8JO9KPqemK60ppdG5D9L0DjqFbAbk8pWfxoDAGQLPDcu0BEdVTgpzyli1Zs/s1600/Screenshot%202026-12-12%2002.51.12.png" style="border-color: currentcolor; border-image: none; border-style: none; border-width: medium; border: none; display: block; height: auto; margin: 0px; padding: 0px; width: 1150px;" />
+
+<div style="font-size: 0.85em;">https://docs.google.com/spreadsheets/d/e/2PACX-1vQ6d5PGamrBbChMA7o2H_1SbDnH25bB_nYMENt0Vb1vFQ3NnoRFwunSpx3vLhxrog7ntCbdt2AmDuzs/pubhtml</div><div class="separator" style="clear: both; text-align: left;"><div class="separator" style="clear: both; text-align: center;"><div class="separator" style="clear: both; text-align: left;"><span style="text-align: left;"><br />Combo products are split into multiple entries across different tabs in this project spreadsheet, and individual entry pricing is fractioned from the combo. Shipping discounts for multiple items from a vendor have been applied. No volume discounts were applied. Delivery estimates of more than 7 days are actually delivered within 6 days.</span></div><div class="separator" style="clear: both; text-align: left;"><div class="separator" style="clear: both; text-align: center;"></div><span style="text-align: left;"><br /></span></div>
+  
+  </div>
+
+  
+  <div><div>The Horizon (Blade brand) components are priced the same on eBay and Amazon, both with free shipping, as shown in the&nbsp;<a href="https://drive.google.com/file/d/1fGuBNfppqlRR3LoHL_tAslbleaEjnaaD/view?usp=sharing" rel="nofollow" target="_blank">eBay</a>&nbsp;and&nbsp;<a href="https://drive.google.com/file/d/1hxRcy8-SnirciwatGcX63OGsLBIzSIUy/view?usp=sharing" rel="nofollow" target="_blank">Amazon</a>&nbsp;checkout invoice PDFs and screenshots here. The column on the left is the eBay invoice; the column on the right is the Amazon invoice.</div><div>
+    <table border="1"><tbody><tr><td>
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmuts4QbHFOcH4IWFr-Yly5yy-ZJVDzfDIfPdlh9rFmT6cjsFD9vKaJlzHkccRyvu_7__b-lEQJWt_-ZGNIhomd8iAGBKh7GLaVtmlr8JlctAMmC2MLWWFfCujoeeQnrmaNXGBEkTuc97gvDhFGpBI87KpkmG5-OlSzTBKd4XM9q_a7MUBTf8fYBv2opg/s922/Screenshot%202026-11-01%2010.18.14.png">
+        <img border="0" data-original-height="610" data-original-width="922" height="350" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmuts4QbHFOcH4IWFr-Yly5yy-ZJVDzfDIfPdlh9rFmT6cjsFD9vKaJlzHkccRyvu_7__b-lEQJWt_-ZGNIhomd8iAGBKh7GLaVtmlr8JlctAMmC2MLWWFfCujoeeQnrmaNXGBEkTuc97gvDhFGpBI87KpkmG5-OlSzTBKd4XM9q_a7MUBTf8fYBv2opg/w529-h350/Screenshot%202026-11-01%2010.18.14.png" style="border-style: none; padding: 0px;" width="529" /></a><br /><br /><div style="text-align: center;">. . .</div><br />
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZvp_wSEp_BkTsENHWv8TsMTY3ZBbSterFI27ZJoVY03IMNZrGliZW8EMQF9rJF9lxxSonL-gW-UzP4o9XbhyphenhyphenSa2qYPh9gMUzTtmrGyCOqDx0cvzH52EQdhyphenhyphenovrSIzCfqjojc5MxmEqNtyzTy_7xgpTMWi-Jf6Ud9kZLzzYMXrjC4bHPtu3wCf8AG93Dg/s922/Screenshot%202026-11-01%2010.18.38.png">
+        <img border="0" data-original-height="610" data-original-width="922" height="350" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZvp_wSEp_BkTsENHWv8TsMTY3ZBbSterFI27ZJoVY03IMNZrGliZW8EMQF9rJF9lxxSonL-gW-UzP4o9XbhyphenhyphenSa2qYPh9gMUzTtmrGyCOqDx0cvzH52EQdhyphenhyphenovrSIzCfqjojc5MxmEqNtyzTy_7xgpTMWi-Jf6Ud9kZLzzYMXrjC4bHPtu3wCf8AG93Dg/w528-h350/Screenshot%202026-11-01%2010.18.38.png" style="border-style: none; padding: 0px;" width="528" /></a><br />
+      </td><td>
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpsyYbz_qjyzOOMbPr0OWQq8v2V532DfWM-SMj4_bK45xDwnS0rcfNqNDQZ110XqRbTzzn1FwvI9rGxujy1tpHG6DSFqzCU6AaenoJhTQ4Ci-9BWd57sv4anxB5IA4RGIMyKAt_amXDBx8_ros-Sur-d5G03is80AovlE3z-3bgAAs2do8NjVSCmcNgDI/s1600/Screenshot%202026-11-01%2010.27.20.png">
+        <img border="0" data-original-height="610" data-original-width="922" height="470" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpsyYbz_qjyzOOMbPr0OWQq8v2V532DfWM-SMj4_bK45xDwnS0rcfNqNDQZ110XqRbTzzn1FwvI9rGxujy1tpHG6DSFqzCU6AaenoJhTQ4Ci-9BWd57sv4anxB5IA4RGIMyKAt_amXDBx8_ros-Sur-d5G03is80AovlE3z-3bgAAs2do8NjVSCmcNgDI/w803-h470/Screenshot%202026-11-01%2010.27.20.png" style="border-style: none; padding: 0px;" width="803" /></a><br /><br /><div style="text-align: center;">. . .</div><br />
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSapYGJQAfzdPrRAhbKPDYjh-joWMOKkhKE7-UrOSMo069Al4aPHqNxYqgjy92pQQXbTEq9oDLe-gjO5P5IVB-JWqUtbHJUY0goxFd9cYlZ_NIBjm6a9UNg657uWBqynKT8D71YkEkzRfyA3OTeD1lduPBpWaDXSuFN4wSa_w-HruSTvlG7aGrZgouZK8/s922/Screenshot%202026-11-01%2010.33.46.png">
+        <img border="0" data-original-height="610" data-original-width="922" height="462" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSapYGJQAfzdPrRAhbKPDYjh-joWMOKkhKE7-UrOSMo069Al4aPHqNxYqgjy92pQQXbTEq9oDLe-gjO5P5IVB-JWqUtbHJUY0goxFd9cYlZ_NIBjm6a9UNg657uWBqynKT8D71YkEkzRfyA3OTeD1lduPBpWaDXSuFN4wSa_w-HruSTvlG7aGrZgouZK8/w805-h462/Screenshot%202026-11-01%2010.33.46.png" style="border-style: none; padding: 0px;" width="805" /></a>
+      </td></tr></tbody></table></div></div><div class="separator" style="clear: both; text-align: center;">
+    
+    
+    
+    </div>
+The entire craft is built without a machine shop and can be repaired by personnels in a car.&nbsp; Only light hand tools and light electric tools powered by car jump starter batteries are needed. Weight breakdown is in&nbsp;<a href="https://nocomputerbutphone.blogspot.com/2018/08/iot-drone-weight-breakdown.html" rel="nofollow" target="_blank">Weight 250 Grams Breakdown notes</a>&nbsp;.<br /><br />
+</div>
+
+<h2 id="robust" style="clear: both; text-align: left;">Strap-On Battery Gives Extreme Robustness And Solves Fluid Vortex Resonance&nbsp;</h2>
+
+<div><div class="separator" style="clear: none;">Prototype's enclosed battery configuration was changed in the production build to a strap-on configuration as seen in build notes, giving a nearly indestructible craft body, as summarized in the table below.&nbsp; The accidental discovery that the attached battery configuration made an indestructible craft body is in the crash video below on the right. The crash that should have resulted in the destruction of the battery, rotor DFC components, motor mount truss, and bottom plate, instead, only had a broken top plate at the front protrusion - there was no detectable damage to the battery.&nbsp; &nbsp;&nbsp;<table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="326" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-4FbVutpYhaM.jpg" style="padding: 0em;" width="597" />
+      <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-4FbVutpYhaM/yt-4FbVutpYhaM.mp4<br />https://archive.org/download/yt-4FbVutpYhaM/yt-4FbVutpYhaM.ia.mp4</div>
+      
+      </td></tr></tbody></table><table border="1" style="font-size: 14px; margin-bottom: 0em; margin-left: 1em;"><tbody><tr><td></td><td>Prototype Build</td><td>Production Build</td></tr><tr><td>Battery pack setup</td><td>Enclosed</td><td>Strap-on</td></tr><tr><td>Contact with body<br />during diving</td><td>Sliding</td><td>Pressed head-on</td></tr><tr><td>Contact with body<br />during crash</td><td>Head-on impact</td><td>Deflected-off</td></tr><tr><td>Vortex Resonance<br />if tight mounting</td><td>No</td><td>Yes</td></tr><tr><td>Battery Munting</td><td>Blind Mounting</td><td>Visually Measured</td></tr><tr><td>Crash damage</td><td>Severe</td><td>Indestructible</td></tr></tbody></table>The video below on the left (for testing bad tail bumps with a near-death battery) in April 06 shows another startling example of the production build's robustness. The crash at terminal velocity caused zero damage, so on April 10, the correction of the tail bumps is described in the <a href="https://nocomputerbutphone.blogspot.com/2018/08/converged-drone-at-edge-of-space.html#tail_pid" rel="nofollow" target="_blank">tail PID configuration section of this page</a>, which is also shown as the pre-fix video below on the right with a video serial number immediately adjacent to the crash video, proving no fix of any damage was made.</div><div class="separator" style="clear: both; text-align: center;"><table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+            <img border="0" data-original-height="677" data-original-width="898" height="368" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaGDCQnIX9Gcsq5DCH1LDQx3w-zfhkxUIGjRGcvBgpxUu4bNQzIIHyuMf50XOUi9aX50QcDjuIdy4vbPfc7CyRC4ZMk3E_ls4F_y5-xgdHUUHNULnWe0o5tR-bxgwaaySdJ3GiBl1BYu0cmwwJHDRpK8Q-Zo-wQ017xpARAnKh9THthjgscQBzyS97WTw/w488-h368/Screenshot%202026-11-04%2014.50.14.png" style="padding: 0em;" width="488" />
+      <br /><div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-OzC0qdwm-R0/yt-OzC0qdwm-R0.mp4<br />https://archive.org/download/yt-OzC0qdwm-R0/yt-OzC0qdwm-R0.ia.mp4</div></td></tr></tbody></table>
+      
+      <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+      
+        <img border="0" data-original-height="677" data-original-width="898" height="365" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjQ2yOnPjsIsr9YrFP5peshb4CddaYYtpIxVPtPZ6ykRbHvGZLRoJmpFV_91nbr_DrwTMRxY_iwcAR6ENZEjeOJx1rNWG5kxSAfz_HwZnRoklfa98XkGBzJ-XTeNKLX6u1TPQfg4WfLHDXTn-OlwIc37MKWtMrlY3ShbzaxHtWwK5TRRLsnjrZxGd5Dp94/w486-h365/Screenshot%202026-11-04%2014.51.22.png" style="padding: 0em;" width="486" />
+
+      <br /><div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-PAVXMcBEg9M/yt-PAVXMcBEg9M.mp4<br />https://archive.org/download/yt-PAVXMcBEg9M/yt-PAVXMcBEg9M.ia.mp4</div></td></tr></tbody></table></div><div class="separator" style="clear: both;"><br /></div><div class="separator" style="clear: both;">Action cameras understandably have proprietary motion blur and other features that consumers cannot control, making them difficult to be a converged solution with high levels of control for a wide range of applications. Nonetheless, action cameras were used during the transition from prototype to production build, as shown on the left below, with stable video on the right (post-stabilization result). The enclosed configuration is shown in the picture below on the left, where the bottom of the battery is at the zinc colored screw's level and the aft wall of the battery is behind that screw.
+  
+  
+  
+  <br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinPIhOBifEJkmAfKcryvRpT6avolN-rAxhTWr2vdoSjB6vbpIEv3JIYe3CJa81RTs4lbS0NYJgYpuZtCIkXhzPzwkpgdToqkZ5zc8bVExptJObVIetqNbQUyCZZ9CcOc-ax3PuhKtJqfWjIkRiQ_XMioN8vI1-VkPkqzxHoYZtKoHdcECgs7kSKCiYl0o/s793/PXL_20240922_154204823~5%20(3)~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="476" data-original-width="793" height="291" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinPIhOBifEJkmAfKcryvRpT6avolN-rAxhTWr2vdoSjB6vbpIEv3JIYe3CJa81RTs4lbS0NYJgYpuZtCIkXhzPzwkpgdToqkZ5zc8bVExptJObVIetqNbQUyCZZ9CcOc-ax3PuhKtJqfWjIkRiQ_XMioN8vI1-VkPkqzxHoYZtKoHdcECgs7kSKCiYl0o/w485-h291/PXL_20240922_154204823~5%20(3)~2.jpg" width="485" /></a>&nbsp;
+      <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhOcEPQt8r-Qwq51HJPanQWP2iLmXS8zG4GhuY4DYN8IicU_KYtUhrSM2Uj0c9aU4ENvy7ApBiQ4t3Gw2TPCqIv-cb1dlIrn7eM6VIv-QLpwDw7ojyqX8yrP_i8al5h49aU8THAQGsfP3ky0yen_hhe175BzQSVC1KPqA9W1FU6juC4VxaaWyLKG55fC4/s990/yt-CxyVKrflcg0.jpg" style="padding: 0em;" width="473" />
+        <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-CxyVKrflcg0/yt-CxyVKrflcg0.mp4<br />https://archive.org/download/yt-CxyVKrflcg0/yt-CxyVKrflcg0.ia.mp4</div>
+        </td></tr></tbody></table></div></div><div class="separator" style="clear: both;"><br /></div><div class="separator" style="clear: both;">FPV cameras are on the trajectory to become open source with OpenIPC and are chosen for production builds. But when the prototype's action camera block was removed from the front battery bay roof, it resulted in high headwind vibrations, as shown in the video (first dive) below on the left. When the battery pack's mounting was strengthened, the resonance became stronger and more persistent, as shown in the video below on the right.</div><div class="separator" style="clear: both; text-align: center;">
+      <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+        <img height="269" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-wGXJLehJKG8.jpg" style="padding: 0em;" width="457" />
+        <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-wGXJLehJKG8/yt-wGXJLehJKG8.mp4<br />https://archive.org/download/yt-wGXJLehJKG8/yt-wGXJLehJKG8.ia.mp4</div>
+        </td></tr></tbody>
+      </table>
+      <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+        <img height="272" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-zOPHZW7zt4Y.jpg" style="padding: 0em;" width="462" />
+        <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-zOPHZW7zt4Y/yt-zOPHZW7zt4Y.mp4<br />https://archive.org/download/yt-zOPHZW7zt4Y/yt-zOPHZW7zt4Y.ia.mp4</div>
+        </td></tr></tbody></table></div><div class="separator" style="clear: both;"><br /></div><div class="separator" style="clear: both;">The wrong solution that created an additional problem was to use extended battery mounting Velcro, as pictured below on the left, taken immediately after the test (video below on the right) landed. The front mount point is 2 cm in front of the battery tray lip; the rear Velcro also created a gap between the battery and the bottom plate's front truss. Both used no-adhesive-backing soft Velcro straps. Head-on wind vibration was eliminated video below on the right. But it resulted in side-wind vibration from 0:27 to 0:31 of the video because the extended mounting was too long to hold the battery steadily.<br /></div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY_554mN4fJu1zrLRyN2y9DSh7BIJ6YC_xD2rLR1axE2v6DVK0-X5qoYbMMfBM0zV-jZZZi5DZYMmNwGsLPmW3OMiVWDYwoJSo9C4w_juH4HAHVGTz5ubdv3cncZN2rb4WGJsMhWsCFHIyZAGAwzHE07RQ5Cb3bBSrbIelFZfwRYSN_NUryg0Y61K8xa4/s2860/PXL_20250314_132724684~2%20(1).png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2860" data-original-width="2075" height="428" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY_554mN4fJu1zrLRyN2y9DSh7BIJ6YC_xD2rLR1axE2v6DVK0-X5qoYbMMfBM0zV-jZZZi5DZYMmNwGsLPmW3OMiVWDYwoJSo9C4w_juH4HAHVGTz5ubdv3cncZN2rb4WGJsMhWsCFHIyZAGAwzHE07RQ5Cb3bBSrbIelFZfwRYSN_NUryg0Y61K8xa4/w310-h428/PXL_20250314_132724684~2%20(1).png" width="310" /></a>
+      
+      <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="375" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-dlzyPBFAnzA.jpg" width="633" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-dlzyPBFAnzA/yt-dlzyPBFAnzA.mp4<br />https://archive.org/download/yt-dlzyPBFAnzA/yt-dlzyPBFAnzA.ia.mp4</td></tr></tbody></table>
+      
+      </div><div class="separator" style="clear: both; text-align: center;"></div><div class="separator" style="clear: both;"><br /></div><div class="separator" style="clear: both;">The raw video of the above Gyroflow-stabilized video is below on the left. In the wrong solution picture, the extended mounting incorporates a Velcro loop cloth on the ceiling of the battery bay. The roof cushion is for craft attitudes when the battery touches the roof, such as inverted or diving vertically down. Without this cushion, the battery knocking on the roof produces yet another vibration, as shown in the video below on the right.&nbsp; So, the experiment with extended mounting discovered an additional problem, not just the head wind vibration.</div></div>
+      
+      <div>
+      
+      <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="259" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-LzmgV4gUzXM.jpg" width="467" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-LzmgV4gUzXM/yt-LzmgV4gUzXM.mp4<br />https://archive.org/download/yt-LzmgV4gUzXM/yt-LzmgV4gUzXM.ia.mp4</td></tr></tbody></table>&nbsp;
+      
+      <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="258" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-tjMeW1YUMs0.jpg" width="466" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-tjMeW1YUMs0/yt-tjMeW1YUMs0.mp4</td></tr></tbody></table></div>
+      
+      <br />
+      
+      <div>PID tuning and tightening the battery logically can also divert the craft's whole mechanical system resonance frequency. However, testing with downshifting PID to the equivalent of 60 degrees F colder temperature's PID did not shift the frequency enough, as shown in the following 2 videos. The video on the left is raw FPV footage; the video on the right is Gyroflow stabilized but still shows fluid vortex vibration during vertical dive.</div>
+
+      
+      <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="278" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-jUtRVZ5yoMA.jpg" width="481" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-jUtRVZ5yoMA/yt-jUtRVZ5yoMA.mp4<br />https://archive.org/download/yt-jUtRVZ5yoMA/yt-jUtRVZ5yoMA.ia.mp4</td></tr></tbody></table>&nbsp;<table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="273" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-FmU7uVSCouw.jpg" width="476" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-FmU7uVSCouw/yt-FmU7uVSCouw.mp4<br />https://archive.org/download/yt-FmU7uVSCouw/yt-FmU7uVSCouw.ia.mp4</td></tr></tbody></table>
+ 
+      
+      <br /><br />
+      
+      
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSfvfAQ_VOfuMsvbRJJ6h51qoYfaXquLf3z55BmlQk4SfjwF5SiNxFH2kT840AJohiyUpKix-I6knQ3DueML3Wv8u97iR0oM43VBi1PaZzu3N5XvAXYWJ9x5tU8DgBwy62FwxVIfdt7A5Ir9hXidkePNNGfQS6B4fcS4AAOkdZm8qosFwPcI88i0_8WDY/s2210/PXL_20250725_102138795~2%20(1).png" style="clear: right; float: right; font-size: medium; margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="2210" data-original-width="1908" height="605" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSfvfAQ_VOfuMsvbRJJ6h51qoYfaXquLf3z55BmlQk4SfjwF5SiNxFH2kT840AJohiyUpKix-I6knQ3DueML3Wv8u97iR0oM43VBi1PaZzu3N5XvAXYWJ9x5tU8DgBwy62FwxVIfdt7A5Ir9hXidkePNNGfQS6B4fcS4AAOkdZm8qosFwPcI88i0_8WDY/w522-h605/PXL_20250725_102138795~2%20(1).png" width="522" /></a>
+      
+      The correct solution has 3 parts, pictured on the right. The strap-on mounting, as shown in the general build note, 1) gives a 5 mm gap between the top battery velcro and the battery tray's lip, and it also 2) gives a 5 mm gap between the aft wall of the battery and the bottom plate, as pictured here below on the left. Then 3) the lip itself needs to be trimmed out of the red part in the picture by the injection mold seam line, same as in endurance build, to stop the knocking. The good result video immediately before taking the picture is here below. But all the other good result videos in the parts note are with this 3-part solution.
+
+<table border="0" style="margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+  <img height="251" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-Mhck7qHCVjY.jpg" style="padding: 0em;" width="435" /><div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-Mhck7qHCVjY/yt-Mhck7qHCVjY.mp4<br />https://archive.org/download/yt-Mhck7qHCVjY/yt-Mhck7qHCVjY.ia.mp4</div>
+  </td></tr></tbody></table><br />
+
+
+<h2 style="clear: both; text-align: left;">The World Is The Prototyping Studio - Congruent Parts, Newcomers</h2><div>The Align 300x has the same diameter and nominal length as the Blade Fusion 180. Align uses a metric length of 38 mm; Blade uses an imperial length of 1.5 inches. Pictured here.</div><div class="separator" style="clear: both; text-align: left;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAGuSw7LI0n94xM94DJ6YpBB9stnn4y58F8dqFfgKjBkZ1RjzE2DIaskXOloR5A5nFyr5nSxNQEf4tQEc5qoK77BQNWaj5idd6WcHcm0u760UQdbqjDk2vTHwuDViDr1D9F0v1yM9-LAzo6ewnGYVxZRXmDk9b2FMbSB4xkxU9MmanwBjVlN-F05KpMik/s1089/PXL_20250829_001738015~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="621" data-original-width="1089" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAGuSw7LI0n94xM94DJ6YpBB9stnn4y58F8dqFfgKjBkZ1RjzE2DIaskXOloR5A5nFyr5nSxNQEf4tQEc5qoK77BQNWaj5idd6WcHcm0u760UQdbqjDk2vTHwuDViDr1D9F0v1yM9-LAzo6ewnGYVxZRXmDk9b2FMbSB4xkxU9MmanwBjVlN-F05KpMik/s1600/PXL_20250829_001738015~2.jpg" width="1024" /></a></div><br /><div><div><br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLyU7WM-vw_Fb_f4ned0j07S_Tm6xYun9HKsfsLEKeVi5QzzyvJ_AsWJ5UBfZAFiMReWFuCtrTvh54BLF_6JbcTAUMfp4U30GvF4vlreSurkF2vWV9dRjkx4re2i9H3VTl9L9xqwixHqDjI4yriUOoNYEfMPMxFNzrKrIIbo74anAZAkNRszCWgoiQKNs/s1947/PXL_20250901_120542816~2.jpg" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" data-original-height="1947" data-original-width="1167" height="527" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLyU7WM-vw_Fb_f4ned0j07S_Tm6xYun9HKsfsLEKeVi5QzzyvJ_AsWJ5UBfZAFiMReWFuCtrTvh54BLF_6JbcTAUMfp4U30GvF4vlreSurkF2vWV9dRjkx4re2i9H3VTl9L9xqwixHqDjI4yriUOoNYEfMPMxFNzrKrIIbo74anAZAkNRszCWgoiQKNs/w316-h527/PXL_20250901_120542816~2.jpg" width="316" /></a></div>However, all suppliers use metric bolt threads and rod diameters. And this is the base from which <a href="https://www.youtube.com/watch?v=AKNB04slCUA" rel="nofollow" target="_blank">many brands/manufacturers make interchangeable parts.</a>&nbsp;&nbsp;</div><div><br /></div><div>Newcomer brands, not in the parts list, Skystars, and Flycolor are just as good, except their weight reduction is still a work in progress: Four hardware bugs of the HGLRC Zeus avionics computer prevent it from setting up ESCs without re-soldering.&nbsp;</div><div>1) Betaflight Software version 4.2.5 with the Zeus does not allow a reboot sequence to enter bootloader mode.</div><div>2) Not allowing entering boot loader mode by software means the hardware boot loader button needs to be used.</div><div>3) Using the hardware boot loader button means the UART1 connected to the RF control receiver takes over and blocks USB flashing betaflight software version 4.5.2 unless UART1 is desoldered.</div><div>4) LED signal wire reassigned as S5 signal wire cannot flash FVT ESC, which needs resoldering to S4 pin to do the flashing.</div><div>Skystar Mini F7 solves all 5 hardware bugs.&nbsp;</div></div><div><div>The avionics software of Skystar Mini F7 is here&nbsp;<a href="https://drive.google.com/file/d/1JS7hQPGn3Ywi6pegYLj23vhOsIXTv0QO/view?usp=sharing" rel="nofollow" target="_blank">hex</a>&nbsp;.</div><div><div>The dump all configuration of Skystar Mini F7 is here&nbsp;<a href="https://drive.google.com/file/d/1gA-m595kECL7MFUIZV7xOqoD7U_8_Q1z/view?usp=sharing" rel="nofollow" target="_blank">dump_all&nbsp;</a>&nbsp;.</div></div></div><div><br />
+  The only difference between Skystars F7 and HGLRC F7 is the pinout assignments and physical chip orientations, and Skystars' accessory VTX wire pin voltage is reversed in one purchase out of three, as pictured below the correct voltage orientation. The reversed voltage destroyed two of my VTXs before I figured out the reversal.</div>
+
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGr34VlVTH9GRG2AzK8CEIEUV3qNZ6e8ZrT357k9qo2hSBs6MdmXrj_FTzTuG2dN-VV8qPnhuq246j_BUUHWzA6UutZB1gGSOUQsmLGC0tt3sIL8qgGC1WnZzqxpCc9m0Ahqf4UNjIE6v8WGOBsWDT_bQlg-b2N8ca7wOZd1jYBnCqR5GKigYUFX6aVN4/s2276/PXL_20250811_233423051~2.png" style="margin-left: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="1516" data-original-width="2276" height="639" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGr34VlVTH9GRG2AzK8CEIEUV3qNZ6e8ZrT357k9qo2hSBs6MdmXrj_FTzTuG2dN-VV8qPnhuq246j_BUUHWzA6UutZB1gGSOUQsmLGC0tt3sIL8qgGC1WnZzqxpCc9m0Ahqf4UNjIE6v8WGOBsWDT_bQlg-b2N8ca7wOZd1jYBnCqR5GKigYUFX6aVN4/w960-h639/PXL_20250811_233423051~2.png" width="960" /></a><br />
+    
+    <div class="separator" style="clear: both; text-align: center;">
+
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR1FpQXUGcW3bsSJvKYPaSRSDVBBUN_2HptNDODNImTKbc7vBfVLCx-DL4bONddqhgXSCmhX62fFGun3Z-5TEAG8DwhdKkwBr4UfP1pDNBaO4xHl34ntmZm59-qoKFmtURZ4lccFq-Mu97HZ7Yy_vcR6Odw29Vhai3LUdfBlylMfxIet9Hui1vXWQniSc/s2861/IMG_20211230_095050~2.jpg" style="clear: right; float: right; margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2861" data-original-width="1878" height="445" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiR1FpQXUGcW3bsSJvKYPaSRSDVBBUN_2HptNDODNImTKbc7vBfVLCx-DL4bONddqhgXSCmhX62fFGun3Z-5TEAG8DwhdKkwBr4UfP1pDNBaO4xHl34ntmZm59-qoKFmtURZ4lccFq-Mu97HZ7Yy_vcR6Odw29Vhai3LUdfBlylMfxIet9Hui1vXWQniSc/w292-h445/IMG_20211230_095050~2.jpg" width="292" /></a>
+  
+</div><div><pre><span style="font-size: medium;">$ diff dump_all_converged_AIoT_HGLRCF722_6pin.txt dump_all_converged_
+AIoT_SKYSTARS_MINIF7.txt
+6,7c6,7
+&lt; # Betaflight / STM32F7X2 (S7X2) 4.5.2 Mar 28 2025 / 21:47:17 (024f8e13d) MSP API: 1.46
+&lt; # config rev: 48588b7
+---
+&gt; # Betaflight / STM32F7X2 (S7X2) 4.5.2 Aug  6 2025 / 03:55:33 (024f8e13d) MSP API: 1.46
+&gt; # config rev: 21f88d7
+240,241c223,224
+&lt; serial 0 2 115200 115200 0 115200
+&lt; serial 1 64 115200 57600 0 115200
+---
+&gt; serial 0 64 115200 57600 0 115200
+&gt; serial 1 0 115200 57600 0 115200
+243,244c226,228
+&lt; serial 3 131073 115200 57600 0 115200
+&lt; serial 5 0 115200 57600 0 115200
+---
+&gt; serial 3 2 115200 57600 0 115200
+&gt; serial 4 0 115200 57600 0 115200
+&gt; serial 5 131073 115200 57600 0 115200
+257,259c241,243</span></pre><pre><span style="font-size: medium;"><span style="font-family: Tinos; font-size: medium; white-space: normal;"></span></span></pre></div><div><div class="separator" style="clear: both; text-align: left;">
+  
+  <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="214" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-1C9gQL26Er8.jpg" width="414" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-1C9gQL26Er8/yt-1C9gQL26Er8.mp4<br />https://archive.org/download/yt-1C9gQL26Er8/yt-1C9gQL26Er8.ia.mp4</td></tr></tbody></table>
+  The SParkhobby 1303.5 2500kv motor is a drop-in replacement for the HGLRC 1303.5, as pictured above for weight comparison.&nbsp; <br /><br />
+  Skystars F7 Mini and SParkhobby 1303.5 motor have been verified on August 27, 2025, in the <a href="https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html#weather" rel="nofollow" target="_blank">ground station setup note's weather prediction section with a successful beach dive</a>. The Flycolor Fairy20A needs two different governor P=0.25 and Startup=0.75 parameters from traditional multi-rotor ESC brands, FVT, and DYS. Test video is here on the right. With the two new governor parameters different from the production build's, there is no difference in punch-up power and endurance (see the extreme robotics build tail_pid section for production build battery test with the two parameters' deviation), nor differences in punch-out tail bump characteristics from the production build. The post-stabilized video is below.
+    
+    <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px; text-align: left;"><tbody><tr><td>
+      <img height="465" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-mfhJN517zms.jpg" style="padding: 0em;" width="827" />
+      <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-mfhJN517zms/yt-mfhJN517zms.mp4<br />https://archive.org/download/yt-mfhJN517zms/yt-mfhJN517zms.ia.mp4</div>
+      </td></tr></tbody></table></div><div class="separator" style="clear: both; text-align: left;"><div class="separator" style="clear: both; text-align: center;"><br /></div><div><div>&nbsp;</div><div><div><div>In the following diagram, the production build Blade Fusion 180 frame has a rotor and tail congruency as the prototype Blade 230 frame with ThumbPro(instead of Hybrid2).<br /></div>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDCdpV_kCgPYS0Xz3_Vfs-d841qO1Wus792XjQwWB47fxlCWeQUUL1wJCyhpoo0x37T1UVCmNX8-m4Apa1Adl3YtlUld2OAl6FRy1ozG_zhwVg3Fm5wZAmmx_XAdty7g18ICvVoSEWYbiudCdr21fuRnwAweeN71zus5Js79GY6dB8K0x5ayVOh57uFJA/s1401/Congruency%20230s%20and%20180%20smart.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="486" data-original-width="1401" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDCdpV_kCgPYS0Xz3_Vfs-d841qO1Wus792XjQwWB47fxlCWeQUUL1wJCyhpoo0x37T1UVCmNX8-m4Apa1Adl3YtlUld2OAl6FRy1ozG_zhwVg3Fm5wZAmmx_XAdty7g18ICvVoSEWYbiudCdr21fuRnwAweeN71zus5Js79GY6dB8K0x5ayVOh57uFJA/s1600/Congruency%20230s%20and%20180%20smart.png" width="1024" /></a>
+    </div></div><div>
+  <table border="1" style="clear: right; float: right; font-size: 14px; margin-bottom: 0em; margin-left: 1em;">
+        <tbody>
+          <tr>
+            <td></td>
+            <td>Endurance prototype </td>
+            <td>Racing prototype  </td>
+
+            <td>Converged production  </td>
+
+          </tr>
+          <tr>
+            <td>Avionics computer</td>
+            <td>CC3D Atom</td>
+            <td>Betaflight 4.2.5</td>
+
+            <td>Betaflight 4.5.2</td>
+
+          </tr>
+
+          <tr>
+            <td>Rotor diameter</td>
+            <td>18.6 in/472mm</td>
+            <td>18.6 in/472mm</td>
+
+            <td>16.1in/410mm</td>
+
+          </tr>
+          <tr>
+            <td>Blades mass</td>
+            <td>14.6 g</td>
+            <td>17.0 g</td>
+
+            <td>13.3 g</td>
+
+          </tr>
+          <tr>
+            <td>Rotor RPM</td>
+            <td>2640</td>
+            <td>3100</td>
+
+            <td>3250,3430</td>
+
+          </tr>
+          <tr>
+            <td>Main motor</td>
+            <td>4004</td>
+            <td>4004</td>
+
+            <td>2806</td>
+
+          </tr>
+          
+          <tr>
+            <td>Main frame</td>
+            <td>Blade 230</td>
+            <td>Blade 230</td>
+
+            <td>Blade Fusion 180</td>
+
+          </tr>
+        </tbody>
+      </table>
+  
+  </div><div>We compare the prototype and production builds to better understand this craft. Every single part, bolt, and nut has more than one interchangeable source from independent business entities. See the header area of web page's 9- link array for details on the machine's characteristics that change across the 3 builds and on how to substitute parts with matching characteristics. In addition, the entire series of this blog includes 2 more pages of aerodynamic and electrical analysis:<br /></div><div><a href="https://nocomputerbutphone.blogspot.com/2019/09/unwinding-t-motor-4004.html" rel="nofollow" target="_blank">https://nocomputerbutphone.blogspot.com/2019/09/unwinding-t-motor-4004.html</a></div><div><a href="https://nocomputerbutphone.blogspot.com/2018/10/oxy-210-blade-characteristics.html" rel="nofollow" target="_blank">https://nocomputerbutphone.blogspot.com/2018/10/oxy-210-blade-characteristics.html</a>&nbsp;.</div></div></div><div class="separator" style="clear: both;"><br /></div></div><div class="separator" style="clear: both;"><div style="background-color: white;">The dimensions for all rotor component options are in the following table.&nbsp;</div>
+  
+  <img border="0" data-original-height="1172" data-original-width="2500" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjt_TYmomq-VpO5yL6hKJ1BrpIWgOVphrBa39eW9iY6TQWYJUoHSaesGFj8PgG3AVedXTVFHT89Dpn0yMCgb6SZRs3WM_V8ox5zAs-XmncU9Bo32C8fHy02tpSOVO7KrxYcyOaxJpV9ekSIUoLHpN6Mr7kOhXShp0rDAHFOaGJwldcCrAl2EEbE9eil4EY/s1600/rotor-dimensions%20(37).png" style="margin: 0px; padding: 0px;" />
+  
+  <div style="font-size: 0.7em; line-height: 1em; text-align: left;">https://docs.google.com/spreadsheets/d/e/2PACX-1vTPKKujW5cJIsXSoLoBzu_Cc7gkgr0zF8jsog4qrDJxxzQyxcYIIyqXRNsc_e75-BPS5eFfsAuQgGM6/pubhtml?gid=1895698978&amp;single=true</div>
+  
+  <div style="font-size: 0.7em; line-height: 1.2em; text-align: left;">https://docs.google.com/drawings/d/e/2PACX-1vSjoIl2u8j5Jn969FQ0VxOkxnKLPZrUpUqHmkjLNKw6E1gTxmQ3OrxfVsdJNILpdp_OyKcTShzFRpmm/pub?w=1889&amp;h=886</div>
+    
+    
+    <div style="background-color: white; text-align: left;"><br />This concludes the appropriate interchange between Flycolor and Favorite ESCs, and between HGLRC and SParkhobby 1303.5 motors, as well as between Skystar and Zeus FCs.<br /></div><br />
+    
+    <div style="background-color: white; text-align: left;">
+  
+  
+      <div style="background-color: white; text-align: left;">
+        <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZieqzIvfZAid6YBvuDu83QK1z2fbbcA44A7sR0SUwpn8sf7u_MA8hjx8JrvF8ALeuqyjlVLIOVW9FYT7rxTAKF3bB-JtidqBw4NEqTzxISU2YhheFIVE_0_hNjFUlq24HS8obU05MxvwllxRxCohSog7iw1RDsRP8xZfHq9cG0NzaMlVJIcXHEGlygwY/s1525/PXL_20260418_212526684~2.jpg" style="clear: right; float: right; margin-bottom: 0em; margin-left: 1em; text-align: center;"><img border="0" data-original-height="1525" data-original-width="1149" height="640" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZieqzIvfZAid6YBvuDu83QK1z2fbbcA44A7sR0SUwpn8sf7u_MA8hjx8JrvF8ALeuqyjlVLIOVW9FYT7rxTAKF3bB-JtidqBw4NEqTzxISU2YhheFIVE_0_hNjFUlq24HS8obU05MxvwllxRxCohSog7iw1RDsRP8xZfHq9cG0NzaMlVJIcXHEGlygwY/w482-h640/PXL_20260418_212526684~2.jpg" width="482" /></a>
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgx4jVvY3yBkvgqG3f7WFeaULimuoPT5L5THAkamhQtSt5CHzE1q1eUbU_LSGdg9uDhQ9xQwye0pqVKoQKzUo9ThGWvbEL2exx1R4H4WuH9CfJspsQPr0NsRwNP6nblbae-5K2XgdjcncxW4l-gpelf5gS-m8tBCtrbvDLkFW3iut0m4ZB5c7dJ8zMXIJc/s3137/PXL_20261201_000233230~2%20(1).png" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" data-original-height="3137" data-original-width="2133" height="640" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgx4jVvY3yBkvgqG3f7WFeaULimuoPT5L5THAkamhQtSt5CHzE1q1eUbU_LSGdg9uDhQ9xQwye0pqVKoQKzUo9ThGWvbEL2exx1R4H4WuH9CfJspsQPr0NsRwNP6nblbae-5K2XgdjcncxW4l-gpelf5gS-m8tBCtrbvDLkFW3iut0m4ZB5c7dJ8zMXIJc/s3137/PXL_20261201_000233230~2%20(1).png" width="437" /></a>All 5 Blade brand linkage rods can be replaced with Oxy2 parts and M1.6 brass rods, provided the swash is replaced with a Microheli swash (which has 3.0 mm diameter linkage balls instead of 3.1 mm), as shown here.</div></div><div style="background-color: white; text-align: left;"><div><br /></div><div>TODO: 3-way swap above the swash upper arms test with a Blade 180CFX feathering shaft that can be trimmed by no more than 1.1mm at each end. The cylinder extension of the Oxy2 DFC link is 4.4mm tall, 1.4 longer than the production build's stacked nylon washers. This means that the 2.5 mm production trimming of the feathering shaft can be reduced to the acceptable range of 2.5 - 1.4 = 1.1mm for Blade 180's feathering shaft. The 1.4 mm of the vacated (exposed) feathering shaft on each side of the hub needs to be filled with a 1.0 mm nylon washer and a 0.3 mm metal washer.<br /><br /></div><div>The weight reduction progress of Skystar F722 mini is pictured here.<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPPWnWpTZiOOc5B9ECF1RSDGQ1ehFXBSnDX3USPt6q33a8VP3JJhUUnrFyLPRcN7EgBTcL9H_ni3HElPSfc8jXGFgJwJvfP_6bLBfyIVBZ7gOUXaEPBkmghP-NMMx6aW0yBwLVQc7QPQA4fMAAshtT6Zru6ar9F-2rReocI5mqXsVqNyh09z7gpPSQVv8/s2220/PXL_20250524_133854228~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="2220" data-original-width="1370" height="374" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPPWnWpTZiOOc5B9ECF1RSDGQ1ehFXBSnDX3USPt6q33a8VP3JJhUUnrFyLPRcN7EgBTcL9H_ni3HElPSfc8jXGFgJwJvfP_6bLBfyIVBZ7gOUXaEPBkmghP-NMMx6aW0yBwLVQc7QPQA4fMAAshtT6Zru6ar9F-2rReocI5mqXsVqNyh09z7gpPSQVv8/w230-h374/PXL_20250524_133854228~2.jpg" width="230" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHM6CG_Z6GEEJnisK3IalsUdV5m-CiS8RpJDr595h6YBCciKnsCd0v1MFTS6hJU6J6rUrnrYw-1h_IXTOGVMPkD0eqwnrRpxm3O3Sa7OzLpka55AdvCAlID6R2oVLWCAo3K6qYkJLOFEb33wPpticdRwoUqrQMO78CM1pvVExRfW5Fgs3UV_fyghYknYk/s1752/PXL_20261005_064509769~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1752" data-original-width="1043" height="374" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHM6CG_Z6GEEJnisK3IalsUdV5m-CiS8RpJDr595h6YBCciKnsCd0v1MFTS6hJU6J6rUrnrYw-1h_IXTOGVMPkD0eqwnrRpxm3O3Sa7OzLpka55AdvCAlID6R2oVLWCAo3K6qYkJLOFEb33wPpticdRwoUqrQMO78CM1pvVExRfW5Fgs3UV_fyghYknYk/w222-h374/PXL_20261005_064509769~2.jpg" width="222" /></a>The F772-with-10V BEC competes with the 4-gram HGLRC F722 Specter Lite with built-in ELRS because recent HD VTX systems increasingly support 4S rail powering directly, rendering the 10V BEC redundant except with 2S power (too weak), 6S power (too strong), or older VTX (3S only). The real reason&nbsp;F772-with-10V BEC stays around is the drop-in replacement of the BMI270 gyro, replacing older MPU6000 avionics.</div><div><br /></div></div></div><div>TODO: YuXiang F02's rotor swap-in, hub, feathering, and grips. DFC bores of Infusion 180 and YuXiang are pictured here. <br />
+        
+        <table border="0" style="clear: none; display: inline;"><tbody><tr><td><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPFSCqeqkFvElON8EekooCNVZPIUhPQ0a_etBoAd46Xt07wp63K_S7ksgOe9Tuj-0Pqa6p_51Zp48l-Rmq9h6TNmBc_hnpRN_zl3kCqRuN1xNCGGSvO6yBb4SDiBZ4UiS0Vd4u-cE1KP4EwrW_KhCn6doNMZG_MhQjMI1H7Vqyq5xfxTsfxYQQEfBHlYs/s2722/PXL_20261207_204755444~5.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="2722" data-original-width="849" height="381" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPFSCqeqkFvElON8EekooCNVZPIUhPQ0a_etBoAd46Xt07wp63K_S7ksgOe9Tuj-0Pqa6p_51Zp48l-Rmq9h6TNmBc_hnpRN_zl3kCqRuN1xNCGGSvO6yBb4SDiBZ4UiS0Vd4u-cE1KP4EwrW_KhCn6doNMZG_MhQjMI1H7Vqyq5xfxTsfxYQQEfBHlYs/w119-h381/PXL_20261207_204755444~5.jpg" style="padding: 0px;" width="119" /></a><img border="0" data-original-height="1046" data-original-width="1095" height="381" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi12pHRUuvVTgDyCfah9GFDocJMv-AWVj7TUZ0bxSL1K_hHQ5vQIzPuXQ0EsklOAdmAvmBQGjZfP7L37yzYzL0z84abP3oO_7uaaXl77rIvKVMoLarenLyo8l7mfVJ_bjNGF9FJrdMwDpaRlDLlwzmG-1A-coTEYrSiQg4FwycFt_G4H1PC0_N4huLU77A/w399-h381/PXL_20261207_205458032~2.jpg" style="padding: 0px;" width="399" /></td></tr><tr><td style="font-size: 0.8em; position: relative; top: -0.8em;"><div style="max-width: 508px; overflow-wrap: break-word;">https://ia600108.us.archive.org/28/items/Enlarged_Horizon_ Infusion180_DFC_Bore_For_YuXiangF02_Bushing_Bolt/PXL_20261207_205823631~3.mp4</div></td></tr></tbody></table>Infusion 180's partially threaded DFC bolt uses an undersized, unthreaded shank (~1.96 mm), so its brass insert was sized to 2.00 mm. YuXiang's DFC linkage insert likely over-compensates for mold pin sizing or post-mold flash cleanup, which would make a standard 2.00 mm bolt shank too sloppy. Rather than recutting the injection mold, YuXiang appears to have stepped up the steel bolt/spacer, and a 2.15 mm drill bit enlarges the Infusion 180 brass bushing to a very snug fit, with slow draping motion of the DFC arm, as shown in the MP4 video link beneath the picture. As shown in the picture above on the left, use a drop of liquid soap to lubricate the 2.15 mm drill bit, as required. Because 2.15 mm is so close to the original bore diameter, the cutting lips take a very shallow bite; without a boundary lubricant (surfactant) to prevent brass galling, side friction takes over and the bit seizes inside the bore after twisting 2&#8211;3 mm in.</div><div><br /></div><div style="text-align: right;">YuXiang's main shaft is longer than the production build's shaft. YuXiang F09's main blade's weight/dimensions closely track Blade Fusion180's aftermarket to a high degree of precision with in 2% deviation from Blade original part, as pictured here.&nbsp;</div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0HmIUImzDAMBWNEU_fpesu0yed3ZpmPzqVw9tLUL4uba4uTT4OXcgs1pbUKI9aECX8cCHlx9rVvZqZfhiJH-ulnC0KDxyjtWanMGpqT5Oxm3dMbaLZ4f7bw40wul47Db6xab5dTaqDSiMlcisq8iAI9YDWvp69-d6KfPTeFYe7r7cRPH8F36CYVXCvxY/s3784/PXL_20261208_234849582~3.jpg" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0HmIUImzDAMBWNEU_fpesu0yed3ZpmPzqVw9tLUL4uba4uTT4OXcgs1pbUKI9aECX8cCHlx9rVvZqZfhiJH-ulnC0KDxyjtWanMGpqT5Oxm3dMbaLZ4f7bw40wul47Db6xab5dTaqDSiMlcisq8iAI9YDWvp69-d6KfPTeFYe7r7cRPH8F36CYVXCvxY/s3784/PXL_20261208_234849582~3.jpg" style="clear: right; display: inline; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" data-original-height="957" data-original-width="3784" height="198" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0HmIUImzDAMBWNEU_fpesu0yed3ZpmPzqVw9tLUL4uba4uTT4OXcgs1pbUKI9aECX8cCHlx9rVvZqZfhiJH-ulnC0KDxyjtWanMGpqT5Oxm3dMbaLZ4f7bw40wul47Db6xab5dTaqDSiMlcisq8iAI9YDWvp69-d6KfPTeFYe7r7cRPH8F36CYVXCvxY/w784-h198/PXL_20261208_234849582~3.jpg" width="784" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9FvRtHxyec2itcd26HWZ9dGD1S6y2lIxMsWWB9Fhs8wEKSpZA9UNOJNC0Gd3H7A9QGoF_OrFEuPmHo9bB753iCKCoMn8SbrNaXWUvox0_-98m_KcLFJ6aP0aawz12bhM3_b1dvlahMcr1BbpI5-Mj_N4hkO6jxl_kOsjLypQP7_iLyvOXQpymIHomHG4/s3640/PXL_20261208_235109530~3.jpg" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" data-original-height="722" data-original-width="3640" height="153" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9FvRtHxyec2itcd26HWZ9dGD1S6y2lIxMsWWB9Fhs8wEKSpZA9UNOJNC0Gd3H7A9QGoF_OrFEuPmHo9bB753iCKCoMn8SbrNaXWUvox0_-98m_KcLFJ6aP0aawz12bhM3_b1dvlahMcr1BbpI5-Mj_N4hkO6jxl_kOsjLypQP7_iLyvOXQpymIHomHG4/w782-h153/PXL_20261208_235109530~3.jpg" width="782" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWMuLoTeZYArrsT16KsHd27A7FUfYifgDkTOgwfPxXb7OYaNkOH7jIypb186ta-fu0xew_xRd9Df70GKyCHg5JEVQiFGByJFqmovMVDDOYXwsyePNJ1X2p9XOa4KWXHhKa1kWsWn6aD1STBHKa_SfmBBeTxoPquQmMwabcT4KdjIm4-C7J5dxp0D8WtuE/s724/PXL_20261209_051109141~3.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="724" data-original-width="227" height="400" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWMuLoTeZYArrsT16KsHd27A7FUfYifgDkTOgwfPxXb7OYaNkOH7jIypb186ta-fu0xew_xRd9Df70GKyCHg5JEVQiFGByJFqmovMVDDOYXwsyePNJ1X2p9XOa4KWXHhKa1kWsWn6aD1STBHKa_SfmBBeTxoPquQmMwabcT4KdjIm4-C7J5dxp0D8WtuE/w125-h400/PXL_20261209_051109141~3.jpg" width="125" /></a></div><br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2cKb_yEi0lePtiYBvN2aVLFTXBMfCL3qLWPR7UXL0zexWvUfjJYFVQvY71uS_dYXczUsISmX4O4JogVXj5w5q8xS6hLUGCOF6WVM3zWhAsJ1Mtk5k2_ZiZ7RnnrM4wOEn7WB-Rr-EtTlzsMUXVr02tRgOp_D4jchuhutoCk5054MzqYHSO4yPYZgFvdY/s2439/PXL_20261209_050321600~3.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1370" data-original-width="2439" height="546" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2cKb_yEi0lePtiYBvN2aVLFTXBMfCL3qLWPR7UXL0zexWvUfjJYFVQvY71uS_dYXczUsISmX4O4JogVXj5w5q8xS6hLUGCOF6WVM3zWhAsJ1Mtk5k2_ZiZ7RnnrM4wOEn7WB-Rr-EtTlzsMUXVr02tRgOp_D4jchuhutoCk5054MzqYHSO4yPYZgFvdY/w973-h546/PXL_20261209_050321600~3.jpg" width="973" /></a></div><div><br /></div><div><h2 id="f180weight">Blade Fusion 180, Not 180CFX, Substitute Trio-DFC Works Correctly With Its Feathering Shaft</h2><div><div class="separator" style="clear: both; font-size: 16px;"><span face="Arial, Tahoma, Helvetica, FreeSans, sans-serif">This picture here shows the assembly without the washer if you zoom into the rotor hub.</span></div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLLGjRlqLiygIv4TnrOjWx5R04-MnA5KLNN7vuB3G7p5puM8ntDeeS9nCXW5-DTfHI8A7mXvgUr-HkE_kjeoN4knr_6FdnJQFRmjIuUSVtcm-TkvfC129iQGX6nxAXYS4rnnMHDeIr1gBPx3YiF87jl5SGa9so_ktd6a-5oIbo_-rqPdqS-naZax7W9mI/s3226/PXL_20250310_052207213~3.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1297" data-original-width="3226" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLLGjRlqLiygIv4TnrOjWx5R04-MnA5KLNN7vuB3G7p5puM8ntDeeS9nCXW5-DTfHI8A7mXvgUr-HkE_kjeoN4knr_6FdnJQFRmjIuUSVtcm-TkvfC129iQGX6nxAXYS4rnnMHDeIr1gBPx3YiF87jl5SGa9so_ktd6a-5oIbo_-rqPdqS-naZax7W9mI/w1190-h478/PXL_20250310_052207213~3.jpg" width="1024" /></a><br /><div class="separator" style="clear: both; font-family: Arial, Tahoma, Helvetica, FreeSans, sans-serif; font-size: 16px;"><br /></div><div class="separator" style="clear: both; font-family: Arial, Tahoma, Helvetica, FreeSans, sans-serif; font-size: 16px;">When using the Fusion180 (non-Smart) stock rotor, don't use Fusion180 Smart's DFC link (BLH05805), as it is heavy and easily bent, as shown in the picture below, weighing in at 1.22 g. Instead, use 180 CFX-Trio follower trio-DFC link (aka "original Fusion 180" DFC link, aka BLH3755+BLH3754). The Smart's DFC link has congruent geometry to the production Infusion DFC link when longitudinally tightened by 2mm in the following weighing picture; length = 50mm * 413px / 971px / cos(9&#176;) = 21.5mm, for ground testing substitution. When using the follower arm, turn the servo arms 11 half turns (5.5 full turns), 2 mm to yield to the extra 2 mm height of the follower arms to match the geometry of the production setup with the Infusion180 DFC links. Every half turn is 0.175 mm in pitch length and is worth 17 us PWM. The weight gain from production parts is (Fusion180 2.93 grips - 0.48 blade bolts + 0.53 blade bolts + 0.81 thrust + 0.89 radial + 1.01*2 + 1.4 hub) - (production 3.7 grips + 0.9 dfc + 0.8 dfc bolt + 1.4 hub) = 1.3 grams. The Fusion 180 grip set is about 0.65 grams heavier than the production Align grip set when both include bearings and DFC boltings; the CFX-Trio follower trio-DFC link set is about 0.65 grams heavier when both exclude DFC boltings. 0.65 + 0.65 grams = 1.3 grams.</div><div class="separator" style="clear: both;"><br /></div>
+          
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkqW5oRLpBLtpMETGhjfae_nTjicrg7gbF45MylFIKEl14Qp2SB4qOztShHfVyHo-T94iJbnOi0kI3kbnYDJ-wVgq8ySmcAWM17Ww4xfRi9Me7DZSkOt7jK86WsXyR4dO7PiSvNVl0QTRpZlgleVqeUwY0rm6YHDMV0saOgPi9eubUTs12jM9hCbaIsO0/s1645/PXL_20250306_220528127~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1645" data-original-width="973" height="380" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkqW5oRLpBLtpMETGhjfae_nTjicrg7gbF45MylFIKEl14Qp2SB4qOztShHfVyHo-T94iJbnOi0kI3kbnYDJ-wVgq8ySmcAWM17Ww4xfRi9Me7DZSkOt7jK86WsXyR4dO7PiSvNVl0QTRpZlgleVqeUwY0rm6YHDMV0saOgPi9eubUTs12jM9hCbaIsO0/s320/PXL_20250306_220528127~2.jpg" />&nbsp;</a> 
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJDHcxows_aes1bzNH_zYHja58oUuLci-rf_Upa06Aw2x1nFLHCXdqJ6ts8l9ShSbV3vEMHxdk9cMDsqtNNMHRMdFyVfHEEy7WFl_qZNVwTeVqy4gTuXysOQDrulnjvAcF8TZkOiHZGYhPNyvX_b9vbA7tnqjWwKp6xLtDZs6ViaLAVDyME051y8VPpwo/s1692/PXL_20250306_220900419~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1692" data-original-width="1021" height="380" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJDHcxows_aes1bzNH_zYHja58oUuLci-rf_Upa06Aw2x1nFLHCXdqJ6ts8l9ShSbV3vEMHxdk9cMDsqtNNMHRMdFyVfHEEy7WFl_qZNVwTeVqy4gTuXysOQDrulnjvAcF8TZkOiHZGYhPNyvX_b9vbA7tnqjWwKp6xLtDZs6ViaLAVDyME051y8VPpwo/s320/PXL_20250306_220900419~2.jpg" /></a> 
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifoEizGQjhyphenhyphensmrHlYCoWAm8qpCnNLhe5zh3WsPdsoQIjwPY7YV2bu3ImVxChu1Fm5lXwS9zsdy1OCat5XdWo_nxzYbmWMj_5FPBp-J_lxkNIbxiQloCw6rTX90emHhzy5GiezL4R1b-rfA0lltnf1bEw80KHWfWr-nt5oAww41uyzKUQ8m1zcUAiqumBs/s2570/IMG_20230121_010857~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2570" data-original-width="1605" height="380" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifoEizGQjhyphenhyphensmrHlYCoWAm8qpCnNLhe5zh3WsPdsoQIjwPY7YV2bu3ImVxChu1Fm5lXwS9zsdy1OCat5XdWo_nxzYbmWMj_5FPBp-J_lxkNIbxiQloCw6rTX90emHhzy5GiezL4R1b-rfA0lltnf1bEw80KHWfWr-nt5oAww41uyzKUQ8m1zcUAiqumBs/s320/IMG_20230121_010857~2.jpg" /></a> 
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZCjMUhB7Fp_UtXejwCIPWMc2Tgk0Sh13ybQ-RbLwd89iR4zYzFkTXd88CezWaQaIuwodQsFWu0DY__ZqutuA4a6UspJXYkFKFP7UPdDwqOnYjiFOcZsN94meJXMr2WwfOJtyASSv2lUqEYZPcMwdSUMfpcN8-ZUUaPRZs6Fg5geX6BfcG72iQv057j5M/s2307/IMG_20230113_181634~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2307" data-original-width="1447" height="380" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZCjMUhB7Fp_UtXejwCIPWMc2Tgk0Sh13ybQ-RbLwd89iR4zYzFkTXd88CezWaQaIuwodQsFWu0DY__ZqutuA4a6UspJXYkFKFP7UPdDwqOnYjiFOcZsN94meJXMr2WwfOJtyASSv2lUqEYZPcMwdSUMfpcN8-ZUUaPRZs6Fg5geX6BfcG72iQv057j5M/s320/IMG_20230113_181634~2.jpg" /></a> <br /><br />
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHMb-SMgJUnVPOwKMbe7YlgIKBPQaWCpKdK_oLnKxwrC66HJy2aaSSu8AgQPcxlksXrDha1TQi5aqJieupA1vUW7yhn2AuNuB_QIvRlKRfjKKEYQ3laR4PAhcYly5hC7WEWVojZo_CcLlDErU9wL2zx6J5AkDIbkTMomTMOZ0kELFeYK2bmPab8saOb1Y/s1898/IMG_20230113_174140~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1898" data-original-width="1097" height="380" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHMb-SMgJUnVPOwKMbe7YlgIKBPQaWCpKdK_oLnKxwrC66HJy2aaSSu8AgQPcxlksXrDha1TQi5aqJieupA1vUW7yhn2AuNuB_QIvRlKRfjKKEYQ3laR4PAhcYly5hC7WEWVojZo_CcLlDErU9wL2zx6J5AkDIbkTMomTMOZ0kELFeYK2bmPab8saOb1Y/s320/IMG_20230113_174140~2.jpg" /></a> 
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVkr0ppq_BA9mlIUEN3uvRbKrP0T8eDIB3QoTSGGOzCq-SQgeolblC03gzOu_qHt-gTKOSRGLTBJv2d70vqik5KzXIEFusneisI9ZN4uWN-vnZ0f2f00qW_FbHWN3ineCWpUvq-oD7KPEm7Q-uXyJ7voLEdbncxbEIFablmp2QjRKW7bOEr14iEIjvuh0/s2195/PXL_20250909_192801280~3.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="2195" data-original-width="1304" height="380" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVkr0ppq_BA9mlIUEN3uvRbKrP0T8eDIB3QoTSGGOzCq-SQgeolblC03gzOu_qHt-gTKOSRGLTBJv2d70vqik5KzXIEFusneisI9ZN4uWN-vnZ0f2f00qW_FbHWN3ineCWpUvq-oD7KPEm7Q-uXyJ7voLEdbncxbEIFablmp2QjRKW7bOEr14iEIjvuh0/s320/PXL_20250909_192801280~3.jpg" /></a> 
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiO4T3ezrRA8Js5XiSTunzMCnxWzVbUqnAzgRau5sGJE8iWgyRPm9XDXO_iab-ULto4fL6ku1raQZXcHuzzt4PGTTIckiWF3LEhubXQGw90B_sucX4Zxfe_6cVTWI5wOLzPtfow9t8PHGwhs2JkXWDWEE2Dwk2qxl5AMMdHYZUzvoEiaSkaHtmLOiZuMs4/s2553/PXL_20250909_193256643~3.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="2553" data-original-width="1573" height="380" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiO4T3ezrRA8Js5XiSTunzMCnxWzVbUqnAzgRau5sGJE8iWgyRPm9XDXO_iab-ULto4fL6ku1raQZXcHuzzt4PGTTIckiWF3LEhubXQGw90B_sucX4Zxfe_6cVTWI5wOLzPtfow9t8PHGwhs2JkXWDWEE2Dwk2qxl5AMMdHYZUzvoEiaSkaHtmLOiZuMs4/w196-h319/PXL_20250909_193256643~3.jpg" /></a> 
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlH1RYZtrlMkvWl-GrvBzHeKRinrpmIYlrUsq6d8WugbN9mHWDT8Q0S587Sg7-LjT2uerRrYhggS8WSDgKzRDpRp76HyG8h2FtEniBJEfbU-xumMEVruNAIpZQSkB9VDIaRF9gS-8ZX4W7VlW6kaLPpJIHF8meeGv_Q2bbTMq9Or4-MSmiqrcwSUNDlL8/s2895/PXL_20250905_112507532~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="2895" data-original-width="1499" height="380" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlH1RYZtrlMkvWl-GrvBzHeKRinrpmIYlrUsq6d8WugbN9mHWDT8Q0S587Sg7-LjT2uerRrYhggS8WSDgKzRDpRp76HyG8h2FtEniBJEfbU-xumMEVruNAIpZQSkB9VDIaRF9gS-8ZX4W7VlW6kaLPpJIHF8meeGv_Q2bbTMq9Or4-MSmiqrcwSUNDlL8/w165-h318/PXL_20250905_112507532~2.jpg" /></a>
+          
+          <div>The dyed rods don't use the common metric bolting pitches. In the last picture above, the M2 bolt's common thread pitch is 0.4 mm. The dyed rod is thinner than the M2 bolt, either M1.6 or M1.4, with a common thread pitch of 0.35 mm and 0.3 mm, respectively. However, as the picture shows, the thread teeth align perfectly under light. Coarse threading is well known to increase thread depth for stronger grips on the mating bolts in high-stress joints. The production servo link's die thread pitch is measured at 0.35 mm, and hence the 0.175mm half-turn travel.</div><br style="font-size: large;" /><div class="separator" style="clear: both;"><span face="Arial, Tahoma, Helvetica, FreeSans, sans-serif">The 180CFX follower trio-DFC links are designed for a triblade system, so the phase shift is not aligned with a dualblade system. TODO: use software smixer to phase-shift the servo movements to realign the presession with the craft's physical gyroscopic presession (not exactly 90 degrees due to the rigid coupling between craft body and the rotor gyro).</span></div><div class="separator" style="clear: both;"><span face="Arial, Tahoma, Helvetica, FreeSans, sans-serif">Without modifying the software, trim the phase shift with a cutting disk as follows to get the correct alignment.</span><br style="text-align: center;" /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqajj8lNIl67Tz62ToBzWxFrpbJ3E2ZRqKgn9A2qaXLGAJ-T7Jxb7fiy_y5qFv-c4FUOk1ODA3PYTjXe4FFuvqfXtmGFAks4T2ZEBEvZfIK369rnh9VaADxl46JvRxgAWD6ip6bpkbN1AKmI_kSbzrG0p_d0l9BzDGrqCPNBd-rjULO2vAirioKAcDgjY/s873/PXL_20250307_214742494~3.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="456" data-original-width="873" height="253" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgqajj8lNIl67Tz62ToBzWxFrpbJ3E2ZRqKgn9A2qaXLGAJ-T7Jxb7fiy_y5qFv-c4FUOk1ODA3PYTjXe4FFuvqfXtmGFAks4T2ZEBEvZfIK369rnh9VaADxl46JvRxgAWD6ip6bpkbN1AKmI_kSbzrG0p_d0l9BzDGrqCPNBd-rjULO2vAirioKAcDgjY/w484-h253/PXL_20250307_214742494~3.jpg" width="484" /></a> <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGb07XRefE0HHVTr3iLt0uARUh3UOS5V1_KFr1lAhmNk4H4ZV-NuKw6Xsf5V-0-QNLx2PS0jlEB-0RFZmwrMe8_ybTKT-PO_GoyaDXHydDv1jSYZ3Dzn8j32zeZD4kIFxtcYwWNF_gP_EZujtarH-6dltg9wWlC_1pPEu-D2I4MhjZDUatEWLBM0_VH4U/s856/PXL_20250307_220024639~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="450" data-original-width="856" height="255" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGb07XRefE0HHVTr3iLt0uARUh3UOS5V1_KFr1lAhmNk4H4ZV-NuKw6Xsf5V-0-QNLx2PS0jlEB-0RFZmwrMe8_ybTKT-PO_GoyaDXHydDv1jSYZ3Dzn8j32zeZD4kIFxtcYwWNF_gP_EZujtarH-6dltg9wWlC_1pPEu-D2I4MhjZDUatEWLBM0_VH4U/w487-h255/PXL_20250307_220024639~2.jpg" width="487" /></a></div><div class="separator" style="clear: both; font-family: Arial, Tahoma, Helvetica, FreeSans, sans-serif;"><div style="font-size: 16px;">When installing this substitute trio-DFC link, use high torque on generic M1.6 bolting with the bolting stopped by a generic M1.6 washer (quarter mm thin, not the given washer in the kit), and don't use CA glue because it can stick to the rotating parts. The biting of a generic zinc-color-coated M1.6 screw into the thread is never loose with high torque installation. The generic M1.6 bolting allows frequent replacement after any light crashes because M1.6 is weak as expected.&nbsp;</div><div style="font-size: 16px;">Do not use the flanged washers that are 0.5 mm each and compress the grommet, resulting in a bumpy rotor. Remember, the gap is only 0.5 mm before a rubber grommet that has a 0.25 mm convex. Do trim the Blade 180 feathering shaft less than 0.5mm total as pictured below on the right.</div><div class="separator" style="clear: both; font-size: 16px; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmuyitHT8JjvoTkvB6ARZbcT3aJVKnwPA4nReQvNrArVZs_oQhyDA_R9IizILVB0mVTCEgcXVrIpYsxAMtLGnh_F9FD0umsE4tWhQtfKktJN6CxlnJJB_WkRDNf8FM_CW_QLwFHcouTpffQ6JuJE0qp_e30YXq3HKMAYWXJLxywIE_Dwlc3Db7qYGHFKY/s570/PXL_20250821_165839523~2.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="499" data-original-width="570" height="228" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhmuyitHT8JjvoTkvB6ARZbcT3aJVKnwPA4nReQvNrArVZs_oQhyDA_R9IizILVB0mVTCEgcXVrIpYsxAMtLGnh_F9FD0umsE4tWhQtfKktJN6CxlnJJB_WkRDNf8FM_CW_QLwFHcouTpffQ6JuJE0qp_e30YXq3HKMAYWXJLxywIE_Dwlc3Db7qYGHFKY/w260-h228/PXL_20250821_165839523~2.jpg" width="260" /></a> <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLeVK0s8BSONMI02BFU88lZ8EjldzqVWHfNKcdxZs1a25k3MCtKeFGf2LeIFIn0ba6lFel5Q8W1Uy18BjBnGoDOSXhqwrxSsb8NQGs9JjGApc1bdnpQa1_yU_1q7_vr58t60IneRvgXtDDEJ47Fy52-QG-olJ4WPl8cyUba28EywMBDpZ0bsImon-Aq9Q/s1061/PXL_20250821_215012288~2.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="384" data-original-width="1061" height="229" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLeVK0s8BSONMI02BFU88lZ8EjldzqVWHfNKcdxZs1a25k3MCtKeFGf2LeIFIn0ba6lFel5Q8W1Uy18BjBnGoDOSXhqwrxSsb8NQGs9JjGApc1bdnpQa1_yU_1q7_vr58t60IneRvgXtDDEJ47Fy52-QG-olJ4WPl8cyUba28EywMBDpZ0bsImon-Aq9Q/w634-h229/PXL_20250821_215012288~2.jpg" width="634" /></a></div><br /><div style="font-size: 16px;">The bumpy rotor with flanged washers compressing grommets is recorded here in videos.</div><div class="separator" style="clear: both; font-size: 16px; margin-left: 0em; margin-right: 0em; text-align: center;"><table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="282" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-J_gPFs0dXBo.jpg" width="455" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-J_gPFs0dXBo/yt-J_gPFs0dXBo.mp4</td></tr></tbody></table> <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="285" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-P94Z0Kc-rp4.jpg" width="460" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-P94Z0Kc-rp4/yt-P94Z0Kc-rp4.mp4</td></tr></tbody></table></div><div class="separator" style="clear: both; font-size: 16px;">The left side is raw video of the bumpy rotor with flanged washers that PID moderation could not fix between 1:21 and 1:26. The right side is the same bumpy video, but post-stabilized.&nbsp;</div><div style="font-size: 16px;"><br /></div><div style="font-size: 16px;">Good result with trimming 0.4mm (total) without flanged washers is here. Raw video below on the left is much less bumpy between 0:34 and 0:39. Post-stabilized video on the right.<br /></div><div class="separator" style="clear: both; font-size: 16px; text-align: center;"><table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="274" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-aBSUimj1uak.jpg" width="463" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-aBSUimj1uak/yt-aBSUimj1uak.mp4</td></tr></tbody></table> <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="276" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-C9ZUKg7itdw.jpg" width="465" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-C9ZUKg7itdw/yt-C9ZUKg7itdw.mp4</td></tr></tbody></table></div></div><div class="separator" style="clear: both;"><span face="Arial, Tahoma, Helvetica, FreeSans, sans-serif">The 1.6 mm blade and trio-DFC bolting of Fusion 180 are often bent after a crash. The blade bolting bore holes need to be enlarged by a 1.7mm drill bit, then enlarged again by a 1.8mm drill bit. And then swap the 1.6mm blade bolts with M2 bolts. The trio-DFC bolting just needs the generic M1.6 bolt replacement after each crash.</span></div><div class="separator" style="clear: both;"><span face="Arial, Tahoma, Helvetica, FreeSans, sans-serif"><br /></span></div><div class="separator" style="clear: both;"><span face="Arial, Tahoma, Helvetica, FreeSans, sans-serif">This concludes that the production build of this helicopter shall not compress the feathering shaft's grommet, and that the production build of this helicopter has zero slop at the grommets.</span></div><div><br /></div><div><div><h2>Future-Proof: Open-Source-Enterprise Co-Op Keeps Betaflight ESC Passthrough Alive</h2><div>When the Chrome Web Store removed the legacy BLHeli Configurator app in the fall of 2025, it looked like configuring ESCs on a Chromebook might hit a dead end. Even as ChromeOS shifts away from extra OS layers toward linking USB devices directly to web apps, sheer open-source community support ensures Betaflight ESC passthrough won't be locked out&#8212;whether you rely on browser-based WebSerial tools or standalone Linux binaries.&nbsp;<br /></div><div><br /></div><div>As of May 2026, ChromeOS's Debian environment supports passing USB serial lines (/dev/ttyACM0) from the host OS, allowing the standalone Linux build of BLHeli Configurator to communicate directly with the Skystars F722 Mini over Betaflight passthrough, as shown in the screenshot.</div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf4eWzkDut8UFkFfDu63-Mg2I77ha8_zVe_gdl6QRowy2Gy9LLB0hA_S3rfsRclVUoEbDga8AwYNeMntJwrxACTr-jUGbUgQOCOdTuJiwBli8YppZ1U3Y3UR1hB6lnn6oN4tSn7_jOt2t1eQ44MTLOOyo1_79YxhaplR8JBJlyhp-bTujWDFf3TA22Lw0/s1646/Screenshot%202026-05-14%2000.09.05.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1080" data-original-width="1646" height="963" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhf4eWzkDut8UFkFfDu63-Mg2I77ha8_zVe_gdl6QRowy2Gy9LLB0hA_S3rfsRclVUoEbDga8AwYNeMntJwrxACTr-jUGbUgQOCOdTuJiwBli8YppZ1U3Y3UR1hB6lnn6oN4tSn7_jOt2t1eQ44MTLOOyo1_79YxhaplR8JBJlyhp-bTujWDFf3TA22Lw0/w1467-h963/Screenshot%202026-05-14%2000.09.05.png" width="1467" /></a> <b>A Reminder:</b> In the ChromeOS Settings window (bottom-left of the screenshot), search for "usb" under Manage USB devices and toggle on STM32 Virtual ComPort in FS Mode to grant the Linux environment control. Also, all v4.2.5 F722 software is the same hex image as in operating notes because there was no live-build in that era. Also, both Betaflight and BLHeli "standalone" configurators are sourced from the same web apps, so unreliable public WIFI Internet connections to reach software publishing websites cause unpredictable failures during any phase of any flashing/rebooting/reconnecting steps.</div><div><br /></div><div>All this means that there is no "expiration date" for Linux apps or bare-metal Linux. And each has its own indispensable advantages; for example, running a long hour of gyroflow rendering in Linux apps keeps the day's workflow on the desktop PC uninterrupted when web-app(non-existing), native(broken), and bare-metal(extra whole OS for extra 30% speed) methods are very disruptive, and rebooting to bare-metal Linux is required for low-latency missions as seen in extreme robotics and general operating notes.</div><div><br /></div><div><b>TODO:</b> Test whether esc-configurator.com can handle ESCs directly via browser-to-USB WebSerial, particularly the RPM governor GUI elements, without needing the standalone Linux app. Factory config is at&nbsp;https://drive.google.com/file/d/18L3FzRRnO28BBghl0FFgOiJ720186De2/view?usp=sharing ; firmware is # version</div><div># Betaflight / STM32F7X2 (S7X2) 4.5.1 Dec&nbsp; 2 2024 / 14:38:42 (77d01ba3b) MSP API: 1.46</div><div># config rev: cb1d3ac</div><div># board: manufacturer_id: HGLR, board_name: HGLRCF722MINI</div><div>There is no firmware backup download. The closest is HGLRCF722MINI 4.5.3.</div><div><br /></div></div><div><span face="Arial, Tahoma, Helvetica, FreeSans, sans-serif"><h2>Easy Building/Repairing Without Power Tool In Near Future</h2><div><div class="separator" style="clear: both; text-align: center;">
+  <a href="https://nocomputerbutphone.blogspot.com/2018/09/converged-iot-platform-build-notes.html" rel="nofollow" target="_blank"></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQTqyPtMPjqTtRWSZuh2lNBSopwvALr5co3iTVeI7b-rMWQ-4OFFabndrkJNwaNigxX4lWVE3yJmtcuQG4Jrak9Xtn2brzBBiDWNp_uEN4ce6GU_lPVumn2ZgH5maBsVbp-s4f4D-2s80nBv468A9tvbUK9LkGte1QU6da6KWgTpiZFHLZz3N8UtufK9c/s3986/PXL_20261212_121923152~2.jpg" style="clear: right; float: right; margin-bottom: 0em; margin-left: 0em;"><img border="0" data-original-height="3986" data-original-width="2787" height="640" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQTqyPtMPjqTtRWSZuh2lNBSopwvALr5co3iTVeI7b-rMWQ-4OFFabndrkJNwaNigxX4lWVE3yJmtcuQG4Jrak9Xtn2brzBBiDWNp_uEN4ce6GU_lPVumn2ZgH5maBsVbp-s4f4D-2s80nBv468A9tvbUK9LkGte1QU6da6KWgTpiZFHLZz3N8UtufK9c/w448-h640/PXL_20261212_121923152~2.jpg" width="448" /></a></div><a href="https://nocomputerbutphone.blogspot.com/2018/09/converged-iot-platform-build-notes.html" rel="nofollow" target="_blank">Build note</a> shows only a single power tool is required to build the platform, but we likely won't need it soon when global supply parts are enriched and converge further. The Fusion180 Trio DFC link only needs 0.5 mm grinding of the feathering shaft, and the grinding can be skipped with a 0.25 mm washer on each of the hub-grip gaps. The drilling of the main fuselage plates can be a manual drill, which includes a tungsten carbide drill bit of 1.2mm, as pictured here. Also, the tail fin can be replaced with the XL Stratos 200's tail fin, and skip the rotary tool cutting.<br />
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikGPhx0gbr9igMv63fGIAK420Vf1uB8yMbWgZnM_hdNDkEU8Q1q9RPJmgRRVKZj6eF6uDbGiivlUZuIlpJXQk0b7-ytQMc0-tR4RkSj8STrW66D2IvxXDsx26UEGsUWqw0cfkrK3GPKmbClgRf6WJr4hGYct8QTfhvQd3OQiRu90TSWpUIgp4cWq3_91I/s1080/PXL_20261212_122112424~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1080" data-original-width="672" height="431" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikGPhx0gbr9igMv63fGIAK420Vf1uB8yMbWgZnM_hdNDkEU8Q1q9RPJmgRRVKZj6eF6uDbGiivlUZuIlpJXQk0b7-ytQMc0-tR4RkSj8STrW66D2IvxXDsx26UEGsUWqw0cfkrK3GPKmbClgRf6WJr4hGYct8QTfhvQd3OQiRu90TSWpUIgp4cWq3_91I/w268-h431/PXL_20261212_122112424~2.jpg" style="padding: 0px;" width="268" /></a>
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7bOUhg31iVm9JwW4ARG_5X-nCM1Vh014E6uorKN6vZtvnGXDWt0dO83YI1shEfQdS_UmWxwWltg2oFhzL1f9KfQBUBcRILfQGwgANQosf1IiHDMtX71A8zNGoFIAsqT68_-Btm3zdHTfu0nx0kPvfudWdI_U1HCOpDaOAG3wkSsDpUKhIEK9NxKPdiSc/s1600/PXL_20261002_015117229~3.png" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1600" data-original-width="928" height="432" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7bOUhg31iVm9JwW4ARG_5X-nCM1Vh014E6uorKN6vZtvnGXDWt0dO83YI1shEfQdS_UmWxwWltg2oFhzL1f9KfQBUBcRILfQGwgANQosf1IiHDMtX71A8zNGoFIAsqT68_-Btm3zdHTfu0nx0kPvfudWdI_U1HCOpDaOAG3wkSsDpUKhIEK9NxKPdiSc/w251-h432/PXL_20261002_015117229~3.png" style="padding: 0px;" width="251" /></a></div></span></div><div><span face="Arial, Tahoma, Helvetica, FreeSans, sans-serif"><div><br /></div></span></div></div></div></div><div><h2 style="clear: both; text-align: left;">Blade 180CFX Yoked Swash Not Suitable For Mass Use</h2><div class="separator" style="clear: both;">The Blade 180CFX rotor does not need feathering shaft trimming and naturally has zero slop. But it needs more research before mass adoption. The Blade180CFX rotor (1.69g hub + 2.24g grips + 0.82g thrust bearings +0.90g radial bearings + 0.53g blade bolts +&nbsp; 0.26g yoke links = 6.44g) weighs 0.46 grams less than production build (1.4g hub + 3.7g grips with blade bolts + 0.1g washers + 0.8g dfc bolting + 0.9g dfc links = 6.9g). The grip assemblies are nearly identical in weight (4.49 grams versus 4.60 grams) to the production build when blade boltings and DFC boltings are included; the yoke arms are considered 0.4 grams lighter and the main contributor of the weight reduction, instead of 0.9g - 0.26g =&nbsp; 0.64g lighter, because the yoked swash links require radial arms (weighing 1.69g - 1.4g = 0.29g) of the hub to drive the rotation of the swash upper disc.</div><div class="separator" style="clear: both; text-align: center;">
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeDN3wukc28aAP-er-0uXysft0XFPZmmo23wD69xuIaCnOf-FkPaWrTdOxzfJV5ooZKbEYH2STBLGbjyHnZKrhGdS6N4i82nanQbTa4XNaVZlOrnzyMAzIDKCwLUIRiJCTp-Lc5JXRSdW72nYfHHtm7LPdYIrb2DyCYpDOtJeZaXmdQ_PGClKqrDS5L6A/s2018/PXL_20250908_213736083~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2018" data-original-width="1305" height="296" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjeDN3wukc28aAP-er-0uXysft0XFPZmmo23wD69xuIaCnOf-FkPaWrTdOxzfJV5ooZKbEYH2STBLGbjyHnZKrhGdS6N4i82nanQbTa4XNaVZlOrnzyMAzIDKCwLUIRiJCTp-Lc5JXRSdW72nYfHHtm7LPdYIrb2DyCYpDOtJeZaXmdQ_PGClKqrDS5L6A/w191-h296/PXL_20250908_213736083~2.jpg" width="191" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjX8MHUSSzBvEUmSbJZrjYQN7ScUuC_drA31Z6ge9JhGFXvE60RWDoRS-obcdjsrzMYeI-yssz0FWRpAcQzMXuMgXxQ3Q39bVBKuaTOGBzYeolaUNLURM6OxfMxDd031d-FVhq47LWvIHgI2RYyDGAT-b4GeoGXvYFgSxNC3qYW7VxEz9eoreQqRu3oOQY/s2375/PXL_20250908_212604831~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2375" data-original-width="1481" height="297" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjX8MHUSSzBvEUmSbJZrjYQN7ScUuC_drA31Z6ge9JhGFXvE60RWDoRS-obcdjsrzMYeI-yssz0FWRpAcQzMXuMgXxQ3Q39bVBKuaTOGBzYeolaUNLURM6OxfMxDd031d-FVhq47LWvIHgI2RYyDGAT-b4GeoGXvYFgSxNC3qYW7VxEz9eoreQqRu3oOQY/w185-h297/PXL_20250908_212604831~2.jpg" width="185" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ0wB9xvoFBf2ANVWgGR0BIkVRXGnnWQrEXu5tlXzi3_yNzkUdvoLc-7cz2ryM5wleYCmld8rZuRx4adm6sk5D1wgFQcikS6Kxt0LbmBWi7F120sIi2Ym8bbqi93GRZPZ4hH92R7ku5AQ_wpj-im9RDq20J-NCPVbiPoS84vUtqQ-EQAPkUDkJTCLqkbE/s1872/PXL_20250908_165811455~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1872" data-original-width="1241" height="296" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ0wB9xvoFBf2ANVWgGR0BIkVRXGnnWQrEXu5tlXzi3_yNzkUdvoLc-7cz2ryM5wleYCmld8rZuRx4adm6sk5D1wgFQcikS6Kxt0LbmBWi7F120sIi2Ym8bbqi93GRZPZ4hH92R7ku5AQ_wpj-im9RDq20J-NCPVbiPoS84vUtqQ-EQAPkUDkJTCLqkbE/w195-h296/PXL_20250908_165811455~2.jpg" width="195" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgj56xYzQTWGQX5aZFKTqi_2M0sKsFzzAI5JExEMhbJgfRQMUuC9xDxqP4sgqLuBkcZYZjzEZ97haXEfPoeAJ0rIXYSXsK5yrOplIe9DokuXVoUrjNnbMAUaKvwyYP_RxzeGk9sLqCYpyGGjlymA5vgh_WmA7GVzeQ3n47YwwkSB_dnuGGSfAjICjkfrgA/s1870/PXL_20250908_212112289~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1870" data-original-width="1126" height="299" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgj56xYzQTWGQX5aZFKTqi_2M0sKsFzzAI5JExEMhbJgfRQMUuC9xDxqP4sgqLuBkcZYZjzEZ97haXEfPoeAJ0rIXYSXsK5yrOplIe9DokuXVoUrjNnbMAUaKvwyYP_RxzeGk9sLqCYpyGGjlymA5vgh_WmA7GVzeQ3n47YwwkSB_dnuGGSfAjICjkfrgA/w180-h299/PXL_20250908_212112289~2.jpg" width="180" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN38s_EKF2XcL16zdLRMZ90xuFLBElyCM9Jr22jZGEGq2KXpkEogh9x-U4I29iX8s2bhZIzwqe4xaigDpEphoe85bESt_MMgKi19Gyb2hRJLSW4nZTXyu6V5qx0SklN_P-9t69BXNxp_icUZDQubf5aGqi6W9yUHzMLUDXXPCjOkmz5-6x5yWmkeqime4/s1983/PXL_20250908_170143216~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1983" data-original-width="1252" height="298" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN38s_EKF2XcL16zdLRMZ90xuFLBElyCM9Jr22jZGEGq2KXpkEogh9x-U4I29iX8s2bhZIzwqe4xaigDpEphoe85bESt_MMgKi19Gyb2hRJLSW4nZTXyu6V5qx0SklN_P-9t69BXNxp_icUZDQubf5aGqi6W9yUHzMLUDXXPCjOkmz5-6x5yWmkeqime4/w188-h298/PXL_20250908_170143216~2.jpg" width="188" /></a></div>This Blade 180CFX rotor has thrust bearings and has zero slop of the feathering shaft, as is, without flanged washers. When you look up the rotor dimensions chart, you see a 0.25 mm hub-grip gap, but this gap is filled by the rubber grommet fully. As shown in the dimension chart, the 180CFX's yoke link is (11.3+11.2)-(10.8+10.7)=1 mm longer than the production build's Infusion180 DFC link. So, the servo link needs tightening a few turns, or equivalently increasing "servo" PWM in the avionics computer configuration.&nbsp;<div><br /></div><div>The installation is more complex with thrust bearings than the production build without thrust bearings. Production cannot use the thrust bearings unless an assembly line has been trained for it.&nbsp;</div><div><br /></div><div class="separator" style="clear: both; text-align: left;">The Flycolor Fairy 20A main rotor ESC's Startup setting can not be the same as the production build's FVT ESC. The 1.25 setting produces oscillation and cannot spool up, and the lower the Startup setting, the less oscillation. The 0.5 setting is insufficient when the battery is half discharged, as shown in the following test. The first punch-up is good. All other punch-ups after the first one have fatigue and momentary failures indicated by the non-increasing altimeter reading.&nbsp;</div><div class="separator" style="clear: both; text-align: center;">
+    
+    
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOc_B_0G6t5X7Uaj5t9USBKV_Ag-HD2rnsWKiw-F5dt2vBWXPMr6Jer3VOOKJIsWls3-WJMdj6uz3tSKpA8vPRXFp8Im_cB_iftTXwghGYMV7DavnXmnjXeDnYteydPUCPPpL-y96cj-BVtkhpixRo3gcwsflBGXpdV4u-JXbREtYKz6ArkKAtdRSslok/s3024/PXL_20241130_211401274~2.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1826" data-original-width="3024" height="306" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOc_B_0G6t5X7Uaj5t9USBKV_Ag-HD2rnsWKiw-F5dt2vBWXPMr6Jer3VOOKJIsWls3-WJMdj6uz3tSKpA8vPRXFp8Im_cB_iftTXwghGYMV7DavnXmnjXeDnYteydPUCPPpL-y96cj-BVtkhpixRo3gcwsflBGXpdV4u-JXbREtYKz6ArkKAtdRSslok/w506-h306/PXL_20241130_211401274~2.jpg" width="506" /></a>
+      <table border="1" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="247" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-D-NF_b9wyBQ.jpg" width="425" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-D-NF_b9wyBQ/yt-D-NF_b9wyBQ.mp4<br />https://archive.org/download/yt-D-NF_b9wyBQ/yt-D-NF_b9wyBQ.ia.mp4</td></tr></tbody></table></div>0.5 Startup (same as production build) works for the tail motor with Flycolor Fairy20A .<div><br />However, the false solution 1.0 Startup for the main motor can still produce failure of spoolup, and the false workaround of paused spool-up at -93 from 97.8, as pictured, with false workaround video here on the right (struggling spoolup for 30 seconds of the first minute), with the very same battery and the same starting voltage as the previous test with 0.5 Startup. It shows 4 consecutive punch-ups over the course of the mission, lasting nearly 10 minutes.<div class="separator" style="clear: both; text-align: center;">
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyi4IKGB5avBjNZm7qHbTceELovzeCBedfSUoXwsx0iRYZtONK6XNS3_QOhbivmBS1N0VEYKnV7Y4o4gJkcgabTVMs7oDi-1fetv02EccBQuoB2dYVnOA5RD3XoFhyphenhyphenxPHEQ0crwLQx4iIoS4wWAfLKrVvc5386X3X56uXEc2RnEigoUMoE9jsap0M8SWk/s1272/PXL_20250913_120656808~2.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="884" data-original-width="1272" height="303" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyi4IKGB5avBjNZm7qHbTceELovzeCBedfSUoXwsx0iRYZtONK6XNS3_QOhbivmBS1N0VEYKnV7Y4o4gJkcgabTVMs7oDi-1fetv02EccBQuoB2dYVnOA5RD3XoFhyphenhyphenxPHEQ0crwLQx4iIoS4wWAfLKrVvc5386X3X56uXEc2RnEigoUMoE9jsap0M8SWk/w438-h303/PXL_20250913_120656808~2.jpg" width="438" /></a>
+    <table border="1" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="266" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-VhNloUnHJ98.jpg" width="456" /> <div style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-VhNloUnHJ98/yt-VhNloUnHJ98.mp4<br />https://archive.org/download/yt-VhNloUnHJ98/yt-VhNloUnHJ98.ia.mp4</div></td></tr></tbody></table>
+    
+    </div><br /></div><div>The last test video had a tremor from 8:36 (12 seconds after the start of diving) to 8:41, if you pay attention to the tree top line while not looking directly at it for the vibration with the full-size video. It is well known that human peripheral vision is more sensitive to light intensity and flickering.</div>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNAldQQEpiL2OL6Bys37j3eX6AsKg-_8Q15GLtH7Z2GGamdlJLfjLmOkeyB6wcFrtAN5q_HmOanM-Di22UVawlyvDUcV34YVSni5KAvPC0S37OeN0HtDVuwBCeHW_n_oIJAUh20LjnUbT7aKs9dVFjdHof_cVhRJ81rpQ102CMElF182N2Qn9nwxw4LoQ/s1920/PXL_20250912_220523588~3%20(1).jpg" style="margin-left: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="702" data-original-width="1920" height="344" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiNAldQQEpiL2OL6Bys37j3eX6AsKg-_8Q15GLtH7Z2GGamdlJLfjLmOkeyB6wcFrtAN5q_HmOanM-Di22UVawlyvDUcV34YVSni5KAvPC0S37OeN0HtDVuwBCeHW_n_oIJAUh20LjnUbT7aKs9dVFjdHof_cVhRJ81rpQ102CMElF182N2Qn9nwxw4LoQ/w939-h344/PXL_20250912_220523588~3%20(1).jpg" width="939" /></a></div><div>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf1cZX18zu0XHkRQtslttt4BDrqs4n8CRmpy38akiN1vrc5jwWwazwAEOQwr9re9wCBX88NhKY6L2UBQ2iw6EMSV4Q1VrVuYnjywLra_p1fjylC-Ba8kyMRhPGn6Yd7QAgI3fGFiyrwbaW-3uy2yNB4tmuFFw7fwyZ9otV_OnS7pjpqLe5BYYQu3nd3tU/s3554/PXL_20250912_220435918~4%20(1).jpg" style="margin-left: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="1266" data-original-width="3554" height="333" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf1cZX18zu0XHkRQtslttt4BDrqs4n8CRmpy38akiN1vrc5jwWwazwAEOQwr9re9wCBX88NhKY6L2UBQ2iw6EMSV4Q1VrVuYnjywLra_p1fjylC-Ba8kyMRhPGn6Yd7QAgI3fGFiyrwbaW-3uy2yNB4tmuFFw7fwyZ9otV_OnS7pjpqLe5BYYQu3nd3tU/w938-h333/PXL_20250912_220435918~4%20(1).jpg" width="938" /></a>
+    
+    <br />
+    <div>When I reduced the yoke's gap with 2 layers of clear tape on the yoke swash links (4 layers filling for each link), the tremor persisted, raw video on the left, post-stabilized on the right. The tremor is between 0:12 and 0:17 during punch-out in the video, and the tremor frequency is faster than what PID vibration can produce.</div>
+      
+      <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td style="font-size: 0.8em; margin-top: -0.8em;">
+        <img height="260" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-IN3-jYNa9xE.jpg" style="padding: 0em;" width="451" /> 
+        <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -1.5em;"><br />https://archive.org/download/yt-IN3-jYNa9xE/yt-IN3-jYNa9xE.mp4<br />https://archive.org/download/yt-IN3-jYNa9xE/yt-IN3-jYNa9xE.ia.mp4</div></td></tr></tbody></table>
+      
+      <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td style="font-size: 0.8em; margin-top: -0.8em;">
+        <img height="261" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-jCQ3AezRLrc.jpg" style="padding: 0em;" width="452" /> 
+        <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -1.5em;"><br /> https://archive.org/download/yt-jCQ3AezRLrc/yt-jCQ3AezRLrc.mp4<br />https://archive.org/download/yt-jCQ3AezRLrc/yt-jCQ3AezRLrc.ia.mp4</div></td></tr></tbody></table>
+      
+      <div>The tremor can be diagnosed on tethered hovering with non-zero collective pitch when I feel like my hand is holding a sonic cavitation machine when it is operating.&nbsp;<br /></div><div>
+      The punch-out tremor was not caused by rotor imbalance, as the 5th break-in mission's dive (vertical free fall) gyro graph shows here.</div><div class="separator" style="clear: both; text-align: center;">
+        <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8pdeWEFgkRCdg6LQFPis47JfkKiCm2kksN6XdXI_c4hRrxPtC1MidUCU5y_I_VPnkiMv0T5ymEKUtmKxQgWSJ8kD1a5Hrv-WNY7jvS_IrIVWq9nMkhuUvZUmt5WLgR1QyrC2Wh3tonSKJy779GxrmOYOWmg9lQBJFUrzhGolO467CKmJNEs-DasccZ5Y/s1227/Screenshot%202025-09-19%2010.53.09.png" style="margin-left: 0em; margin-right: 0em; test-align: left;"><img border="0" data-original-height="883" data-original-width="1227" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8pdeWEFgkRCdg6LQFPis47JfkKiCm2kksN6XdXI_c4hRrxPtC1MidUCU5y_I_VPnkiMv0T5ymEKUtmKxQgWSJ8kD1a5Hrv-WNY7jvS_IrIVWq9nMkhuUvZUmt5WLgR1QyrC2Wh3tonSKJy779GxrmOYOWmg9lQBJFUrzhGolO467CKmJNEs-DasccZ5Y/w1051-h756/Screenshot%202025-09-19%2010.53.09.png" width="1024" /></a></div><div class="separator" style="clear: both; text-align: center;"><br /></div><div class="separator" style="clear: both; text-align: center;"><br /></div><div class="separator" style="clear: both; text-align: center;"><br /></div>
+    
+    <div>
+      <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;">
+      <tbody>
+        <tr><td style="font-size: 0.8em; margin-top: -0.8em;"><img height="252" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-7rADXHnixbQ.jpg" width="459" /><br />https://archive.org/download/yt-7rADXHnixbQ/yt-7rADXHnixbQ.mp4<br />https://archive.org/download/yt-7rADXHnixbQ/yt-7rADXHnixbQ.ia.mp4</td></tr>
+      </tbody>
+      </table>The punch-out tremor persisted into the 5th break-in's video is on the right, its gyro graphs below. The video has been trimmed by 3 minutes and 35 seconds. The timestamp 04:40 in the gyro graph corresponds to the video's 00:05; the timestamp 04:49 in the gyro graph corresponds to the video's 00:14.</div><div><br /></div><div>The tremor is caused purely by the yoke link because the tremor only occurs when the yoke link works under stress during the high-G pullout of the dives, not during vertical freefall when the yoke link barely exerts any force.&nbsp;&nbsp;<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_Nl1X2MiLDSBL4oXneUlsL0SbQNlsk8Z8UoIPEQCCC-CLX2Ytp9p4j7l71mK63zQxsamv_PdZnFKVAkzlSQ0nqFshGUNBHZwdYQTmQsjeII2nXn0Bd_s2E7aztWM9z4VtDyGqoYvpI4FIzY-kETBleNdK95GYJljyFPLMOrhpieP-kjHCGcHDVeVVZVw/s1234/Screenshot%202025-09-19%2010.55.19.png" style="margin-left: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="887" data-original-width="1234" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_Nl1X2MiLDSBL4oXneUlsL0SbQNlsk8Z8UoIPEQCCC-CLX2Ytp9p4j7l71mK63zQxsamv_PdZnFKVAkzlSQ0nqFshGUNBHZwdYQTmQsjeII2nXn0Bd_s2E7aztWM9z4VtDyGqoYvpI4FIzY-kETBleNdK95GYJljyFPLMOrhpieP-kjHCGcHDVeVVZVw/w1069-h768/Screenshot%202025-09-19%2010.55.19.png" width="1024" />
+          
+          </a><br /><div class="separator" style="clear: both; text-align: center;"><br /></div><table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;">
+    
+    
+      </table><table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;">
+        <tbody>
+          <tr><td><img height="253" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-ZUzK-HDb7zc.jpg" width="463" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-ZUzK-HDb7zc/yt-ZUzK-HDb7zc.mp4<br />https://archive.org/download/yt-ZUzK-HDb7zc/yt-ZUzK-HDb7zc.ia.mp4</td>
+          </tr>
+        </tbody>
+      </table>
+      
+      The punch-out tremor persisted into the 7th break-in's video is on the right, its gyro graphs below. The video has been trimmed by 1 minute and 23 seconds. The timestamp 01:37 in the gyro graph corresponds to the video's 00:14.&nbsp;</div><div><br /></div><div>Again, the tremor is caused purely by the yoke link because the tremor only occurs when the yoke link works under stress during the high-G pullout of the dives, not during vertical freefall when the yoke link barely exerts any force.<br /><div class="separator" style="clear: both; text-align: center;">
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKCMju7iwQRpM4WzRkTb3Xo3m4LuHgjoHWCqjfXMjLsrJiasNGjk-nyE8jy3MA2f2fV6GghVozdfe9n7QmjaacbWyDeb3-Iy_h1mG3a0pc1Ll9jhNF2WDqzY9-0EDR54lzbQ4EIm0dgrFH0oM10Uc29GjoPLeu7YHQz1AFMZJhqG4-cgu1dCMe5lL6zhE/s1231/Screenshot%202025-09-19%2020.27.44.png" style="margin-left: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="885" data-original-width="1231" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKCMju7iwQRpM4WzRkTb3Xo3m4LuHgjoHWCqjfXMjLsrJiasNGjk-nyE8jy3MA2f2fV6GghVozdfe9n7QmjaacbWyDeb3-Iy_h1mG3a0pc1Ll9jhNF2WDqzY9-0EDR54lzbQ4EIm0dgrFH0oM10Uc29GjoPLeu7YHQz1AFMZJhqG4-cgu1dCMe5lL6zhE/w1057-h760/Screenshot%202025-09-19%2020.27.44.png" width="1024" /></a>
+          
+          </div><div><div><br /><div><br /><div class="separator" style="clear: both; text-align: left;">Pictured here is the same hub that produced the tremor video, but with the production DFC link and grips swapping in.</div></div><div class="separator" style="clear: both; text-align: center;">
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZpG2sk0WePvrKzCEaVwwZaBHzyeUzSwNkJ41A_3Dgp55r5Q3FG4J0iF6LxjvXf0_WrLznf32qJZ4oVjHp1vggMC50roljVK4YlFrnmZSHXXOolI0Q68-vli36GxTcrcMuvfqsa5Oom5kUsidsHHToSE_ZlhiwqU06ZfOwU8MbicxUrWx0E9fGtygGcpE/s3551/PXL_20250915_122526859~3.jpg" style="clear: left; float: left; margin-bottom: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="1396" data-original-width="3551" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZpG2sk0WePvrKzCEaVwwZaBHzyeUzSwNkJ41A_3Dgp55r5Q3FG4J0iF6LxjvXf0_WrLznf32qJZ4oVjHp1vggMC50roljVK4YlFrnmZSHXXOolI0Q68-vli36GxTcrcMuvfqsa5Oom5kUsidsHHToSE_ZlhiwqU06ZfOwU8MbicxUrWx0E9fGtygGcpE/w1034-h407/PXL_20250915_122526859~3.jpg" width="1024" /></a></div><div class="separator" style="clear: both; text-align: center;">
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif9BVms16EZK1CshD3pUcX9gRmVBAH9Rg6IjEC0Bczw1hG6AQTgw39qyzJNrPOpjvHzNl0i3eTr8Ts5A90T_u-Ie6-FXTT2ueQztXoTv54v0LF09gjDvWDaFzYFs7XDvBUutnXqSMuUPh_TLWOwnUOyiHgATOpWN8OCpmgeBT7rfhznrwQ4TqpLZJidQ0/s3869/PXL_20250915_122555679~3.jpg" style="clear: left; float: left; margin-bottom: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="1428" data-original-width="3869" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEif9BVms16EZK1CshD3pUcX9gRmVBAH9Rg6IjEC0Bczw1hG6AQTgw39qyzJNrPOpjvHzNl0i3eTr8Ts5A90T_u-Ie6-FXTT2ueQztXoTv54v0LF09gjDvWDaFzYFs7XDvBUutnXqSMuUPh_TLWOwnUOyiHgATOpWN8OCpmgeBT7rfhznrwQ4TqpLZJidQ0/w1031-h380/PXL_20250915_122555679~3.jpg" width="1024" /></a>
+    </div>Video verification is here: raw video on the left, post-stabilized on the right, taken immediately before the 2 pictures above. There is no tremor between 0:12 and 0:17 during punch-out. There were no modifications to the craft other than the 90us PWM points compensating for the extra yoke link length, as evident by the consecutive video sequence numbers S0001, S0002 (landing), S0003 (takeoff), and S0004. Correct RPMs for temperature 74F for S0001 and 64F for S0004.<div class="separator" style="clear: both; text-align: center;">
+          <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="258" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-6dLRuDuAau4.jpg" width="470" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-6dLRuDuAau4/yt-6dLRuDuAau4.mp4<br />https://archive.org/download/yt-6dLRuDuAau4/yt-6dLRuDuAau4.ia.mp4</td></tr></tbody></table>
+          <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="259" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-D4dgqq7LnnY.jpg" width="474" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-D4dgqq7LnnY/yt-D4dgqq7LnnY.mp4<br />https://archive.org/download/yt-D4dgqq7LnnY/yt-D4dgqq7LnnY.ia.mp4</td></tr></tbody></table></div>
+          
+          The minimal punch-out tremor (undetectable in video<span style="box-sizing: border-box; margin: 0px; padding: 0px;">) of the 3rd break-in mission in the&nbsp;<a href="" target="_blank">production build</a>&nbsp;verification videos is here, with half the noise amplitude of the 180CFX's 5th break-in mission and 70% of the noise amplitude of</span>&nbsp;the 180CFX's 7th break-in mission. The amplitude is about the same as the diving tremor amplitude of the 5th break-in mission with the 180CFX.</div></div><div class="separator" style="clear: both; text-align: center;">
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioduRWm3w-YXRE1NcglpDEfLiYJeLlQNoRr2kOCCHijbQlXq7UFxtEm4EyccHJiyq0n65A5b0jCQuBl7487rvkTAS2gGIQWTVuVQ5xX9CJ4lufziDDYdkLFBnMN04zA8T_2Z3cwomDi-iNQhcnyHMC_cGr52WsSbkhU1Hx-kOHILak4ixz3PSBL6FxaLw/s1231/Screenshot%202025-09-19%2011.04.51.png" style="margin-left: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="886" data-original-width="1231" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEioduRWm3w-YXRE1NcglpDEfLiYJeLlQNoRr2kOCCHijbQlXq7UFxtEm4EyccHJiyq0n65A5b0jCQuBl7487rvkTAS2gGIQWTVuVQ5xX9CJ4lufziDDYdkLFBnMN04zA8T_2Z3cwomDi-iNQhcnyHMC_cGr52WsSbkhU1Hx-kOHILak4ixz3PSBL6FxaLw/w1096-h789/Screenshot%202025-09-19%2011.04.51.png" width="1024" /></a>
+    </div><div class="separator" style="clear: both; text-align: center;"><br /></div></div>This concludes the improper substitution with Blade180 CFX (the original Blade180) yoke and grips; this reaffirms the indispensable 0.75 startup and 0.25 P settings of the Flycolor ESC.<div><br /></div><div><div><div><h2>"Helicopter-Grade" Cyclic Servos Are Not Appropriate Due To High I-Gain</h2><div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTLfBzAxfGkMzAgh8-U58UnFKfeOMOgDrpuoNnWKjkMmf1cMTKuH-sDyH1Exg5g8d6DfaHWx8eGjLya3wCOPx44cvybXKuxtoXbM0RRnqndpvH2XdJfcstqw0WqAWeYJNfJ5Q4bo01Aag/s1600/Screenshot_2020-03-29_19-23-56.png" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" data-original-height="315" data-original-width="508" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhTLfBzAxfGkMzAgh8-U58UnFKfeOMOgDrpuoNnWKjkMmf1cMTKuH-sDyH1Exg5g8d6DfaHWx8eGjLya3wCOPx44cvybXKuxtoXbM0RRnqndpvH2XdJfcstqw0WqAWeYJNfJ5Q4bo01Aag/s1600/Screenshot_2020-03-29_19-23-56.png" /></a>The high I-gain of the E-Fligh S-60 slows servo response time to gain precision.<br />For terminal speed divings that need fast PID loops adjustments, the solution is to use 194% P gains in CC3D to buy time for the servo in a dedicated, special "dive mode", which should be meticulously applied before the diving or during the long dive by turning the the switch lever to the middle position. The diving with the S-60 servos is the video below. The pilot needs to be trained to flip the mode switch all the way down back to normal acro mode between 0:28 and 0:30 to produce a seamless video. Because this switching has a very small window time, the normal acro mode is set up to be at the low extreme end of the 3 position switch in the Converged-AIoT.uav , so that the switching back action can be swift.<br /><br /><br /><br /><br /></div>
+        
+     <table border="0" style="clear: left; float: left; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+       <img height="300" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-y5TyUJgUsNg.jpg" style="padding: 0em;" width="477" />
+       <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-y5TyUJgUsNg/yt-y5TyUJgUsNg.mp4<br />https://archive.org/download/yt-y5TyUJgUsNg/yt-y5TyUJgUsNg.ia.mp4</div></td></tr></tbody></table>
+        
+    <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px; text-align: center;"><tbody><tr><td>
+      <img height="300" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-eBw200KLlp4.jpg" style="padding: 0em;" width="473" />
+      <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-eBw200KLlp4/yt-eBw200KLlp4.mp4<br />https://archive.org/download/yt-eBw200KLlp4/yt-eBw200KLlp4.ia.mp4</div></td></tr></tbody></table>
+        
+        
+        
+        <div>
+    
+    Alternatively, the video with extra 94% gain with vibrations can be edited out post-production, as video on the right.
+    
+    </div><div><br />The alternative Spektrum H2070T servo for the prototype fuselage does not have the high-I-gain problem and is fully compatible with the Emax 9051 servo.</div></div></div><div><div><table><tbody><tr><td>The substitute Spektrum 2070t servos add&nbsp; 6.5 grams even&nbsp;though the scale shows extra 7.5 grams. The calculation is 7.5g + 0.2g untrimmed left side servo rod - 0.6g brackets - 0.6g screws(3 on the servo arms and 4 on brackets) = 6.5g.<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixpBGr4qupuf9xpvOilZx2hbDPhbBg_yilQTseEDgeHM-S1qtr46lmkcWniUlzl4k1un7x2Karwd6-nrdcBgT0f0YAji1RClyvrQi78Bihc9g6O9LHcNViTwooZ9W01QTrQL6ri_8U-aQ/s2048/IMG_20200625_140344_3.jpg" style="clear: right; margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1099" data-original-width="2048" height="274" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixpBGr4qupuf9xpvOilZx2hbDPhbBg_yilQTseEDgeHM-S1qtr46lmkcWniUlzl4k1un7x2Karwd6-nrdcBgT0f0YAji1RClyvrQi78Bihc9g6O9LHcNViTwooZ9W01QTrQL6ri_8U-aQ/w510-h274/IMG_20200625_140344_3.jpg" width="510" /></a><br />When using 2070t servos, the servo-swash links has an arm length of 13mm and 1000us servo travel of 83.3 degrees, both exaggerate the servo travel.&nbsp;</td><td><span style="color: black;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggtNeiBn3D_9NFYdES2nKfT3aQfX-XuK7RYE6roxb9ifcSubBsQhNNstfu9uX91w1wKpakqmGd9AgdlZR7ZWlt0-QmEJI7LuEda5qz2RVuSWvK0Lprvo0nG3FjYBK_1CnkfVCfjigf6mc/w873-h975-no/?authuser=0" style="clear: right; margin-left: 1em; margin-right: 1em;"><img border="0" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEggtNeiBn3D_9NFYdES2nKfT3aQfX-XuK7RYE6roxb9ifcSubBsQhNNstfu9uX91w1wKpakqmGd9AgdlZR7ZWlt0-QmEJI7LuEda5qz2RVuSWvK0Lprvo0nG3FjYBK_1CnkfVCfjigf6mc/w286-h320/?authuser=0" width="286" /></a><br />The android protractor app in picture shows the turning angle at 119.6 degrees - 36.3 degrees = 83.3 degrees.</span></td></tr></tbody></table><br /></div><div>
+        
+        To compensate the exaggerated servo travel, the servo PWM range per direction needs to be attenuated to 500us x 12mm/13mm x 83.1degree/83.3degree =&nbsp; 460us .&nbsp; The following video on the left is with Spektrum 2070T servos on the cyclic swashplate performs, with CC3D.&nbsp; The video on the right is without proper attenuation.</div><div>
+    <table border="0" style="clear: left; float: left; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="363" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-upqED-hF6A8.jpg" width="477" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-upqED-hF6A8/yt-upqED-hF6A8.mp4<br />https://archive.org/download/yt-upqED-hF6A8/yt-upqED-hF6A8.ia.mp4</td></tr></tbody></table>
+    <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px; text-align: center;"><tbody><tr><td><img height="361" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-y2iRtDIjkW8.jpg" width="473" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-y2iRtDIjkW8/yt-y2iRtDIjkW8.mp4<br />https://archive.org/download/yt-y2iRtDIjkW8/yt-y2iRtDIjkW8.ia.mp4</td></tr></tbody></table>
+        
+        </div><div><div class="separator" style="clear: both; font-size: large; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTxvlHDhXMQciyLpzY9CgZ8gIUWPiwRIfi1IVOlEcsQAs79c-ZFF2pichGIMPBG2ITiQStVPkNqrxNLIYKw5FlhuwoBy1y826z26MFuxKC5BwgZqMe_sh15QJQdktBXxKwNeqQ6sE0KRq5TzaH-ur8vsbJ5NuJ3GgY0DwYn9HT_FIeKAilmNBQB74HQiI/s556/PXL_20260730_220308789~3.jpg" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" data-original-height="434" data-original-width="556" height="250" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTxvlHDhXMQciyLpzY9CgZ8gIUWPiwRIfi1IVOlEcsQAs79c-ZFF2pichGIMPBG2ITiQStVPkNqrxNLIYKw5FlhuwoBy1y826z26MFuxKC5BwgZqMe_sh15QJQdktBXxKwNeqQ6sE0KRq5TzaH-ur8vsbJ5NuJ3GgY0DwYn9HT_FIeKAilmNBQB74HQiI/s320/PXL_20260730_220308789~3.jpg" width="320" /></a></div><br />TODO: DSPower (and its OEM) 4.3-gram servos need to be tested to ensure they meet the standard F3P servo speed and precision.<br /></div><div><br /></div>Both the very first picture&nbsp;<span style="box-sizing: border-box; margin: 0px; padding: 0px;">in this web page chapter with the OEM red sticker and the&nbsp;<a href="" target="_blank">build note</a>'s picture with the DSPower orange sticker show that the mounting pattern of this newcomer servo is identical to that of the&nbsp;</span>EMAX9051.&nbsp;</div><div><br /></div><div>The close-up picture of the DSPower servo's orange sticker is here on the right.<br /><div style="font-size: large;"><br /></div><div><div style="font-size: medium;"><br /></div></div>
+    <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+      <img height="305" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-mfFMmObQYiU.jpg" style="padding: 0em;" width="415" />
+      <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://archive.org/download/yt-mfFMmObQYiU/yt-mfFMmObQYiU.mp4<br />https://archive.org/download/yt-mfFMmObQYiU/yt-mfFMmObQYiU.ia.mp4</div>
+      </td></tr></tbody></table>
+    <h2 style="text-align: left;">Canted Tail Rotor Setting Solves "Thrubbling"</h2><div><div>
+    The build's helicopter tail rotor is not on the rotation plane of the main rotor. It has a small right-roll torque on the craft, and the gyroscopic precession makes it tilt backward and fly backward. The parasitic torque increases as the throttle increases. The pullback problem can be discovered in racing mode with sudden maximum throttle, where the tilt backward happens between 0:31 and 0:33. Just 2 seconds of pullback already sends the craft away from the car where it hovers initially. Then a forceful pitch down is applied in a panic at 0:33. At the end of second 33, the car is seen in front of the craft, compared to it is on the side of the craft at the beginning of the punch-up. Please notice that the tilt angle is barely perceived, lowering horizon for about half an inch when viewing this video on computer monitor. That means FPV pilot can not notice the problem is occurring. <br /></div><div>On a high-wind day, the throttle may need to be kept high throughout the mission, and that causes the fly-away. The actual fly-away video footage shows traveling over roads and people, which was unlawful. It is only resolved when the throttle is lowered. </div><div><br />
+    
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnpXf8rBSDyit73T4cLPaqNGJlaybI8RaJ6A1WOye6M0TFN4qqYwCDSacIBC8pkEC11Z3-hTvhVUVgOTk9hHYxyZxN8MtoKxLLGwphkhQpqbBYrwFwqGzbTJc9GDFwMq9BrNSLKeNRAx03jfrFuRNd66SctIVoVGMubGA0B8hSXm62mhX3TFumRW43kBY/s695/IMG_20180913_182353_4%20(1).jpg" style="clear: right; float: right; margin-bottom: 0em; margin-right: 0em;"><img border="0" data-original-height="695" data-original-width="445" height="485" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgnpXf8rBSDyit73T4cLPaqNGJlaybI8RaJ6A1WOye6M0TFN4qqYwCDSacIBC8pkEC11Z3-hTvhVUVgOTk9hHYxyZxN8MtoKxLLGwphkhQpqbBYrwFwqGzbTJc9GDFwMq9BrNSLKeNRAx03jfrFuRNd66SctIVoVGMubGA0B8hSXm62mhX3TFumRW43kBY/w311-h485/IMG_20180913_182353_4%20(1).jpg" width="311" /></a>
+  The solution is the canted angle same as the Seahawk helicopter's design, pictured on the right. The fix has been verified line-of-sight, below, and the maximum throttle punch-up at 0:30-0:33 happens rather uneventfully, straight up.
+  
+  <table border="0" style="margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="346" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-T6ydp4i8WOQ.jpg" width="638" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-T6ydp4i8WOQ/yt-T6ydp4i8WOQ.mp4<br />https://archive.org/download/yt-T6ydp4i8WOQ/yt-T6ydp4i8WOQ.ia.mp4</td></tr></tbody></table></div></div><div><div><br /></div></div><div><br /></div><div><div>
+        <table border="0" style="clear: right; float: right; font-size: medium; margin-bottom: 0em; margin-left: 0em; margin-right: 0em; margin-top: 0em; margin: 0px;"><tbody><tr><td>
+          <img height="275" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-ZzkbXQ4Wy54.jpg" style="padding: 0em;" width="425" />
+          
+        <div style="font-size: 0.8em; line-height: 1.2em; margin-top: -0.5em;">https://www.youtube.com/watch?v=ZzkbXQ4Wy54</div></td></tr></tbody></table>
+        
+        <h2 style="clear: none;"><span style="font-size: large;">Adhere To Build Notes For Correct CG; Use Care Substituting</span></h2><div style="clear: none; font-size: medium;"></div>
+      During the prototype build with the&nbsp;&nbsp;<a href="https://nocomputerbutphone.blogspot.com/2021/04/spool-up-transient-programming.html" rel="nofollow" style="font-size: medium;" target="_blank">substitute camera Insta360 Go</a>, it was discovered that moving CG forward stabilized the diving, as seen&nbsp;<a href="https://youtu.be/wPSgL3bI8V4" rel="nofollow" style="font-size: medium;" target="_blank">here</a>.&nbsp;</div><div><br /></div><div>When using the substitute Runcam Hybrid2, which weighed the same as Insta360 but distributed weight rearward 6cm on the recording board that weighs 5.4g and without the 3.5g custom bracket and without the 2-gram Caddx Ant camera, and with the 49-gram, 450mah, battery front close to the battery cavity front edge, the unstable dive is shown in videos here.<br /><br />The loss of head-down torque with the Runcam Hybrid2 setup was 5.4gx6cm+(2g+3.5g)x9cm = 81.9g-cm, equivalent to having an 81.9gram-cm/30cm=2.7gram heavier tail motor.</div><div><br />The weights of the substitute components are in the pictures below.</div><div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1KUbsio0FgJFvWR08NJPduj6DCspagSDez4767U8LzRqV9WYoyBAC9vg6zuTyTdeqtlfsfQebugcV4eSR1BaTL5I-0M7CF8IMN_YCcN3dpWrP3NLXbGC7EZJXj5PAhkIbMB0GehQtyBjM5elykMpSrO2D37dCqX7ZmNvwBpjlKgiDXk0_2-blrmu2/s3067/IMG_20210721_200752~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="3067" data-original-width="1708" height="284" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1KUbsio0FgJFvWR08NJPduj6DCspagSDez4767U8LzRqV9WYoyBAC9vg6zuTyTdeqtlfsfQebugcV4eSR1BaTL5I-0M7CF8IMN_YCcN3dpWrP3NLXbGC7EZJXj5PAhkIbMB0GehQtyBjM5elykMpSrO2D37dCqX7ZmNvwBpjlKgiDXk0_2-blrmu2/w154-h284/IMG_20210721_200752~2.jpg" width="154" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgkGx5ZCZPdP-GmMYO0ZhfBru9-EVIqDDb9FX0NTk2rzzHZGg1jYnopH0NDB5VYP0AzMNLw6hYuWXOVmaIXUv6NKovaCF7Uewo5-f_JoibeiN8R0yR9K4pw2XV2h_LtRHHpzONUra5YTQlER-U9-eLae1dPWweFvsN3z6zzkAPqCvuY2_aIggfSctU/s1845/IMG_20220105_182304~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1845" data-original-width="1103" height="285" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgkGx5ZCZPdP-GmMYO0ZhfBru9-EVIqDDb9FX0NTk2rzzHZGg1jYnopH0NDB5VYP0AzMNLw6hYuWXOVmaIXUv6NKovaCF7Uewo5-f_JoibeiN8R0yR9K4pw2XV2h_LtRHHpzONUra5YTQlER-U9-eLae1dPWweFvsN3z6zzkAPqCvuY2_aIggfSctU/w167-h285/IMG_20220105_182304~2.jpg" width="167" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgngBFG4IXwK4IY8HXtd2WD_nb5npvln35ELoGnCR7r6HFFRJ4tli3kP7nsa8gBu15L9HwM1J4C7TghKFHPP57Pv7yqMAZJouCAv8lk506vZohQXdG4JYAeZAh50C9s_wPu3R1a3njYyAumbjaaYWdVxs34VWsuccWlkzx8hxzqX4hFRsHxy0hM3ZVZ/s2486/IMG_20211231_145749~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="2486" data-original-width="2140" height="286" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgngBFG4IXwK4IY8HXtd2WD_nb5npvln35ELoGnCR7r6HFFRJ4tli3kP7nsa8gBu15L9HwM1J4C7TghKFHPP57Pv7yqMAZJouCAv8lk506vZohQXdG4JYAeZAh50C9s_wPu3R1a3njYyAumbjaaYWdVxs34VWsuccWlkzx8hxzqX4hFRsHxy0hM3ZVZ/w242-h286/IMG_20211231_145749~2.jpg" width="242" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgtTXAthK1lvZ6C0JIvKvU_tAs8AHLWsoUymkF79nL6_vEk0BCCGL37QpayIDdExFYQts0djSh0fj4oY750xmJyqIh_S72fez1uWhvCyGwKWf8H_9TwP8qfMXXNkRgc09zsy9faVs1TIoFkls0aldMQs9bfrB3hOFKDC2DjD78aGwtjF1YAYVIa4Yg/s4418/IMG_20220102_160718_2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="3574" data-original-width="4418" height="295" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgtTXAthK1lvZ6C0JIvKvU_tAs8AHLWsoUymkF79nL6_vEk0BCCGL37QpayIDdExFYQts0djSh0fj4oY750xmJyqIh_S72fez1uWhvCyGwKWf8H_9TwP8qfMXXNkRgc09zsy9faVs1TIoFkls0aldMQs9bfrB3hOFKDC2DjD78aGwtjF1YAYVIa4Yg/w359-h295/IMG_20220102_160718_2.jpg" width="359" /></a></div><div><br /></div><div style="font-size: medium;"><div><br /></div><div>What's worse was that the loss of head-down torque disrupts the level travel pitch holding, as shown in the following videos.</div>
+    <table border="0" style="clear: left; float: left; margin-bottom: 0; margin-left: 0; margin-right: 0em; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="256" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-5_9rAXNI6Gg.jpg" width="467" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-5_9rAXNI6Gg/yt-5_9rAXNI6Gg.mp4<br />https://archive.org/download/yt-5_9rAXNI6Gg/yt-5_9rAXNI6Gg.ia.mp4</td></tr></tbody></table>
+      <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="256" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-kZ8Kl2xgJP0.jpg" width="466" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-kZ8Kl2xgJP0/yt-kZ8Kl2xgJP0.mp4<br />https://archive.org/download/yt-kZ8Kl2xgJP0/yt-kZ8Kl2xgJP0.ia.mp4</td></tr></tbody></table><div>For the substitute Runcam Hybrid2, the solution was to modify the 450mah battery with double-sided mounting tape and Velcro to protrude 2-3cm (about 1.5-2.5cm in the horizontal component), pictured here.</div>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRmzpx2GFilLKx7UvUHjW3oQh8ix94IcRFekgBlGdr_G3yWharv42T07ROPQ_9CIig3Ud4Euuja5o6CnpzQ14L7M3aMWBlRouYwGHhUb_n5UwaRB-guWUz0Ce8h4YtAYIVzu84Y50HV8qJVy-Twmx0N1M-d_ZfzbuZrBneYKdpfkgVmTxDk2_6P33i/s3027/IMG_20220508_120422_3.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="3027" data-original-width="2374" height="222" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRmzpx2GFilLKx7UvUHjW3oQh8ix94IcRFekgBlGdr_G3yWharv42T07ROPQ_9CIig3Ud4Euuja5o6CnpzQ14L7M3aMWBlRouYwGHhUb_n5UwaRB-guWUz0Ce8h4YtAYIVzu84Y50HV8qJVy-Twmx0N1M-d_ZfzbuZrBneYKdpfkgVmTxDk2_6P33i/w171-h222/IMG_20220508_120422_3.jpg" width="171" /></a>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgMCsZSjbzS583lPX71AvzMISFI1JrHyNBvww9J9unUSHgWweyJXdmd1VWDVkaqMCeDF3m3XwYxyjNGcfPOpx1PPs-7SA00hYgGOo9Q7mMI-lSO9RMLW3enZs9MzzVE6KuV_xQG6RrOSmc9km4GJRE4W3zznNtHjghC4_ktaCUAQyQGcbea-cOrn8H/s1554/IMG_20220105_190043~4.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1554" data-original-width="1317" height="222" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgMCsZSjbzS583lPX71AvzMISFI1JrHyNBvww9J9unUSHgWweyJXdmd1VWDVkaqMCeDF3m3XwYxyjNGcfPOpx1PPs-7SA00hYgGOo9Q7mMI-lSO9RMLW3enZs9MzzVE6KuV_xQG6RrOSmc9km4GJRE4W3zznNtHjghC4_ktaCUAQyQGcbea-cOrn8H/w184-h222/IMG_20220105_190043~4.jpg" width="184" /></a>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFxzENncJ2q-yquLcyt56SDtOeCqEBwXoMsgujJZuMiS9OI4uFvnvh8GdP23O7dvNDb210RyKOvMRq4Kck-VRzPAR3PhOXbCTLdXaGtI_qT8dYcKf9jkBDmJ3aycOgw-CPadzYAHGpHkUsCDXsKg6c6mbQoYClsa1uXoKciU8y6Gfqw00oj8Vm6Z1M/s3341/IMG_20220608_193332~5.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="3341" data-original-width="1722" height="221" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFxzENncJ2q-yquLcyt56SDtOeCqEBwXoMsgujJZuMiS9OI4uFvnvh8GdP23O7dvNDb210RyKOvMRq4Kck-VRzPAR3PhOXbCTLdXaGtI_qT8dYcKf9jkBDmJ3aycOgw-CPadzYAHGpHkUsCDXsKg6c6mbQoYClsa1uXoKciU8y6Gfqw00oj8Vm6Z1M/w111-h221/IMG_20220608_193332~5.jpg" width="111" /></a>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizJ9Vockz7JSahRZOi9SXEhvfcItUWbXN5EBFkYr14cpXMKZ8YurEqGFsrEuAWT7Nhzn6mTWJ4RDkqc2LehzoIYHZpJHAti1g-xKp6g69scJFBFKObW7L3mz9ZvgeXS6zirDofXQx3P39LQ-5zNCR82r1-Z_9aa7ukDIWuaA_oG0U6PwxAP0CL7v-f/s2097/IMG_20220609_173647~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1046" data-original-width="2097" height="230" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizJ9Vockz7JSahRZOi9SXEhvfcItUWbXN5EBFkYr14cpXMKZ8YurEqGFsrEuAWT7Nhzn6mTWJ4RDkqc2LehzoIYHZpJHAti1g-xKp6g69scJFBFKObW7L3mz9ZvgeXS6zirDofXQx3P39LQ-5zNCR82r1-Z_9aa7ukDIWuaA_oG0U6PwxAP0CL7v-f/w457-h230/IMG_20220609_173647~2.jpg" width="457" /></a>
+    </div><div style="font-size: medium;"><div>When tested with Runcam Hybrid2, there was no difference in aviation characteristics between 2cm and 3cm protrusion.&nbsp;</div><div><br /></div></div><div style="font-size: medium;">The congruent tail has the moment of inertia as</div><div style="font-size: medium;"><div>&gt;&gt;&gt; 0.007*(0.3**2) + 0.0048*(0.25**2)</div><div>0.00093&nbsp;kg &#183; m^2</div></div><div style="font-size: medium;"><br /></div><div style="font-size: medium;">The non-congruent motor, battery, and camera have the moment of inertia as the following calculations,</div><div style="font-size: medium;">&gt;&gt;&gt; #for production build plus tail</div><div style="font-size: medium;"><div>&gt;&gt;&gt; 0.0418*(0.075**2)(motor) + 0.0691*(0.133**2)(battery) + 0.0019*(0.117**2)(camera) + 0.0045*(0.076**2)(FC) + 0.008*(0.1**2)(ESC) + 0.02*(0.075**2)(fuselage) + 0.00093</div><div>0.002632 kg &#183; m^2</div><div><br /></div><div>&gt;&gt;&gt; #for prototype with Hybrid2 plus tail</div><div><div>&gt;&gt;&gt; 0.0501*(0.0819**2)(motor) + 0.049*(0.133**2)(battery) + 0.0127*(0.127**2)(camera) + 0.0026*(0.108**2)(VTX) + 0.0026*(0.108**2)(FC at bottom plate) + 0.008*(0.110**2)(ESC)&nbsp;+ 0.02*(0.0819**2)(fuselage) +&nbsp;0.00093</div><div>0.002629 kg &#183; m^2</div></div><div><br /></div><div>So, the production build's moment of inertia is almost the same as the prototype's and any substitution should try to match the same.</div></div></div></div></div></div>
+<div style='clear: both;'></div>
+</div>
+<div class='post-footer'>
+<div class='post-footer-line post-footer-line-1'>
+<span class='post-author vcard'>
+</span>
+<span class='post-timestamp'>
+at
+<meta content='https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html' itemprop='url'/>
+<a class='timestamp-link' href='https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html' rel='bookmark' title='permanent link'><abbr class='published' itemprop='datePublished' title='2017-12-28T13:27:00-08:00'>December 28, 2017</abbr></a>
+</span>
+<span class='post-comment-link'>
+</span>
+<span class='post-icons'>
+<span class='item-control blog-admin pid-719402160'>
+<a href='https://www.blogger.com/post-edit.g?blogID=2280375022478929221&postID=2066613901053180032&from=pencil' title='Edit Post'>
+<img alt='' class='icon-action' height='18' src='https://resources.blogblog.com/img/icon18_edit_allbkg.gif' width='18'/>
+</a>
+</span>
+</span>
+<div class='post-share-buttons goog-inline-block'>
+<a class='goog-inline-block share-button sb-email' href='https://www.blogger.com/share-post/2280375022478929221/2066613901053180032?https=true&target=email' target='_blank' title='Email This'><span class='share-button-link-text'>Email This</span></a><a class='goog-inline-block share-button sb-blog' href='https://www.blogger.com/share-post/2280375022478929221/2066613901053180032?https=true&target=blog' onclick='window.open(this.href, "_blank", "height=270,width=475"); return false;' target='_blank' title='BlogThis!'><span class='share-button-link-text'>BlogThis!</span></a><a class='goog-inline-block share-button sb-twitter' href='https://www.blogger.com/share-post/2280375022478929221/2066613901053180032?https=true&target=twitter' target='_blank' title='Share to X'><span class='share-button-link-text'>Share to X</span></a><a class='goog-inline-block share-button sb-facebook' href='https://www.blogger.com/share-post/2280375022478929221/2066613901053180032?https=true&target=facebook' onclick='window.open(this.href, "_blank", "height=430,width=640"); return false;' target='_blank' title='Share to Facebook'><span class='share-button-link-text'>Share to Facebook</span></a><a class='goog-inline-block share-button sb-pinterest' href='https://www.blogger.com/share-post/2280375022478929221/2066613901053180032?https=true&target=pinterest' target='_blank' title='Share to Pinterest'><span class='share-button-link-text'>Share to Pinterest</span></a>
+</div>
+</div>
+<div class='post-footer-line post-footer-line-2'>
+<span class='post-labels'>
+</span>
+</div>
+<div class='post-footer-line post-footer-line-3'>
+<span class='post-location'>
+</span>
+</div>
+</div>
+</div>
+<div class='comments' id='comments'>
+<a name='comments'></a>
+</div>
+</div>
+
+        </div></div>
+      
+</div>
+<div class='blog-pager' id='blog-pager'>
+<span id='blog-pager-newer-link'>
+<a class='blog-pager-newer-link' href='https://nocomputerbutphone.blogspot.com/2018/06/internet-as-community-needs-to-be.html' id='Blog1_blog-pager-newer-link' title='Newer Post'>Newer Post</a>
+</span>
+<span id='blog-pager-older-link'>
+<a class='blog-pager-older-link' href='https://nocomputerbutphone.blogspot.com/2017/07/c-programming-raspberry-pi-mqtt-drone.html' id='Blog1_blog-pager-older-link' title='Older Post'>Older Post</a>
+</span>
+<a class='home-link' href='https://nocomputerbutphone.blogspot.com/'>Home</a>
+</div>
+<div class='clear'></div>
+<div class='post-feeds'>
+</div>
+</div></div>
+</div>
+</div>
+<div class='column-left-outer'>
+<div class='column-left-inner'>
+<aside>
+</aside>
+</div>
+</div>
+<div class='column-right-outer'>
+<div class='column-right-inner'>
+<aside>
+</aside>
+</div>
+</div>
+</div>
+<div style='clear: both'></div>
+<!-- columns -->
+</div>
+<!-- main -->
+</div>
+</div>
+<div class='main-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<footer>
+<div class='footer-outer'>
+<div class='footer-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left footer-fauxborder-left'>
+<div class='fauxborder-right footer-fauxborder-right'></div>
+<div class='region-inner footer-inner'>
+<div class='foot no-items section' id='footer-1'></div>
+<table border='0' cellpadding='0' cellspacing='0' class='section-columns columns-2'>
+<tbody>
+<tr>
+<td class='first columns-cell'>
+<div class='foot section' id='footer-2-1'><div class='widget Profile' data-version='1' id='Profile1'>
+<h2>Networking Technical Insights With CCIE #18497, Emeritus</h2>
+<div class='widget-content'>
+<dl class='profile-datablock'>
+<dt class='profile-data'>
+<a class='profile-name-link g-profile' href='https://www.blogger.com/profile/07999495349338068039' rel='author' style='background-image: url(//www.blogger.com/img/logo-16.png);'>
+jcg1541
+</a>
+</dt>
+</dl>
+<a class='profile-link' href='https://www.blogger.com/profile/07999495349338068039' rel='author'>View my complete profile</a>
+<div class='clear'></div>
+</div>
+</div><div class='widget BlogArchive' data-version='1' id='BlogArchive1'>
+<h2>Blog Archive</h2>
+<div class='widget-content'>
+<div id='ArchiveList'>
+<div id='BlogArchive1_ArchiveList'>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2014/'>
+2014
+</a>
+<span class='post-count' dir='ltr'>(8)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2014/10/'>
+October
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2014/11/'>
+November
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2014/12/'>
+December
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2015/'>
+2015
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2015/11/'>
+November
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2016/'>
+2016
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2016/01/'>
+January
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate expanded'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy toggle-open'>
+
+        &#9660;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2017/'>
+2017
+</a>
+<span class='post-count' dir='ltr'>(5)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2017/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2017/07/'>
+July
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate expanded'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy toggle-open'>
+
+        &#9660;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2017/12/'>
+December
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+<ul class='posts'>
+<li><a href='https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html'>Converged AIoT Developer Kit</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/'>
+2018
+</a>
+<span class='post-count' dir='ltr'>(8)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/06/'>
+June
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/08/'>
+August
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/09/'>
+September
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/10/'>
+October
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2019/'>
+2019
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2019/09/'>
+September
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2020/'>
+2020
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2020/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2020/07/'>
+July
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2021/'>
+2021
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2021/04/'>
+April
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/'>
+2022
+</a>
+<span class='post-count' dir='ltr'>(5)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/04/'>
+April
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/06/'>
+June
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/10/'>
+October
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/12/'>
+December
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/'>
+2023
+</a>
+<span class='post-count' dir='ltr'>(11)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/02/'>
+February
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/03/'>
+March
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/12/'>
+December
+</a>
+<span class='post-count' dir='ltr'>(7)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/'>
+2024
+</a>
+<span class='post-count' dir='ltr'>(10)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/02/'>
+February
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/03/'>
+March
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/04/'>
+April
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/09/'>
+September
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2025/'>
+2025
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2025/03/'>
+March
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2025/10/'>
+October
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2026/'>
+2026
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2026/01/'>
+January
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2026/06/'>
+June
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div class='clear'></div>
+</div>
+</div><div class='widget FeaturedPost' data-version='1' id='FeaturedPost1'>
+<div class='post-summary'>
+<h3><a href='https://nocomputerbutphone.blogspot.com/2026/06/engineering-aiot-with-npu-chip-sdk.html'>Gemini Engineering AIoT With NPU Manufacturer Vivante SDK</a></h3>
+</div>
+<style type='text/css'>
+    .image {
+      width: 100%;
+    }
+  </style>
+<div class='clear'></div>
+</div></div>
+</td>
+<td class='columns-cell'>
+<div class='foot section' id='footer-2-2'><div class='widget PopularPosts' data-version='1' id='PopularPosts1'>
+<h2>Popular Posts</h2>
+<div class='widget-content popular-posts'>
+<ul>
+<li>
+<div class='item-content'>
+<div class='item-thumbnail'>
+<a href='https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html' target='_blank'>
+<img alt='' border='0' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/w72-h72-p-k-no-nu/PXL_20260730_215316211~3.jpg'/>
+</a>
+</div>
+<div class='item-title'><a href='https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html'>Converged AIoT Developer Kit</a></div>
+<div class='item-snippet'>In my AIoT research, I put a utility drone motor and a racing drone motor onto a helicopter just to see what would happen. It entered a vert...</div>
+</div>
+<div style='clear: both;'></div>
+</li>
+<li>
+<div class='item-content'>
+<div class='item-thumbnail'>
+<a href='https://nocomputerbutphone.blogspot.com/2018/08/converged-drone-at-edge-of-space.html' target='_blank'>
+<img alt='' border='0' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNA128EVkdZ1vXre8VUhdYuHAKWzlv6B27wGeW1x8BAG6yE_NkcN84ZgCAnhovi6y7cI9r6pDzKsUzARQKDTvepQiqJNJXGayNIZYQ6QLfNtjGNla7a3OyLo2nJgImvABTAn38DvFC8bTW_laC93_x5w6dPNJNsgwiGkP8EqtvOge31SmW6jAAMQyB9yY/w72-h72-p-k-no-nu/PXL_20250727_215332390~2%20(1).jpg'/>
+</a>
+</div>
+<div class='item-title'><a href='https://nocomputerbutphone.blogspot.com/2018/08/converged-drone-at-edge-of-space.html'>Converge AIoT Kit Near The Edge Of Space, Figuratively</a></div>
+<div class='item-snippet'>Disclaimer: Please check with local authorities before a mission. This blog is not responsible for any injuries or damages caused by buildin...</div>
+</div>
+<div style='clear: both;'></div>
+</li>
+<li>
+<div class='item-content'>
+<div class='item-thumbnail'>
+<a href='https://nocomputerbutphone.blogspot.com/2020/04/iot-platform-endurance.html' target='_blank'>
+<img alt='' border='0' src='https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tW5Hh1kDXZqm7g3R9Bh4T3tPfQ8ynJW3DCAQlsKOzTeLe__sOBcuvwmE8sAWuLhlXp4XzJsnRX0TjSCo1L91xLsY9VQ6c6S4Wtm0YbNFAD9ZggFyOJgEHNRnlxiZZAhAZ-JBSJWDkUfm450ld1HPwFMtxS79XP65AYMghkw0XLevtySHRj=w72-h72-p-k-no-nu'/>
+</a>
+</div>
+<div class='item-title'><a href='https://nocomputerbutphone.blogspot.com/2020/04/iot-platform-endurance.html'>Converged AIoT Kit Endurance Optimization By Gemini AI</a></div>
+<div class='item-snippet'>               The entire series of this topic has 9 blogs:                 Converged AIoT Developer       Kit  | Build Notes  | Operating N...</div>
+</div>
+<div style='clear: both;'></div>
+</li>
+</ul>
+<div class='clear'></div>
+</div>
+</div><div class='widget PageList' data-version='1' id='PageList1'>
+<div class='widget-content'>
+<ul>
+<li>
+<a href='https://www.mpls-phone.com'>www.mpls-phone.com</a>
+</li>
+</ul>
+<div class='clear'></div>
+</div>
+</div><div class='widget BlogSearch' data-version='1' id='BlogSearch1'>
+<h2 class='title'>Search This Blog</h2>
+<div class='widget-content'>
+<div id='BlogSearch1_form'>
+<form action='https://nocomputerbutphone.blogspot.com/search' class='gsc-search-box' target='_top'>
+<table cellpadding='0' cellspacing='0' class='gsc-search-box'>
+<tbody>
+<tr>
+<td class='gsc-input'>
+<input autocomplete='off' class='gsc-input' name='q' size='10' title='search' type='text' value=''/>
+</td>
+<td class='gsc-search-button'>
+<input class='gsc-search-button' title='search' type='submit' value='Search'/>
+</td>
+</tr>
+</tbody>
+</table>
+</form>
+</div>
+</div>
+<div class='clear'></div>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- outside of the include in order to lock Attribution widget -->
+<div class='foot section' id='footer-3' name='Footer'><div class='widget Attribution' data-version='1' id='Attribution1'>
+<div class='widget-content' style='text-align: center;'>
+Simple theme. Powered by <a href='https://www.blogger.com' target='_blank'>Blogger</a>.
+</div>
+<div class='clear'></div>
+</div></div>
+</div>
+</div>
+<div class='footer-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</footer>
+<!-- content -->
+</div>
+</div>
+<div class='content-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</div>
+<script type='text/javascript'>
+    window.setTimeout(function() {
+        document.body.className = document.body.className.replace('loading', '');
+      }, 10);
+  </script>
+
+<script type="text/javascript" src="https://www.blogger.com/static/v1/widgets/2569955319-widgets.js"></script>
+<script type='text/javascript'>
+window['__wavt'] = 'AOHn_-3AcNF69BbNF2SRzkxuIKIz:1797686879425';_WidgetManager._Init('//www.blogger.com/rearrange?blogID\x3d2280375022478929221','//nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html','2280375022478929221');
+_WidgetManager._SetDataContext([{'name': 'blog', 'data': {'blogId': '2280375022478929221', 'title': 'Phones, Networks, And The Red Pill', 'url': 'https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html', 'canonicalUrl': 'https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html', 'homepageUrl': 'https://nocomputerbutphone.blogspot.com/', 'searchUrl': 'https://nocomputerbutphone.blogspot.com/search', 'canonicalHomepageUrl': 'https://nocomputerbutphone.blogspot.com/', 'blogspotFaviconUrl': 'https://nocomputerbutphone.blogspot.com/favicon.ico', 'bloggerUrl': 'https://www.blogger.com', 'hasCustomDomain': false, 'httpsEnabled': true, 'enabledCommentProfileImages': true, 'gPlusViewType': 'FILTERED_POSTMOD', 'adultContent': false, 'analyticsAccountNumber': '', 'encoding': 'UTF-8', 'locale': 'en', 'localeUnderscoreDelimited': 'en', 'languageDirection': 'ltr', 'isPrivate': false, 'isMobile': false, 'isMobileRequest': false, 'mobileClass': '', 'isPrivateBlog': false, 'isDynamicViewsAvailable': true, 'feedLinks': '\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22Phones, Networks, And The Red Pill - Atom\x22 href\x3d\x22https://nocomputerbutphone.blogspot.com/feeds/posts/default\x22 /\x3e\n\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/rss+xml\x22 title\x3d\x22Phones, Networks, And The Red Pill - RSS\x22 href\x3d\x22https://nocomputerbutphone.blogspot.com/feeds/posts/default?alt\x3drss\x22 /\x3e\n\x3clink rel\x3d\x22service.post\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22Phones, Networks, And The Red Pill - Atom\x22 href\x3d\x22https://www.blogger.com/feeds/2280375022478929221/posts/default\x22 /\x3e\n\n\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22Phones, Networks, And The Red Pill - Atom\x22 href\x3d\x22https://nocomputerbutphone.blogspot.com/feeds/2066613901053180032/comments/default\x22 /\x3e\n', 'meTag': '', 'adsenseHostId': 'ca-host-pub-1556223355139109', 'adsenseHasAds': false, 'adsenseAutoAds': false, 'boqCommentIframeForm': true, 'loginRedirectParam': '', 'view': '', 'dynamicViewsCommentsSrc': '//www.blogblog.com/dynamicviews/4224c15c4e7c9321/js/comments.js', 'dynamicViewsScriptSrc': '//www.blogblog.com/dynamicviews/6bfe1aef030c77de', 'plusOneApiSrc': 'https://apis.google.com/js/platform.js', 'disableGComments': true, 'interstitialAccepted': false, 'sharing': {'platforms': [{'name': 'Get link', 'key': 'link', 'shareMessage': 'Get link', 'target': ''}, {'name': 'Facebook', 'key': 'facebook', 'shareMessage': 'Share to Facebook', 'target': 'facebook'}, {'name': 'BlogThis!', 'key': 'blogThis', 'shareMessage': 'BlogThis!', 'target': 'blog'}, {'name': 'X', 'key': 'twitter', 'shareMessage': 'Share to X', 'target': 'twitter'}, {'name': 'Pinterest', 'key': 'pinterest', 'shareMessage': 'Share to Pinterest', 'target': 'pinterest'}, {'name': 'Email', 'key': 'email', 'shareMessage': 'Email', 'target': 'email'}], 'disableGooglePlus': true, 'googlePlusShareButtonWidth': 0, 'googlePlusBootstrap': '\x3cscript type\x3d\x22text/javascript\x22\x3ewindow.___gcfg \x3d {\x27lang\x27: \x27en\x27};\x3c/script\x3e'}, 'hasCustomJumpLinkMessage': false, 'jumpLinkMessage': 'Read more', 'pageType': 'item', 'postId': '2066613901053180032', 'postImageThumbnailUrl': 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/s72-w991-c-h570/PXL_20260730_215316211~3.jpg', 'postImageUrl': 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/w991-h570/PXL_20260730_215316211~3.jpg', 'pageName': 'Converged AIoT Developer Kit', 'pageTitle': 'Phones, Networks, And The Red Pill: Converged AIoT Developer Kit'}}, {'name': 'features', 'data': {}}, {'name': 'messages', 'data': {'edit': 'Edit', 'linkCopiedToClipboard': 'Link copied to clipboard!', 'ok': 'Ok', 'postLink': 'Post Link'}}, {'name': 'template', 'data': {'name': 'Simple', 'localizedName': 'Simple', 'isResponsive': false, 'isAlternateRendering': false, 'isCustom': false, 'variant': 'pale', 'variantId': 'pale'}}, {'name': 'view', 'data': {'classic': {'name': 'classic', 'url': '?view\x3dclassic'}, 'flipcard': {'name': 'flipcard', 'url': '?view\x3dflipcard'}, 'magazine': {'name': 'magazine', 'url': '?view\x3dmagazine'}, 'mosaic': {'name': 'mosaic', 'url': '?view\x3dmosaic'}, 'sidebar': {'name': 'sidebar', 'url': '?view\x3dsidebar'}, 'snapshot': {'name': 'snapshot', 'url': '?view\x3dsnapshot'}, 'timeslide': {'name': 'timeslide', 'url': '?view\x3dtimeslide'}, 'isMobile': false, 'title': 'Converged AIoT Developer Kit', 'description': 'In my AIoT research, I put a utility drone motor and a racing drone motor onto a helicopter just to see what would happen. It entered a vert...', 'featuredImage': 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/w991-h570/PXL_20260730_215316211~3.jpg', 'url': 'https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html', 'type': 'item', 'isSingleItem': true, 'isMultipleItems': false, 'isError': false, 'isPage': false, 'isPost': true, 'isHomepage': false, 'isArchive': false, 'isLabelSearch': false, 'postId': 2066613901053180032}}]);
+_WidgetManager._RegisterWidget('_NavbarView', new _WidgetInfo('Navbar1', 'navbar', document.getElementById('Navbar1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_HeaderView', new _WidgetInfo('Header1', 'header', document.getElementById('Header1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_BlogView', new _WidgetInfo('Blog1', 'main', document.getElementById('Blog1'), {'cmtInteractionsEnabled': false, 'lightboxEnabled': true, 'lightboxModuleUrl': 'https://www.blogger.com/static/v1/jsbin/4273508613-lbx.js', 'lightboxCssUrl': 'https://www.blogger.com/static/v1/v-css/828616780-lightbox_bundle.css'}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_ProfileView', new _WidgetInfo('Profile1', 'footer-2-1', document.getElementById('Profile1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_BlogArchiveView', new _WidgetInfo('BlogArchive1', 'footer-2-1', document.getElementById('BlogArchive1'), {'languageDirection': 'ltr', 'loadingMessage': 'Loading\x26hellip;'}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_FeaturedPostView', new _WidgetInfo('FeaturedPost1', 'footer-2-1', document.getElementById('FeaturedPost1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_PopularPostsView', new _WidgetInfo('PopularPosts1', 'footer-2-2', document.getElementById('PopularPosts1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_PageListView', new _WidgetInfo('PageList1', 'footer-2-2', document.getElementById('PageList1'), {'title': '', 'links': [{'isCurrentPage': false, 'href': 'https://www.mpls-phone.com', 'title': 'www.mpls-phone.com'}], 'mobile': false, 'showPlaceholder': true, 'hasCurrentPage': false}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_BlogSearchView', new _WidgetInfo('BlogSearch1', 'footer-2-2', document.getElementById('BlogSearch1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_AttributionView', new _WidgetInfo('Attribution1', 'footer-3', document.getElementById('Attribution1'), {}, 'displayModeFull'));
+</script>
+</body>
+</html>

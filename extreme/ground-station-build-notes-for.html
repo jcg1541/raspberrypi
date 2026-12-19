@@ -1,0 +1,1735 @@
+<!DOCTYPE html>
+<html class='v2' dir='ltr' lang='en'>
+<head>
+<link href='https://www.blogger.com/static/v1/widgets/2872013778-css_bundle_v2.css' rel='stylesheet' type='text/css'/>
+<meta content='width=1100' name='viewport'/>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'/>
+<meta content='blogger' name='generator'/>
+<link href='https://nocomputerbutphone.blogspot.com/favicon.ico' rel='icon' type='image/x-icon'/>
+<link href='https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html' rel='canonical'/>
+<link rel="alternate" type="application/atom+xml" title="Phones, Networks, And The Red Pill - Atom" href="https://nocomputerbutphone.blogspot.com/feeds/posts/default" />
+<link rel="alternate" type="application/rss+xml" title="Phones, Networks, And The Red Pill - RSS" href="https://nocomputerbutphone.blogspot.com/feeds/posts/default?alt=rss" />
+<link rel="service.post" type="application/atom+xml" title="Phones, Networks, And The Red Pill - Atom" href="https://www.blogger.com/feeds/2280375022478929221/posts/default" />
+
+<link rel="alternate" type="application/atom+xml" title="Phones, Networks, And The Red Pill - Atom" href="https://nocomputerbutphone.blogspot.com/feeds/5160907688420513605/comments/default" />
+<link href='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXPbG2QC9ZQ0K4kv0HLJ_l-wN3F9qQARYvIpYerDjHL8l6u7Uy4ILqJrlkdOlOdI9qXpEn_UHcdIwmqNSXhzc1XPTqf1dat88iTnPcTfVkHrs9tGF-thwXW6eaeQF2XfDfv2W62AwtLBQ/w468-h292/untitled.png' rel='image_src'/>
+<meta content='https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html' property='og:url'/>
+<meta content='Ground Station Setup For Converged AIoT Kit' property='og:title'/>
+<meta content='Common household laptops/Chromebooks/phones/pads working as ground stations are not discussed. The entire series of this topic has 9 blogs: ...' property='og:description'/>
+<meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXPbG2QC9ZQ0K4kv0HLJ_l-wN3F9qQARYvIpYerDjHL8l6u7Uy4ILqJrlkdOlOdI9qXpEn_UHcdIwmqNSXhzc1XPTqf1dat88iTnPcTfVkHrs9tGF-thwXW6eaeQF2XfDfv2W62AwtLBQ/w1200-h630-p-k-no-nu/untitled.png' property='og:image'/>
+<title>Phones, Networks, And The Red Pill: Ground Station Setup For Converged AIoT Kit</title>
+<style id='page-skin-1' type='text/css'>
+/*
+-----------------------------------------------
+Blogger Template Style
+Name:     Simple
+Designer: Blogger
+URL:      www.blogger.com
+----------------------------------------------- */
+/* Content
+----------------------------------------------- */
+body {
+font: normal normal 14px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #222222;
+background: #66bbdd none repeat scroll top left;
+padding: 0 40px 40px 40px;
+}
+html body .region-inner {
+min-width: 0;
+max-width: 100%;
+width: auto;
+}
+h2 {
+font-size: 22px;
+}
+a:link {
+text-decoration:none;
+color: #2288bb;
+}
+a:visited {
+text-decoration:none;
+color: #888888;
+}
+a:hover {
+text-decoration:underline;
+color: #33aaff;
+}
+.body-fauxcolumn-outer .fauxcolumn-inner {
+background: transparent url(https://resources.blogblog.com/blogblog/data/1kt/simple/body_gradient_tile_light.png) repeat scroll top left;
+_background-image: none;
+}
+.body-fauxcolumn-outer .cap-top {
+position: absolute;
+z-index: 1;
+height: 400px;
+width: 100%;
+}
+.body-fauxcolumn-outer .cap-top .cap-left {
+width: 100%;
+background: transparent url(https://resources.blogblog.com/blogblog/data/1kt/simple/gradients_light.png) repeat-x scroll top left;
+_background-image: none;
+}
+.content-outer {
+-moz-box-shadow: 0 0 40px rgba(0, 0, 0, .15);
+-webkit-box-shadow: 0 0 5px rgba(0, 0, 0, .15);
+-goog-ms-box-shadow: 0 0 10px #333333;
+box-shadow: 0 0 40px rgba(0, 0, 0, .15);
+margin-bottom: 1px;
+}
+.content-inner {
+padding: 10px 10px;
+}
+.content-inner {
+background-color: #ffffff;
+}
+/* Header
+----------------------------------------------- */
+.header-outer {
+background: transparent none repeat-x scroll 0 -400px;
+_background-image: none;
+}
+.Header h1 {
+font: normal normal 60px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #3399bb;
+text-shadow: -1px -1px 1px rgba(0, 0, 0, .2);
+}
+.Header h1 a {
+color: #3399bb;
+}
+.Header .description {
+font-size: 140%;
+color: #777777;
+}
+.header-inner .Header .titlewrapper {
+padding: 22px 30px;
+}
+.header-inner .Header .descriptionwrapper {
+padding: 0 30px;
+}
+/* Tabs
+----------------------------------------------- */
+.tabs-inner .section:first-child {
+border-top: 1px solid #eeeeee;
+}
+.tabs-inner .section:first-child ul {
+margin-top: -1px;
+border-top: 1px solid #eeeeee;
+border-left: 0 solid #eeeeee;
+border-right: 0 solid #eeeeee;
+}
+.tabs-inner .widget ul {
+background: #f5f5f5 url(https://resources.blogblog.com/blogblog/data/1kt/simple/gradients_light.png) repeat-x scroll 0 -800px;
+_background-image: none;
+border-bottom: 1px solid #eeeeee;
+margin-top: 0;
+margin-left: -30px;
+margin-right: -30px;
+}
+.tabs-inner .widget li a {
+display: inline-block;
+padding: .6em 1em;
+font: normal normal 14px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #999999;
+border-left: 1px solid #ffffff;
+border-right: 1px solid #eeeeee;
+}
+.tabs-inner .widget li:first-child a {
+border-left: none;
+}
+.tabs-inner .widget li.selected a, .tabs-inner .widget li a:hover {
+color: #000000;
+background-color: #eeeeee;
+text-decoration: none;
+}
+/* Columns
+----------------------------------------------- */
+.main-outer {
+border-top: 0 solid #eeeeee;
+}
+.fauxcolumn-left-outer .fauxcolumn-inner {
+border-right: 1px solid #eeeeee;
+}
+.fauxcolumn-right-outer .fauxcolumn-inner {
+border-left: 1px solid #eeeeee;
+}
+/* Headings
+----------------------------------------------- */
+div.widget > h2,
+div.widget h2.title {
+margin: 0 0 1em 0;
+font: normal bold 11px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+color: #000000;
+}
+/* Widgets
+----------------------------------------------- */
+.widget .zippy {
+color: #999999;
+text-shadow: 2px 2px 1px rgba(0, 0, 0, .1);
+}
+.widget .popular-posts ul {
+list-style: none;
+}
+/* Posts
+----------------------------------------------- */
+h2.date-header {
+font: normal bold 11px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+}
+.date-header span {
+background-color: transparent;
+color: #222222;
+padding: inherit;
+letter-spacing: inherit;
+margin: inherit;
+}
+.main-inner {
+padding-top: 30px;
+padding-bottom: 30px;
+}
+.main-inner .column-center-inner {
+padding: 0 15px;
+}
+.main-inner .column-center-inner .section {
+margin: 0 15px;
+}
+.post {
+margin: 0 0 25px 0;
+}
+h3.post-title, .comments h4 {
+font: normal normal 22px Arial, Tahoma, Helvetica, FreeSans, sans-serif;
+margin: .75em 0 0;
+}
+.post-body {
+font-size: 110%;
+line-height: 1.4;
+position: relative;
+}
+.post-body img, .post-body .tr-caption-container, .Profile img, .Image img,
+.BlogList .item-thumbnail img {
+padding: 2px;
+background: #ffffff;
+border: 1px solid #eeeeee;
+-moz-box-shadow: 1px 1px 5px rgba(0, 0, 0, .1);
+-webkit-box-shadow: 1px 1px 5px rgba(0, 0, 0, .1);
+box-shadow: 1px 1px 5px rgba(0, 0, 0, .1);
+}
+.post-body img, .post-body .tr-caption-container {
+padding: 5px;
+}
+.post-body .tr-caption-container {
+color: #222222;
+}
+.post-body .tr-caption-container img {
+padding: 0;
+background: transparent;
+border: none;
+-moz-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+-webkit-box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+box-shadow: 0 0 0 rgba(0, 0, 0, .1);
+}
+.post-header {
+margin: 0 0 1.5em;
+line-height: 1.6;
+font-size: 90%;
+}
+.post-footer {
+margin: 20px -2px 0;
+padding: 5px 10px;
+color: #666666;
+background-color: #f9f9f9;
+border-bottom: 1px solid #eeeeee;
+line-height: 1.6;
+font-size: 90%;
+}
+#comments .comment-author {
+padding-top: 1.5em;
+border-top: 1px solid #eeeeee;
+background-position: 0 1.5em;
+}
+#comments .comment-author:first-child {
+padding-top: 0;
+border-top: none;
+}
+.avatar-image-container {
+margin: .2em 0 0;
+}
+#comments .avatar-image-container img {
+border: 1px solid #eeeeee;
+}
+/* Comments
+----------------------------------------------- */
+.comments .comments-content .icon.blog-author {
+background-repeat: no-repeat;
+background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A/wD/oL2nkwAAAAlwSFlzAAALEgAACxIB0t1+/AAAAAd0SU1FB9sLFwMeCjjhcOMAAAD+SURBVDjLtZSvTgNBEIe/WRRnm3U8RC1neQdsm1zSBIU9VVF1FkUguQQsD9ITmD7ECZIJSE4OZo9stoVjC/zc7ky+zH9hXwVwDpTAWWLrgS3QAe8AZgaAJI5zYAmc8r0G4AHYHQKVwII8PZrZFsBFkeRCABYiMh9BRUhnSkPTNCtVXYXURi1FpBDgArj8QU1eVXUzfnjv7yP7kwu1mYrkWlU33vs1QNu2qU8pwN0UpKoqokjWwCztrMuBhEhmh8bD5UDqur75asbcX0BGUB9/HAMB+r32hznJgXy2v0sGLBcyAJ1EK3LFcbo1s91JeLwAbwGYu7TP/3ZGfnXYPgAVNngtqatUNgAAAABJRU5ErkJggg==);
+}
+.comments .comments-content .loadmore a {
+border-top: 1px solid #999999;
+border-bottom: 1px solid #999999;
+}
+.comments .comment-thread.inline-thread {
+background-color: #f9f9f9;
+}
+.comments .continue {
+border-top: 2px solid #999999;
+}
+/* Accents
+---------------------------------------------- */
+.section-columns td.columns-cell {
+border-left: 1px solid #eeeeee;
+}
+.blog-pager {
+background: transparent none no-repeat scroll top center;
+}
+.blog-pager-older-link, .home-link,
+.blog-pager-newer-link {
+background-color: #ffffff;
+padding: 5px;
+}
+.footer-outer {
+border-top: 0 dashed #bbbbbb;
+}
+/* Mobile
+----------------------------------------------- */
+body.mobile  {
+background-size: auto;
+}
+.mobile .body-fauxcolumn-outer {
+background: transparent none repeat scroll top left;
+}
+.mobile .body-fauxcolumn-outer .cap-top {
+background-size: 100% auto;
+}
+.mobile .content-outer {
+-webkit-box-shadow: 0 0 3px rgba(0, 0, 0, .15);
+box-shadow: 0 0 3px rgba(0, 0, 0, .15);
+}
+.mobile .tabs-inner .widget ul {
+margin-left: 0;
+margin-right: 0;
+}
+.mobile .post {
+margin: 0;
+}
+.mobile .main-inner .column-center-inner .section {
+margin: 0;
+}
+.mobile .date-header span {
+padding: 0.1em 10px;
+margin: 0 -10px;
+}
+.mobile h3.post-title {
+margin: 0;
+}
+.mobile .blog-pager {
+background: transparent none no-repeat scroll top center;
+}
+.mobile .footer-outer {
+border-top: none;
+}
+.mobile .main-inner, .mobile .footer-inner {
+background-color: #ffffff;
+}
+.mobile-index-contents {
+color: #222222;
+}
+.mobile-link-button {
+background-color: #2288bb;
+}
+.mobile-link-button a:link, .mobile-link-button a:visited {
+color: #ffffff;
+}
+.mobile .tabs-inner .section:first-child {
+border-top: none;
+}
+.mobile .tabs-inner .PageList .widget-content {
+background-color: #eeeeee;
+color: #000000;
+border-top: 1px solid #eeeeee;
+border-bottom: 1px solid #eeeeee;
+}
+.mobile .tabs-inner .PageList .widget-content .pagelist-arrow {
+border-left: 1px solid #eeeeee;
+}
+
+</style>
+<style id='template-skin-1' type='text/css'>
+body {
+min-width: 1080px;
+}
+.content-outer, .content-fauxcolumn-outer, .region-inner {
+min-width: 1080px;
+max-width: 1080px;
+_width: 1080px;
+}
+.main-inner .columns {
+padding-left: 0px;
+padding-right: 0px;
+}
+.main-inner .fauxcolumn-center-outer {
+left: 0px;
+right: 0px;
+/* IE6 does not respect left and right together */
+_width: expression(this.parentNode.offsetWidth -
+parseInt("0px") -
+parseInt("0px") + 'px');
+}
+.main-inner .fauxcolumn-left-outer {
+width: 0px;
+}
+.main-inner .fauxcolumn-right-outer {
+width: 0px;
+}
+.main-inner .column-left-outer {
+width: 0px;
+right: 100%;
+margin-left: -0px;
+}
+.main-inner .column-right-outer {
+width: 0px;
+margin-right: -0px;
+}
+#layout {
+min-width: 0;
+}
+#layout .content-outer {
+min-width: 0;
+width: 800px;
+}
+#layout .region-inner {
+min-width: 0;
+width: auto;
+}
+body#layout div.add_widget {
+padding: 8px;
+}
+body#layout div.add_widget a {
+margin-left: 32px;
+}
+</style>
+<link href='https://www.blogger.com/dyncss/2280375022478929221/authorization.css?zx=6823ce53-cde6-4cff-9964-31dd64e26f57' media='none' onload='if(media!=&#39;all&#39;)media=&#39;all&#39;' rel='stylesheet'/><noscript><link href='https://www.blogger.com/dyncss/2280375022478929221/authorization.css?zx=6823ce53-cde6-4cff-9964-31dd64e26f57' rel='stylesheet'/></noscript>
+<meta name='google-adsense-platform-account' content='ca-host-pub-1556223355139109'/>
+<meta name='google-adsense-platform-domain' content='blogspot.com'/>
+
+</head>
+<body class='loading variant-pale'>
+<div class='navbar section' id='navbar' name='Navbar'><div class='widget Navbar' data-version='1' id='Navbar1'><script type="text/javascript">
+    function setAttributeOnload(object, attribute, val) {
+      if(window.addEventListener) {
+        window.addEventListener('load',
+          function(){ object[attribute] = val; }, false);
+      } else {
+        window.attachEvent('onload', function(){ object[attribute] = val; });
+      }
+    }
+  </script>
+<div id="navbar-iframe-container"></div>
+<script type="text/javascript" src="https://apis.google.com/js/platform.js"></script>
+<script type="text/javascript">
+      gapi.load("gapi.iframes:gapi.iframes.style.bubble", function() {
+        if (gapi.iframes && gapi.iframes.getContext) {
+          gapi.iframes.getContext().openChild({
+              url: 'https://www.blogger.com/navbar/2280375022478929221?po\x3d5160907688420513605\x26origin\x3dhttps://nocomputerbutphone.blogspot.com',
+              where: document.getElementById("navbar-iframe-container"),
+              id: "navbar-iframe"
+          });
+        }
+      });
+    </script><script type="text/javascript">
+(function() {
+var script = document.createElement('script');
+script.type = 'text/javascript';
+script.src = '//pagead2.googlesyndication.com/pagead/js/google_top_exp.js';
+var head = document.getElementsByTagName('head')[0];
+if (head) {
+head.appendChild(script);
+}})();
+</script>
+</div></div>
+<div class='body-fauxcolumns'>
+<div class='fauxcolumn-outer body-fauxcolumn-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</div>
+<div class='content'>
+<div class='content-fauxcolumns'>
+<div class='fauxcolumn-outer content-fauxcolumn-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</div>
+<div class='content-outer'>
+<div class='content-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left content-fauxborder-left'>
+<div class='fauxborder-right content-fauxborder-right'></div>
+<div class='content-inner'>
+<header>
+<div class='header-outer'>
+<div class='header-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left header-fauxborder-left'>
+<div class='fauxborder-right header-fauxborder-right'></div>
+<div class='region-inner header-inner'>
+<div class='header section' id='header' name='Header'><div class='widget Header' data-version='1' id='Header1'>
+<div id='header-inner'>
+<div class='titlewrapper'>
+<h1 class='title'>
+<a href='https://nocomputerbutphone.blogspot.com/'>
+Phones, Networks, And The Red Pill
+</a>
+</h1>
+</div>
+<div class='descriptionwrapper'>
+<p class='description'><span>
+</span></p>
+</div>
+</div>
+</div></div>
+</div>
+</div>
+<div class='header-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</header>
+<div class='tabs-outer'>
+<div class='tabs-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left tabs-fauxborder-left'>
+<div class='fauxborder-right tabs-fauxborder-right'></div>
+<div class='region-inner tabs-inner'>
+<div class='tabs no-items section' id='crosscol' name='Cross-Column'></div>
+<div class='tabs no-items section' id='crosscol-overflow' name='Cross-Column 2'></div>
+</div>
+</div>
+<div class='tabs-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<div class='main-outer'>
+<div class='main-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left main-fauxborder-left'>
+<div class='fauxborder-right main-fauxborder-right'></div>
+<div class='region-inner main-inner'>
+<div class='columns fauxcolumns'>
+<div class='fauxcolumn-outer fauxcolumn-center-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<div class='fauxcolumn-outer fauxcolumn-left-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<div class='fauxcolumn-outer fauxcolumn-right-outer'>
+<div class='cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left'>
+<div class='fauxborder-right'></div>
+<div class='fauxcolumn-inner'>
+</div>
+</div>
+<div class='cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<!-- corrects IE6 width calculation -->
+<div class='columns-inner'>
+<div class='column-center-outer'>
+<div class='column-center-inner'>
+<div class='main section' id='main' name='Main'><div class='widget Blog' data-version='1' id='Blog1'>
+<div class='blog-posts hfeed'>
+
+          <div class="date-outer">
+        
+<h2 class='date-header'><span>Saturday, October 27, 2018</span></h2>
+
+          <div class="date-posts">
+        
+<div class='post-outer'>
+<div class='post hentry uncustomized-post-template' itemprop='blogPost' itemscope='itemscope' itemtype='http://schema.org/BlogPosting'>
+<meta content='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXPbG2QC9ZQ0K4kv0HLJ_l-wN3F9qQARYvIpYerDjHL8l6u7Uy4ILqJrlkdOlOdI9qXpEn_UHcdIwmqNSXhzc1XPTqf1dat88iTnPcTfVkHrs9tGF-thwXW6eaeQF2XfDfv2W62AwtLBQ/w468-h292/untitled.png' itemprop='image_url'/>
+<meta content='2280375022478929221' itemprop='blogId'/>
+<meta content='5160907688420513605' itemprop='postId'/>
+<a name='5160907688420513605'></a>
+<h3 class='post-title entry-title' itemprop='name'>
+Ground Station Setup For Converged AIoT Kit
+</h3>
+<div class='post-header'>
+<div class='post-header-line-1'></div>
+</div>
+<div class='post-body entry-content' id='post-body-5160907688420513605' itemprop='description articleBody'>
+<div><div>Common household laptops/Chromebooks/phones/pads working as ground stations are not discussed. The entire series of this topic has 9 blogs:</div><div><a href="https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html" rel="nofollow" target="_blank">Converged AIoT Developer Kit</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/09/converged-iot-platform-build-notes.html" rel="nofollow" target="_blank">Build Notes</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/09/converted-iot-drone-operation-notes.html" rel="nofollow" target="_blank">Operating Notes</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html" rel="nofollow" target="_blank">Ground Station Setup</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/08/converged-drone-at-edge-of-space.html" rel="nofollow" target="_blank">Near The Edge Of Space</a> |<a href="https://nocomputerbutphone.blogspot.com/2020/04/iot-platform-endurance.html" rel="nofollow" target="_blank"> Endurance</a> | <a href="https://nocomputerbutphone.blogspot.com/2018/08/iot-drone-weight-breakdown.html" rel="nofollow" target="_blank">Weight 250 Grams Breakdown</a> | <a href="https://nocomputerbutphone.blogspot.com/2021/04/spool-up-transient-programming.html" rel="nofollow" target="_blank">Build and Operation Substitutes</a> | <a href="https://nocomputerbutphone.blogspot.com/2024/09/prototype-of-converged-iot-platform.html" rel="nofollow" target="_blank">Prototype</a>&nbsp;| All 9 documents are optimized to print out on legal paper with minimal/zero margins</div></div>
+<iframe height="900" src="https://docs.google.com/spreadsheets/d/e/2PACX-1vQ6d5PGamrBbChMA7o2H_1SbDnH25bB_nYMENt0Vb1vFQ3NnoRFwunSpx3vLhxrog7ntCbdt2AmDuzs/pubhtml?gid=1119304983&amp;single=true&amp;widget=true&amp;headers=false" width="900"></iframe><h2>
+Antenna Cluster Planning</h2>
+<div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXPbG2QC9ZQ0K4kv0HLJ_l-wN3F9qQARYvIpYerDjHL8l6u7Uy4ILqJrlkdOlOdI9qXpEn_UHcdIwmqNSXhzc1XPTqf1dat88iTnPcTfVkHrs9tGF-thwXW6eaeQF2XfDfv2W62AwtLBQ/s1600/untitled.png" style="clear: right; float: right; margin-bottom: 0em; margin-left: 0em; margin-top: 4em; text-align: center;"><img border="0" data-original-height="720" data-original-width="1151" height="292" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXPbG2QC9ZQ0K4kv0HLJ_l-wN3F9qQARYvIpYerDjHL8l6u7Uy4ILqJrlkdOlOdI9qXpEn_UHcdIwmqNSXhzc1XPTqf1dat88iTnPcTfVkHrs9tGF-thwXW6eaeQF2XfDfv2W62AwtLBQ/w468-h292/untitled.png" width="468" /></a>For vertical-diving proximity, use 3-D modeling of the mission-scenario sketch. The Blender example is in the picture on the right. The small matchbox in the lower left corner is the base station. And, based on the mission scenario, the RF-control/FPV antennas are arranged to prevent internal interference and obstructions.<br /><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMj0M5fMckMIKfIwF9_FIA9chswGveTBz7hq66AYJPbiYtauDqT-onOE72_B3PxxC7W37IuinEtJj4rPXznaUMhmbhrEjUd2MqOgTCdz8XKFGqV6lXF_L5fonUtRcCMhl0Z2OMG8N4b-E/s2048/IMG_20200515_192210_1_2.jpg" style="margin-left: 0em; margin-right: 0em; margin-top: 0em; text-align: center;"><img border="0" data-original-height="1229" data-original-width="2048" height="240" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMj0M5fMckMIKfIwF9_FIA9chswGveTBz7hq66AYJPbiYtauDqT-onOE72_B3PxxC7W37IuinEtJj4rPXznaUMhmbhrEjUd2MqOgTCdz8XKFGqV6lXF_L5fonUtRcCMhl0Z2OMG8N4b-E/w400-h240/IMG_20200515_192210_1_2.jpg" width="380" /></a></div><div><br /></div><div><br /></div><div><div>For surface proximity, ground obstacles were viewed in mapping software.&nbsp;</div><div class="separator" style="clear: both; text-align: center;"><div class="separator" style="clear: both;">
+  
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUx06QHzyJfi9epg9THjw-0C2mbCwpny16IMrGa3yIJqhyphenhyphenLtzLGqNjx6RnM0EIg-vZoJ7E7HMMXVsuR_aOwUvX8etqnFCwbf8YfmSSm9aN7CM8TdRFKoi6MaDdHzS4jiwzMi0bnGw2mzL21GG-3bd5rFM6yxcfjd0He2sFqKKwuToVYy9nSKr-JC18Wxk/s1523/Screenshot%202025-05-13%2015.39.13.png" style="clear: left; float: left; margin-bottom: 1em; margin-right: 1em;"><img border="0" data-original-height="891" data-original-width="1523" height="669" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUx06QHzyJfi9epg9THjw-0C2mbCwpny16IMrGa3yIJqhyphenhyphenLtzLGqNjx6RnM0EIg-vZoJ7E7HMMXVsuR_aOwUvX8etqnFCwbf8YfmSSm9aN7CM8TdRFKoi6MaDdHzS4jiwzMi0bnGw2mzL21GG-3bd5rFM6yxcfjd0He2sFqKKwuToVYy9nSKr-JC18Wxk/w1144-h669/Screenshot%202025-05-13%2015.39.13.png" width="1144" /></a>
+  
+  </div><div class="separator" style="clear: both; text-align: left;"><br /></div><div class="separator" style="clear: both; text-align: left;">An example here is the low-tide exposed rock obstacles not shown in the map satellite images.</div></div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-Hxc2qD2Sih1BuCFlCnjomz2lUd5vPfHJxjLI7eifx31kO7tchOkb2JBvEzzp7k7k93s7fvc5U4H0SQCODV6-fl2yu7jAW17l0_BBjXXF3hXn14BxznbYrQs5mgxdj2MjEc_Ns-q7vMZ5X_S7TTOAWuSabYf-7e8VU4Sk_lCjFDrMzl2cTxAzCEvK96M/s1221/Obstacle%20Plan.png" style="clear: left; float: left; margin-bottom: 0em; margin-right: 0em;"><img border="0" data-original-height="814" data-original-width="1221" height="760" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-Hxc2qD2Sih1BuCFlCnjomz2lUd5vPfHJxjLI7eifx31kO7tchOkb2JBvEzzp7k7k93s7fvc5U4H0SQCODV6-fl2yu7jAW17l0_BBjXXF3hXn14BxznbYrQs5mgxdj2MjEc_Ns-q7vMZ5X_S7TTOAWuSabYf-7e8VU4Sk_lCjFDrMzl2cTxAzCEvK96M/w1140-h760/Obstacle%20Plan.png" width="1140" /></a></div><br /><br />
+ 
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3GL1dX7sK5QxDNnzKm8g05wGwlLtLQ9KgQGErIueJ1ekSovAcXvob0BpyVC_uPVzSJfFtZWTAsg2KGIoLPtFVFr2d1RZdrre8uPFHicnGkfp-_2AG-DYIuE7u13Evmn8sKRklOlJj3mAgr4Fv1jLEKR58TCtKQz6lDE4lk0tpr7PEN-2nW7mlFZTjcYM/s3982/PXL_20250513_233114079~3.jpg" style="clear: right; float: right; margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1780" data-original-width="3982" height="378" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3GL1dX7sK5QxDNnzKm8g05wGwlLtLQ9KgQGErIueJ1ekSovAcXvob0BpyVC_uPVzSJfFtZWTAsg2KGIoLPtFVFr2d1RZdrre8uPFHicnGkfp-_2AG-DYIuE7u13Evmn8sKRklOlJj3mAgr4Fv1jLEKR58TCtKQz6lDE4lk0tpr7PEN-2nW7mlFZTjcYM/w849-h378/PXL_20250513_233114079~3.jpg" width="849" /></a>Zooming in to the above picture, shown in the bottom panel of the above picture, revealed an extra outcrop of rocks blocking LOS of the 1km proximity site in the lower panel. So, a land survey was performed as pictured on the right, which revealed a radio LOS dead zone packet during low tides.</div><div class="separator" style="clear: both; text-align: left;">
+    
+    <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+      <img height="442" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-ehQrierm8w8.jpg" style="padding: 0em;" width="808" /><div style="font-size: 0.8em; margin-top: -0.5em;">https://archive.org/download/yt-ehQrierm8w8/yt-ehQrierm8w8.mp4</div></td></tr></tbody></table>The aerial survey here avoided the dead zones with a large margin accordingly. This video also demonstrates the inadequacy of the single RF control antenna parallel to the boom. The craft crashed at the end with an RXLOSS warning.</div><br /><div style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA7k_Ezxyg0Y9YbBIOeXfPKKtg63wWMsj6WwyIGvhFLUWGXTM9DHkB_Aaj9k7-M1kTLbxuLwgElwxDPAD7PQrRkRN0AWX2wqKCSZc9lEv6GkxFA0H1EggLPYnU7U9v_0ielzIij1l4l1Lw9HOcmUaRPD0frzOdIh-KamFBAXzQ5dBJW5zUFP9PIi1oHGs/s3663/PXL_20250520_234609951~4.jpg" style="clear: right; float: right; margin-bottom: 0em; margin-left: 0em; text-align: center;"><img border="0" data-original-height="1645" data-original-width="3663" height="370" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgA7k_Ezxyg0Y9YbBIOeXfPKKtg63wWMsj6WwyIGvhFLUWGXTM9DHkB_Aaj9k7-M1kTLbxuLwgElwxDPAD7PQrRkRN0AWX2wqKCSZc9lEv6GkxFA0H1EggLPYnU7U9v_0ielzIij1l4l1Lw9HOcmUaRPD0frzOdIh-KamFBAXzQ5dBJW5zUFP9PIi1oHGs/w818-h370/PXL_20250520_234609951~4.jpg" width="818" /></a>However, during the actual proximity mission, the high tide prompted acute steering toward the land.&nbsp;Without an on-location survey, the proximity mission during high tide failed (drone loss in the sea) with altered path obstacles.</div><div>The high-tide view of the crash site immediately after the craft loss shows no sandy shoreline.</div><div class="separator" style="clear: both; text-align: center;">&nbsp;</div><div><div class="separator" style="clear: both; text-align: center;">
+      
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6EjR5Q6mSq-pBd_GsRxdkW_mC6wKJrrExkdOilv6CS2_hwNGu21HU3gUrRrcJQQUyRbvVFoX5M6qj0C7TOfMqFLZukJc1lROGFiaSg-lLLWv99ehiyWHVHHkPYurDI2hBFL8_pZhqiOcfJ_hN5Q3D0zDZzUoa1FVwyEuOBO-eeeWl6eT3kQnr97lsXLQ/s2939/PXL_20250521_030109764.jpg" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" data-original-height="2113" data-original-width="2939" height="144" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj6EjR5Q6mSq-pBd_GsRxdkW_mC6wKJrrExkdOilv6CS2_hwNGu21HU3gUrRrcJQQUyRbvVFoX5M6qj0C7TOfMqFLZukJc1lROGFiaSg-lLLWv99ehiyWHVHHkPYurDI2hBFL8_pZhqiOcfJ_hN5Q3D0zDZzUoa1FVwyEuOBO-eeeWl6eT3kQnr97lsXLQ/w200-h144/PXL_20250521_030109764.jpg" width="200" /></a></div>The rendezvous plan record was photographed immediately after the crash. Actual dive at 6336, 6090 by memory.</div><div><br /></div>
+On-location investigating the next morning during low tide to walk the failure path. First, the obstacle path based on landmarks (wind generator and dstant house), marked red, is plotted.<br />
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2kPWdG7g_XrzbtmN5vPmjpieOoiNdm_GAGE3hpnvPketZjlsaZqKoxV7ZmHhWfqLqK-dPn2ctZjHnm_FjFkviRGob8AH70LQE3KgQWT7V4HVKIwjm_Jva4ZBJafoRJZujZiRwcBgxMhb23HZPIEwOVjfKW55Lb4NGdQuHmiRNqmWmrt2x6GNfwKRdY1M/s1221/Ground%20perspective%20(1).png" style="margin-left: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="758" data-original-width="1221" height="707" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2kPWdG7g_XrzbtmN5vPmjpieOoiNdm_GAGE3hpnvPketZjlsaZqKoxV7ZmHhWfqLqK-dPn2ctZjHnm_FjFkviRGob8AH70LQE3KgQWT7V4HVKIwjm_Jva4ZBJafoRJZujZiRwcBgxMhb23HZPIEwOVjfKW55Lb4NGdQuHmiRNqmWmrt2x6GNfwKRdY1M/w1140-h707/Ground%20perspective%20(1).png" width="1140" /></a><br /><div><br /></div><div>The red lines and red curves rest on the obsticale rock outcrop that blocked RF signals.</div>
+<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTFtv9lBSu8rfKkelA7Nn4qOMSXY9D1bqAyOrM0X2G2hHDt2RVot2XkJRScnEZxovlT3eC1UScq3EhSwJSUzLO4zbbiTQbz82fozhxuOvTC-N5Pa9j3ki3X8Tu6LOCjwWCLUrJF7Ny7gKRYb2l9C8EYX3-9xICoeK9vk5QQriWmr3gbkK_k20yNNWWHBM/s1816/Screenshot%202025-05-21%2016.32.49-overlay.png" style="margin-left: 1em; margin-right: 1em; text-align: center;"><img border="0" data-original-height="893" data-original-width="1816" height="561" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTFtv9lBSu8rfKkelA7Nn4qOMSXY9D1bqAyOrM0X2G2hHDt2RVot2XkJRScnEZxovlT3eC1UScq3EhSwJSUzLO4zbbiTQbz82fozhxuOvTC-N5Pa9j3ki3X8Tu6LOCjwWCLUrJF7Ny7gKRYb2l9C8EYX3-9xICoeK9vk5QQriWmr3gbkK_k20yNNWWHBM/w1141-h561/Screenshot%202025-05-21%2016.32.49-overlay.png" width="1141" /></a>
+
+<br /><div><br /></div><div>
+  
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih26rVLe2zJ4UdNQUQyNFrwpK0KBWlvjgaev7ZywbKi13rRjlIsFsk0RBE1Vrc2Ky1dbRFkuIS9sDpWM17zQhZVojTXAMQSEfOtwkXHfdo-1xcxSc23WnP0XeRJ4Jv-jv7isRkctykLRAvly6q4ElO-JCrvEchXHqOypPkmeeRZHWb3r-RhCjVWLp25MU/s851/Ground%20Station%20Perspective.png" style="clear: right; float: right; margin-bottom: 0em; margin-left: 0em; text-align: center;"><img border="0" data-original-height="580" data-original-width="851" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEih26rVLe2zJ4UdNQUQyNFrwpK0KBWlvjgaev7ZywbKi13rRjlIsFsk0RBE1Vrc2Ky1dbRFkuIS9sDpWM17zQhZVojTXAMQSEfOtwkXHfdo-1xcxSc23WnP0XeRJ4Jv-jv7isRkctykLRAvly6q4ElO-JCrvEchXHqOypPkmeeRZHWb3r-RhCjVWLp25MU/s16000/Ground%20Station%20Perspective.png" /></a>
+  
+  The view of the ground station is used to identify the on-location perspectives.<br /><br /><div><br /></div><div><div>On-location perspective and tracing the path of the blocking obstacle were identified at the location of the crash.</div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_VBY8qES5thEaMAB0UNfmIi0M0mpmHXdWaPoSCVdoyK-akid6oLL8uArEjDfXT4YdADbgkOmHWKhS4_xF9HvRdTfeFw00d8XjX7fNgHizZgcCsQYmOwKB6LDWDzBYqPKFfL8Xo7Y5RghNSo9cpTHzDCIRRZAHxXZW63LazUvsjzpbflASls5uVAsgt9k/s1220/Obstacle.png" style="clear: left; float: left; margin-bottom: 1em; margin-right: 1em;"><img border="0" data-original-height="783" data-original-width="1220" height="712" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_VBY8qES5thEaMAB0UNfmIi0M0mpmHXdWaPoSCVdoyK-akid6oLL8uArEjDfXT4YdADbgkOmHWKhS4_xF9HvRdTfeFw00d8XjX7fNgHizZgcCsQYmOwKB6LDWDzBYqPKFfL8Xo7Y5RghNSo9cpTHzDCIRRZAHxXZW63LazUvsjzpbflASls5uVAsgt9k/w1109-h712/Obstacle.png" width="1109" /></a></div><br /><div><br /></div><div>The failed mission path and the original planned path were plotted.</div></div></div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz9jrad35B4p2LUK7oGayucPDXa0pXGhqVq2HLg01ZHUIALBoaAC2Kzkg8TAHGDebWHVesDO5lVE6dZhRt0p9yQmgnEcV_U5cqCMi23q96DfOUiFRM_31NEGOUhUSEp-grBkI-vqsygIkwdPt-3nUkefisaD5M89R1OKDiCFjjf1zlK1kEBSE6u9LNJKo/s1831/Screenshot%202025-05-21%2016.57.19~2.png" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="968" data-original-width="1831" height="600" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz9jrad35B4p2LUK7oGayucPDXa0pXGhqVq2HLg01ZHUIALBoaAC2Kzkg8TAHGDebWHVesDO5lVE6dZhRt0p9yQmgnEcV_U5cqCMi23q96DfOUiFRM_31NEGOUhUSEp-grBkI-vqsygIkwdPt-3nUkefisaD5M89R1OKDiCFjjf1zlK1kEBSE6u9LNJKo/w1135-h600/Screenshot%202025-05-21%2016.57.19~2.png" width="1135" /></a></div><div class="separator" style="clear: both; text-align: center;"><br /></div><div><div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5_am4DYc7E_yKbw-yjCncN9Z0Dar-4zgzPX3oX4ommDKGH3HwlNZFUNVRPyx8mfKc9nLClGTmilwuJKSJnJ7l6xHFeDV_Lz898hav6p8KYBicP9h-VBeV8E4EsrRD-zBMuWjUjbmHpJGYuCXm7nhqtq_lTBpC1cFh3qLW_RjgBdDxKFENjD4KU5b9dnU/s1221/Obstacle%20correction%20(1).png" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em; text-align: center;"><img border="0" data-original-height="775" data-original-width="1221" height="575" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5_am4DYc7E_yKbw-yjCncN9Z0Dar-4zgzPX3oX4ommDKGH3HwlNZFUNVRPyx8mfKc9nLClGTmilwuJKSJnJ7l6xHFeDV_Lz898hav6p8KYBicP9h-VBeV8E4EsrRD-zBMuWjUjbmHpJGYuCXm7nhqtq_lTBpC1cFh3qLW_RjgBdDxKFENjD4KU5b9dnU/w905-h575/Obstacle%20correction%20(1).png" width="905" /></a>The off-course path on-location perspective is identified next to the original planned (good LOS throughout) one. The doggy footprint trace is identified as the crash location.<br />
+  <br /></div><div style="clear: both;">
+    
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR16PLVCw5WDaxn2F7ls4Kgg-s_0SIhO2IsBKr6gDjbiOLspY4uKw4JWHll6b3yemO31mkjppg9ecN01TbLxXfJ8MUS8CkBCOCQsOyEVHj05BdP-tctld7XDTA4v7s392V-fEmYL3IOWABBgACbIdWCd-iugEZHyxs6ENIEGlFbohydZNMJfyZi_mLc-w/s1221/Copy%20of%20Obstacle%20correction.png" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em; text-align: center;"><img border="0" data-original-height="783" data-original-width="1221" height="584" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR16PLVCw5WDaxn2F7ls4Kgg-s_0SIhO2IsBKr6gDjbiOLspY4uKw4JWHll6b3yemO31mkjppg9ecN01TbLxXfJ8MUS8CkBCOCQsOyEVHj05BdP-tctld7XDTA4v7s392V-fEmYL3IOWABBgACbIdWCd-iugEZHyxs6ENIEGlFbohydZNMJfyZi_mLc-w/w908-h584/Copy%20of%20Obstacle%20correction.png" width="908" /></a>The large rocks forming a diamond shape are a reliable visual landmark for an unobstructed path. A storm dispersed pebble stones in the picture.</div></div><br /><div><br /></div><div></div>
+
+<div class="separator" style="clear: both; text-align: center;">
+      <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="449" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-yEqV_jt1wIw.jpg" style="padding: 0em;" width="728" /><div style="font-size: 0.8em; margin-top: -0.7em;">https://archive.org/download/yt-yEqV_jt1wIw/yt-yEqV_jt1wIw.mp4</div></td></tr></tbody></table>
+
+</div><div>Then, the proximity mission succeeded in the next attempt, footage on the right. This video also demonstrates the interchangeable antenna of TrueRC and Runcam Link, with a 25Mbps data rate and a 25ms delay 1+ km away at 0:26, 0:30, and 0:35.</div><br /><div style="clear: both;">The in-car battery and VRX were under a white food bag to cool them in the sun during the mission.</div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE8q7NSAGw0rhMjR8pj_6bb6A8mSkmUFN4XSd9E01vyoeXk8igPSs6PYDAHNF5QW-DsraDx7minGYdIe45rMFaK-ccCOXiu724yUtKdtgzf552kfde45DXOV467gwtR4FNR2b38YvKLWOLX9upcNgD3Z8_DkxiVTQGQLWiT9S323zGMRNMs3GErsQcW-U/s4032/PXL_20250604_162154363~2.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1530" data-original-width="4032" height="405" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE8q7NSAGw0rhMjR8pj_6bb6A8mSkmUFN4XSd9E01vyoeXk8igPSs6PYDAHNF5QW-DsraDx7minGYdIe45rMFaK-ccCOXiu724yUtKdtgzf552kfde45DXOV467gwtR4FNR2b38YvKLWOLX9upcNgD3Z8_DkxiVTQGQLWiT9S323zGMRNMs3GErsQcW-U/w1067-h405/PXL_20250604_162154363~2.jpg" width="1067" /></a></div><div><div class="separator" style="clear: both; text-align: left;"><br /></div><div class="separator" style="clear: both; text-align: left;"><h2 style="clear: both;">Highly Reliable RF Transmitter Setup</h2><div class="separator" style="clear: both;">The module wiring is shown here and supports a maximum 250 mW TBS Crossfire RF module.&nbsp;&nbsp;</div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7tlOh1QfpCuKdSfEvmJCnxH5hzBrgMPmjw8Jj1Dd6yU8H9zD9sMx5Jqj-Ch2EGXx3BVdOvZSYLi_sZ611h96xPvKdtjNBdRAjWNs4Jl_rnKFNBq2bqs5D38rbwGWsmzel6c0YFs1dE3Sb10mAeX8eSkTt29e05ix4liLsgi4o1xrjszUj9xnCE-Jtxg4/s2913/PXL_20260516_164109202~2.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1745" data-original-width="2913" height="587" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7tlOh1QfpCuKdSfEvmJCnxH5hzBrgMPmjw8Jj1Dd6yU8H9zD9sMx5Jqj-Ch2EGXx3BVdOvZSYLi_sZ611h96xPvKdtjNBdRAjWNs4Jl_rnKFNBq2bqs5D38rbwGWsmzel6c0YFs1dE3Sb10mAeX8eSkTt29e05ix4liLsgi4o1xrjszUj9xnCE-Jtxg4/w980-h587/PXL_20260516_164109202~2.jpg" width="980" /></a></div><div class="separator" style="clear: both;">TODO: The yellow wire can be used as the 12V wire to power the VRX on the car roof, reducing the power chord cabling.</div><div class="separator" style="clear: both;"><br /></div><div class="separator" style="clear: both;"><div>
+  <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td>
+    <img height="286" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-qfNVePVCtUk.jpg" style="padding: 0em;" width="496" /><div style="font-size: 0.8em; margin-top: -0.5em;">https://archive.org/download/yt-qfNVePVCtUk/yt-qfNVePVCtUk.mp4</div></td></tr></tbody></table>
+  
+  The ground preparation includes calibrating RF control sticks at the correct temperature. With the Radiomaster Pocket handset's factory calibration in a cool room, the thermal expansion of the stick components raises the PWM of the rotor RPM setpoint, as in the video on the right, resulting in failed arming with a spinning rotor and non-silent gyro IMU. The subsequent takeoff resulted in a crash (lost drone to the Atlantic Ocean). There is a <a href="https://nocomputerbutphone.blogspot.com/2021/04/spool-up-transient-programming.html" rel="nofollow" target="_blank">prototype experimental</a> avionics software that prevents crashes with arming failure, and there are specialty handset hardware that has extremely high thermal stability, but not the Betaflight v4.5.2 and mass production software/hardware. The correct temperature to calibrate the RF control sticks for the Radiomaster Pocket handset is the hot car temperature after the handset is under sustained sun exposure. The first segment of the video on the right was taken after the crash on the same day in the afternoon, with the handset still in factory calibration. During the crash takeoff, the throttle stick was 4 points higher than calibration and shown as -93 in the LCD display on the negative-100-to-positive-100 scale when the handset was subjected to sun exposure. The correct set point is -97 during idle and the boot process of the handset. The second segment of the video was taken after calibration in a cool room and subjected to another sun exposure. The set point varies by 11 set points of temperature fluctuation with sun exposure at an end point of the negative-100-to-positive-100 scale (it varies by 2 points in the very similar sun exposure) and can not be remedied by software scaling under 3%.</div><div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipKIBxI6pdt_aT0vtZGL8A29O7lh_DptANTz7JStjCdgYj1r3HnrRzYIyGkt7FrwdbMug4VyKWAAW5SXBrCwTTkp6bYhDkLKMrK4Q4CcRkN6yRnFL8J5qvCr_8g5yvvPzYL79r60xTYbMKo7YHA3AYGrHDUxwPPrLUMaWjJvMyjCe3qzARajxU3Sb13fA/s970/PXL_20250807_174231272~3.jpg" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em; text-align: center;"><img border="0" data-original-height="764" data-original-width="970" height="315" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipKIBxI6pdt_aT0vtZGL8A29O7lh_DptANTz7JStjCdgYj1r3HnrRzYIyGkt7FrwdbMug4VyKWAAW5SXBrCwTTkp6bYhDkLKMrK4Q4CcRkN6yRnFL8J5qvCr_8g5yvvPzYL79r60xTYbMKo7YHA3AYGrHDUxwPPrLUMaWjJvMyjCe3qzARajxU3Sb13fA/w400-h315/PXL_20250807_174231272~3.jpg" width="400" /></a><div><br /></div>At the center region of the stick, when the craft is in the air, the variation is negligible because the thermal expansion occurs in the stick components, both top and bottom, and cancels each other. This is illustrated in the pictures on the right when the throttle stick made PWM 1645 for RPM set point immediately after a cool room treatment, and then the handset was subjected to hot car and direct sun exposure for half an hour, but the PWM only shifted 1us to 1646, no set point changes in the negative-100-to-positive-100 scale. On the reverse testing of setting PWM 1645 in a hot car under direct sun exposure, then the handset is cooled in a cool room, the RPM set point barely moved from the original 28 to dithering between 28 and 27 with PWM 1643, pictured below. This means that the calibration doesn't have to be redone for winter.</div><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivS-KhdugX3ijzPdudp8wTyBhXhUViV8U3d9lhoUZHklc0kRM-Ek4f223lta_aCu6rLAQfzGU4P2V1nAQHORDFSntA20YXqllb9U-w7C2c5niP2L8eIL0yfgFBE2hEbaIlNfbUcl8DEkEevjGIC0rg29IlRSspjG_U4SIsl4Km7_hWXbzu5fcK1YzjgFQ/s1669/PXL_20250808_171318988~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1099" data-original-width="1669" height="264" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivS-KhdugX3ijzPdudp8wTyBhXhUViV8U3d9lhoUZHklc0kRM-Ek4f223lta_aCu6rLAQfzGU4P2V1nAQHORDFSntA20YXqllb9U-w7C2c5niP2L8eIL0yfgFBE2hEbaIlNfbUcl8DEkEevjGIC0rg29IlRSspjG_U4SIsl4Km7_hWXbzu5fcK1YzjgFQ/w400-h264/PXL_20250808_171318988~2.jpg" width="400" /></a>&nbsp;<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTf7O0TExCCz6EnzKmHXcZu4Ksc4YpGzw4UjyTKfBNiszp9G20bsZmJICxDInZRTJvZy_dAtQMsNZxC7Sk-M5S-8otqu1pPSSEhJFo6x0UclkYwPn9qZK3NuZ3vgEE7DjnW20mZHzhw2CFW5FN5ePXZqE3Rxf_I3pKDkZjYEB0yBqcyADCf-o8qqswHcA/s1686/PXL_20250808_171219600~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1134" data-original-width="1686" height="269" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTf7O0TExCCz6EnzKmHXcZu4Ksc4YpGzw4UjyTKfBNiszp9G20bsZmJICxDInZRTJvZy_dAtQMsNZxC7Sk-M5S-8otqu1pPSSEhJFo6x0UclkYwPn9qZK3NuZ3vgEE7DjnW20mZHzhw2CFW5FN5ePXZqE3Rxf_I3pKDkZjYEB0yBqcyADCf-o8qqswHcA/w400-h269/PXL_20250808_171219600~2.jpg" width="400" /></a></div></div><div><br /></div><div><br /></div></div><div class="separator" style="clear: both;"><br /></div><div class="separator" style="clear: both;"><div><table border="0" style="clear: right; float: right; margin-bottom: 0em; margin-left: 1em; margin-right: 0; margin-top: 0em; margin: 0px;"><tbody><tr><td><img height="315" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-vPqpzWM_4Aw.jpg" width="428" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-vPqpzWM_4Aw/yt-vPqpzWM_4Aw.mp4</td></tr></tbody></table>In the general operating notes&nbsp;&nbsp;<a href="https://nocomputerbutphone.blogspot.com/2018/09/converted-iot-drone-operation-notes.html">https://nocomputerbutphone.blogspot.com/2018/09/converted-iot-drone-operation-notes.html</a> , we showed that 4004 motors need the toned-down governor P-gain of 0.13 for proper RF control lost recovery. But, a high P-gain of 0.5 is needed for high-performance "punch up." In the RF control signal loss and recovery exercise in the video on the right, the 4004 motor's high torque with sudden high throttle breaks the motor anti-rotation zip tie when the ESC governer P-gain is 0.5. The wreckage of the crash has main motor power wires twisted due to anti-rotation zip tie failure. A common strategy is to increase the RF range to increase reliability. The TBS Crossfire RF control transmitter and diversity receiver setups with TBS Agent Lite (built-in to Radiomaster Pocket bundle SD card) follow.<br /><br /><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigagw2WGwk_hkU5y887E891iuUcx2mq_G4Zbr3giTmPqYuzk57fqDaCuyxnhJUvVkOaokedmv3fIBwGMQalah67WVZpShkYJbLmV5cdD5vVK1eAlOIv6KI4le2RZ0VBDwIMHxAWPaPjznkUz_Via3oj6cC752VifmblkHCqbK_pj0YSukivUrY_Mpr7ws/s1125/PXL_20250804_035339225~2.jpg" style="margin-left: em; margin-right: 1e0m;"><img border="0" data-original-height="689" data-original-width="1125" height="122" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigagw2WGwk_hkU5y887E891iuUcx2mq_G4Zbr3giTmPqYuzk57fqDaCuyxnhJUvVkOaokedmv3fIBwGMQalah67WVZpShkYJbLmV5cdD5vVK1eAlOIv6KI4le2RZ0VBDwIMHxAWPaPjznkUz_Via3oj6cC752VifmblkHCqbK_pj0YSukivUrY_Mpr7ws/w200-h122/PXL_20250804_035339225~2.jpg" width="200" /></a>&nbsp;<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7vgXFr4JiSqulGF1xhtf59Ta3goPIb-lGfMuOmCP-sN8W8ZbT7nOxEhL7LiQAYtZwdlnLF0pnbTsdKWHUkoaiJ1EiXkiluOGdfxXqI7s_nu3LY8ra69Z7STsR44GcYNdt9Oae-lBZpTQM41-h95CLON3AN0y3ZYz1n7EqIpreABC5crsmeZLnyOeE7kY/s1191/PXL_20250804_070056618~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="739" data-original-width="1191" height="124" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7vgXFr4JiSqulGF1xhtf59Ta3goPIb-lGfMuOmCP-sN8W8ZbT7nOxEhL7LiQAYtZwdlnLF0pnbTsdKWHUkoaiJ1EiXkiluOGdfxXqI7s_nu3LY8ra69Z7STsR44GcYNdt9Oae-lBZpTQM41-h95CLON3AN0y3ZYz1n7EqIpreABC5crsmeZLnyOeE7kY/w200-h124/PXL_20250804_070056618~2.jpg" width="200" /></a>&nbsp;<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOjRfiW0EsBFPmDAMqb66dIZBJiJPp46vAz23Q2VZkCOWamNbUvP4StGCAD124V2XyBYNv5HCAqbAN8jF5DOmGUgXW3hGZmPg7VFRLrg0cFbK-EP_iz_1TSRmu_d3xNJjRQUGQyj_CFhlIcFqKqJqYgh7NADK0zMO56hnch_g6DEADrC6s4Ji5AeCQ1ZU/s1227/PXL_20250804_070139456~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="745" data-original-width="1227" height="121" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOjRfiW0EsBFPmDAMqb66dIZBJiJPp46vAz23Q2VZkCOWamNbUvP4StGCAD124V2XyBYNv5HCAqbAN8jF5DOmGUgXW3hGZmPg7VFRLrg0cFbK-EP_iz_1TSRmu_d3xNJjRQUGQyj_CFhlIcFqKqJqYgh7NADK0zMO56hnch_g6DEADrC6s4Ji5AeCQ1ZU/w200-h121/PXL_20250804_070139456~2.jpg" width="200" /></a>&nbsp;<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_jYviMRaIRvHXnWwl6h_clZRtiDCDLUxcz83-DCW-GhYXKILAUP2lwajT2KFOW5pcQrF7n64v9lXnke1lLxm8vWAYuNv5msLt0O8BUcEwnRC7L9gySTSUKBvHpa7LTPVDkPHavBBlDELHSgvMDZNnUJgpKOSVE19JUjSn7Cc5ZzBuP4HycYPJhwNKPTw/s1149/PXL_20250804_070154064~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="706" data-original-width="1149" height="123" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_jYviMRaIRvHXnWwl6h_clZRtiDCDLUxcz83-DCW-GhYXKILAUP2lwajT2KFOW5pcQrF7n64v9lXnke1lLxm8vWAYuNv5msLt0O8BUcEwnRC7L9gySTSUKBvHpa7LTPVDkPHavBBlDELHSgvMDZNnUJgpKOSVE19JUjSn7Cc5ZzBuP4HycYPJhwNKPTw/w200-h123/PXL_20250804_070154064~2.jpg" width="200" /></a>&nbsp;<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNY900hPcMXCP-zZZjnia4snFUIVt5uLpI0BqOmbqsZJceocK3rb2f7x7yiFqPcGRb8bR4ccuHX2zpivtZDgVyHUsiZ21uQMS-IS2HxvWOeaEyzwMvcAuRJRDZdl0lLB9gUkyt0_DUipx6Kpj7q6Z6Nr_OStgDIpv1a8L-D_W3ULQmq6Pb2J_Ur2kBAF4/s1299/PXL_20250804_070235190~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="801" data-original-width="1299" height="123" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNY900hPcMXCP-zZZjnia4snFUIVt5uLpI0BqOmbqsZJceocK3rb2f7x7yiFqPcGRb8bR4ccuHX2zpivtZDgVyHUsiZ21uQMS-IS2HxvWOeaEyzwMvcAuRJRDZdl0lLB9gUkyt0_DUipx6Kpj7q6Z6Nr_OStgDIpv1a8L-D_W3ULQmq6Pb2J_Ur2kBAF4/w200-h123/PXL_20250804_070235190~2.jpg" width="200" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQfaO2f7NJlecvSNuIbF5cXySygK9xMK2NDg4Nq7xAOabXtpbNcnDlV13VbdmFg3EInvB2cPIX-tqD49erN71IblXgjdE0zYKltjL54bvlvFO5Dfx4fAjzKIV_TE5fM3XATW-D0yn6NqahIHVRnkTsFeEO8bho28vj1knHYGT8rsPURq8k0CZ_cKrzmq0/s1337/PXL_20250804_070322055~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="825" data-original-width="1337" height="123" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQfaO2f7NJlecvSNuIbF5cXySygK9xMK2NDg4Nq7xAOabXtpbNcnDlV13VbdmFg3EInvB2cPIX-tqD49erN71IblXgjdE0zYKltjL54bvlvFO5Dfx4fAjzKIV_TE5fM3XATW-D0yn6NqahIHVRnkTsFeEO8bho28vj1knHYGT8rsPURq8k0CZ_cKrzmq0/w200-h123/PXL_20250804_070322055~2.jpg" width="200" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOjokArkbx22PdcteFES_x5DmJYrA2xxzUJFpd1cNqq-6TSaD0JAO1HTxuXlD4RsJ7wJkykGpid9XC9zEAa2RQWcprVTmKXi2O-QYQJsyTQbIdgJGvA87uvINhJJW_pvfQlTiZEG-fi9A7iibgzbNwarSgD9-GGYnhNlEe6KCMMq25aHUtT6gWIobmzx0/s1251/PXL_20250804_070427498~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="761" data-original-width="1251" height="122" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOjokArkbx22PdcteFES_x5DmJYrA2xxzUJFpd1cNqq-6TSaD0JAO1HTxuXlD4RsJ7wJkykGpid9XC9zEAa2RQWcprVTmKXi2O-QYQJsyTQbIdgJGvA87uvINhJJW_pvfQlTiZEG-fi9A7iibgzbNwarSgD9-GGYnhNlEe6KCMMq25aHUtT6gWIobmzx0/w200-h122/PXL_20250804_070427498~2.jpg" width="200" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ7JBRL8-NKFcctxs0srUJ6TvWcsqebmGD9hjigYXtxoPETZn7Uh4IaviBiNBQ9ArwWCh1IY_WplRbZ1cit7DuWXIN5L-14MQMOS6Qr5HIKbaWpalgLPWUf0rDWIF_DhteAbZdvp_w_K317HcyDiCaTME7ViyY3nDhCNxl3IduVuxSjVTx6rRb1NB67kk/s1029/PXL_20250804_070528299~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="646" data-original-width="1029" height="126" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJ7JBRL8-NKFcctxs0srUJ6TvWcsqebmGD9hjigYXtxoPETZn7Uh4IaviBiNBQ9ArwWCh1IY_WplRbZ1cit7DuWXIN5L-14MQMOS6Qr5HIKbaWpalgLPWUf0rDWIF_DhteAbZdvp_w_K317HcyDiCaTME7ViyY3nDhCNxl3IduVuxSjVTx6rRb1NB67kk/w200-h126/PXL_20250804_070528299~2.jpg" width="200" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFsTcr9nmS4-jJ2Ro8OBNxdXoevEwC_e1wVppMZD5KbAlait94QXVoLiT-HRJ1wvUu8a2Y5OvNl8JxddQZl6lSHcnBV6-_hBkw26J4iu33KhfDS4h7O90d8YC8mKQuRYyOpJ68aolKqDeq428HpCAgU3rKOTTo3KDosp-x2MAAgHbdtAryyB8zddSQ_gY/s1114/PXL_20250804_070606487~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="678" data-original-width="1114" height="122" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFsTcr9nmS4-jJ2Ro8OBNxdXoevEwC_e1wVppMZD5KbAlait94QXVoLiT-HRJ1wvUu8a2Y5OvNl8JxddQZl6lSHcnBV6-_hBkw26J4iu33KhfDS4h7O90d8YC8mKQuRYyOpJ68aolKqDeq428HpCAgU3rKOTTo3KDosp-x2MAAgHbdtAryyB8zddSQ_gY/w200-h122/PXL_20250804_070606487~2.jpg" width="200" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWlnQpWiuYiKezwQoLrXWd3znI7sPeM5u2garYZV9SC8TkMMPefGG0ld_z7Tpv_sIbLgs4vxL7maDSL_hkClOMmeYV1HLGwkva7YdU-IZhMBXxFrOUBDEMK0pDKIwdgL1HEF0XTIu0rKfm_8B3QfXzZJP_p1ECW11K5TZkLY-79MhmVNo9UlztFWNlj7o/s1123/PXL_20250804_070642159~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="686" data-original-width="1123" height="122" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWlnQpWiuYiKezwQoLrXWd3znI7sPeM5u2garYZV9SC8TkMMPefGG0ld_z7Tpv_sIbLgs4vxL7maDSL_hkClOMmeYV1HLGwkva7YdU-IZhMBXxFrOUBDEMK0pDKIwdgL1HEF0XTIu0rKfm_8B3QfXzZJP_p1ECW11K5TZkLY-79MhmVNo9UlztFWNlj7o/w200-h122/PXL_20250804_070642159~2.jpg" width="200" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhc_RUzvvEoFydgU_BPqyz_gr9uA2D9pwrIBtYNLVjjT2R7eZlcqgQVhFSaa5LiSN5d2kgYQtg_Exjqw1MC9Qi9qPgJgJhlqdrpO37PzP0ZLWAd0oRmNI0FzNgtp4HjT7aKzhVDjCr3MbXx_lR0Ea8-TG8NVMS8OtjR2dhyn5gxQpQ-39eB3oQQagOIuug/s1051/PXL_20250804_070721786~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="637" data-original-width="1051" height="121" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhc_RUzvvEoFydgU_BPqyz_gr9uA2D9pwrIBtYNLVjjT2R7eZlcqgQVhFSaa5LiSN5d2kgYQtg_Exjqw1MC9Qi9qPgJgJhlqdrpO37PzP0ZLWAd0oRmNI0FzNgtp4HjT7aKzhVDjCr3MbXx_lR0Ea8-TG8NVMS8OtjR2dhyn5gxQpQ-39eB3oQQagOIuug/w200-h121/PXL_20250804_070721786~2.jpg" width="200" /></a></div><div><br /></div></div><div class="separator" style="clear: both;"><br /></div><div>The alternative Frsky R9M module can be set to output 500mW using alternative Taranis QX7's transmitter's regular power pins without external power source, as shown in this video,<br /><table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="440" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-7X1T3yMSLt4.jpg" width="801" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-7X1T3yMSLt4/yt-7X1T3yMSLt4.mp4</td></tr></tbody></table><br />This aviation sequence rehearses the mission plan, diving from 330 feet east, 440 feet north, ground distance 550 feet, air distance 1000 feet, relative to ground station. 3 flips above the landing patch area. Level traversal between 330 feet east, 440 feet north, and 330 feet straight east.</div><div><br /></div></div><div class="separator" style="clear: both;"><div><div></div></div></div></div><div><h2 id="with_wave" style="text-align: left;">Moving Obstacle Survey: Dive Proximity Punchout Needs To Go Parallel Or Go With Waves</h2><div>An example of a drone lost when the punchout runway goes against the wavefront is here. At 1:30, two pedestrians were walking onto the planned punch-out "runway" at the dive target, at the center of the four-rock diamond. Planned path (42.6336, -70.6095) toward (42.6335, -70.6102).&nbsp;</div><div><table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 1em; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="432" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-bX4o0EeyAgI.jpg" width="785" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-bX4o0EeyAgI/yt-bX4o0EeyAgI.mp4</td></tr></tbody></table></div><div><br /></div><div>An improvised plan-B reversed the punchout direction, and the dive started at 2:50 (42.6335, -70.6102) toward (42.6336, -70.6095). The reversed punchout was met with a surge front instead of the planned parallel runway with the surges.</div><div><br /></div><div>Lesson learned: Improvised plan B seldom works. The comparison pictures of the planned and improvised paths are as follows.
+    <table><tbody><tr><td>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiks1xb2-fL8oyvEhc6Wko09w48w9paNFpPZBZKpLbTQYOWjzoDrnBVrH-zLAbHoBHIr1sjUn9Qb3Z0aROV1mwoCKOQYznzc5z8Fjc99_23gDXaN6PYgMHRAsy6CA7MMj7F0Hhv3pxuNpDkNRJxgQkbV1sb16NcL3my19xeRY5WyjfL2BCjPbo2L13a3L4/s1412/planned-surf.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1412" data-original-width="1080" height="462" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiks1xb2-fL8oyvEhc6Wko09w48w9paNFpPZBZKpLbTQYOWjzoDrnBVrH-zLAbHoBHIr1sjUn9Qb3Z0aROV1mwoCKOQYznzc5z8Fjc99_23gDXaN6PYgMHRAsy6CA7MMj7F0Hhv3pxuNpDkNRJxgQkbV1sb16NcL3my19xeRY5WyjfL2BCjPbo2L13a3L4/w353-h462/planned-surf.png" width="353" /></a></td><td>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgx9bT1oa4oNNn0MRQcu-oMmZvPVMQAJOPYmeg2BBjp2oM2yCWa79L4DgTxvZK0RkNQ0G2wFdwF7bK9Tw0YekycLN3RO_xsLJ3lc5HuXU_tDk-4DZxqnZ7QPJJL5-AtIYjfHYF4rJ_fHH2KWGu1Kv4ppKDoE7paOu4RM82etQ43SsIqktNM5iB0fXEiYcU/s1412/plann-B-surf.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1412" data-original-width="1080" height="462" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgx9bT1oa4oNNn0MRQcu-oMmZvPVMQAJOPYmeg2BBjp2oM2yCWa79L4DgTxvZK0RkNQ0G2wFdwF7bK9Tw0YekycLN3RO_xsLJ3lc5HuXU_tDk-4DZxqnZ7QPJJL5-AtIYjfHYF4rJ_fHH2KWGu1Kv4ppKDoE7paOu4RM82etQ43SsIqktNM5iB0fXEiYcU/w353-h462/plann-B-surf.png" width="353" /></a></td><td>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRoCt3WO4WFm7BglO6ZiJ9MQImUgF7mfmyWHncHw1xSQNm-0ge6hA6QV8E6zGWZLyVeYpwz2lgQJ6TBdH7vC0IkttgvhqAiIcx_rC6HpER1I60FzkAvKL7sCbQ-e5wyU-JYRJOS2QXe_M-sLuNXp1gDiI_Rl4lq1s7oTQbsEUYQfZskpyHBXHWQHAE2Bk/s1389/Screenshot_20250929-102244.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1389" data-original-width="1080" height="400" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRoCt3WO4WFm7BglO6ZiJ9MQImUgF7mfmyWHncHw1xSQNm-0ge6hA6QV8E6zGWZLyVeYpwz2lgQJ6TBdH7vC0IkttgvhqAiIcx_rC6HpER1I60FzkAvKL7sCbQ-e5wyU-JYRJOS2QXe_M-sLuNXp1gDiI_Rl4lq1s7oTQbsEUYQfZskpyHBXHWQHAE2Bk/w311-h400/Screenshot_20250929-102244.png" width="311" /></a></td></tr></tbody></table>
+    
+    </div><br /><div>The unexpected "ground" rise of the surge front required visual acuity for quick aversion. Still, I wore a pair of dark sunglasses with mirror plating due to the intense sunlight at the ground station (inside a car) of perfect weather. The "ground" appeared as a grey mat on the FPV monitor (16-inch gaming monitor).</div><div class="separator" style="clear: both; text-align: left;"><br /></div><div>Lesson learned: The ground station requires proper sun shielding over the FPV monitor to give consistent visual cues of piloting. I have ordered the cockpit-grade sun shielding for my car https://www.amazon.com/dp/B084QHVL6S?ref=ppx_yo2ov_dt_b_fed_asin_title&amp;th=1</div><div><br /></div><h2 style="text-align: left;">Be Skeptical Of Space Weather Kp Value</h2><div>Continuing from the previous discussion of punch-out direction, the UAV Forecast app showed a red warning for Kp 6.0 on the dive day. The high Kp value is supposed to disrupt GPS, but the OSD latitude/longitude is just fine in the dive video.</div><div class="separator" style="clear: both; text-align: center;">
+    <table><tbody><tr><td>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1SXYLArq5kRAwaYBYJ72Coj8yHl9gYivae76VgM8RotWFdVfTSoaWgk4mCnLwhFc8EeSXEena7FIgy-bNFjKPIFRGep51MItyqYjKqE5vTyQ5b6buUn7EJqNga_Lmo5GV9CNGebtYq8LNYJJ-jFXw61LWMGQEnW5RGaZgb08JJr2Jz1XDIzxzvXEk-Ns/s2220/Screenshot_20250929-093131.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1SXYLArq5kRAwaYBYJ72Coj8yHl9gYivae76VgM8RotWFdVfTSoaWgk4mCnLwhFc8EeSXEena7FIgy-bNFjKPIFRGep51MItyqYjKqE5vTyQ5b6buUn7EJqNga_Lmo5GV9CNGebtYq8LNYJJ-jFXw61LWMGQEnW5RGaZgb08JJr2Jz1XDIzxzvXEk-Ns/w312-h640/Screenshot_20250929-093131.png" width="277" /></a></td><td>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCdpx8EaUNvvaUTgkXO8U8W3Nv8DJyYwXZCCW-BX98pXGiJyaLWXwo9zmnrPZv7yahfjxcgm2L_FzdJ58G3Dx3Aqz63GljVL0tQntUJEaEFrQywYbdOQbA3GygfPXPx9XclhgcgpiaQe4pqi9x8nnnbmqiVwLv7cyf184H7ayJrVGyylDKRweD9CMldUY/s2220/Screenshot_20250929-102131.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCdpx8EaUNvvaUTgkXO8U8W3Nv8DJyYwXZCCW-BX98pXGiJyaLWXwo9zmnrPZv7yahfjxcgm2L_FzdJ58G3Dx3Aqz63GljVL0tQntUJEaEFrQywYbdOQbA3GygfPXPx9XclhgcgpiaQe4pqi9x8nnnbmqiVwLv7cyf184H7ayJrVGyylDKRweD9CMldUY/w312-h640/Screenshot_20250929-102131.png" width="277" /></a></td><td>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZe3EBqp-wAdZgQmxKKBAy-8l3IkYX2SE2a7SBHFxPRWFKd76qdDfYLxRRX2N8PPXyKXLz0WufVLKGOW3_x9PyXqjawrkwI7hxuhCsIBas9_r1HuDIpCY-MxsNUQipVArs8SwEgHklTJexgZMMoFJniOjd0nHYmpOmPbD_YaLZxIPg7ARDha4lsaLFoNc/s2220/Screenshot_20250929-093211.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZe3EBqp-wAdZgQmxKKBAy-8l3IkYX2SE2a7SBHFxPRWFKd76qdDfYLxRRX2N8PPXyKXLz0WufVLKGOW3_x9PyXqjawrkwI7hxuhCsIBas9_r1HuDIpCY-MxsNUQipVArs8SwEgHklTJexgZMMoFJniOjd0nHYmpOmPbD_YaLZxIPg7ARDha4lsaLFoNc/w312-h640/Screenshot_20250929-093211.png" width="277" /></a></td><td>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBqXD6f5ih9V-mpyTHw91adcC65R0fMlLYNbRQGNb_6ss3ZLpxMsXVvtRQ8v08zCtAGSUH2v7cgieBlcSVGnk_ihttM6jdkdBiFH4MNRqe2h8XSbzy248FmE36fMAt9etoGxLSpAXVADoWahd614s-bI_FMRpwQ4m-09ZiD4tr0GKzOxdIj69HabI329I/s2220/Screenshot_20250929-102220.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBqXD6f5ih9V-mpyTHw91adcC65R0fMlLYNbRQGNb_6ss3ZLpxMsXVvtRQ8v08zCtAGSUH2v7cgieBlcSVGnk_ihttM6jdkdBiFH4MNRqe2h8XSbzy248FmE36fMAt9etoGxLSpAXVADoWahd614s-bI_FMRpwQ4m-09ZiD4tr0GKzOxdIj69HabI329I/w312-h640/Screenshot_20250929-102220.png" width="277" /></a></td></tr></tbody></table>
+    
+    
+    </div>Lesson learned: Concentrate on GPS-visual navigation and don't get distracted by space weather.<br /><div><br /></div><br />
+    
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrf1BtUu8x5PlNcrypCqQP0HwDH1P6txTrDQYjYH4LGKHmw7jP6ejzsgsBFmRKuUBtxDFnzNv0Y2BEk5YCnagoJ7sCIm-MP-eV3JWl7uFLVYJT_HwjFgFHf3HD423E9kJM-T0rfqyDpmES9LGIgfaw1uGL6SjXr4t-DcXdYr2yPsOXoB0m1RwQFdib6lk/s3024/PXL_20250929_145136693.jpg" style="clear: right; float: right; margin-bottom: 0em; margin-left: 0em;"><img border="0" data-original-height="1925" data-original-width="3024" height="255" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrf1BtUu8x5PlNcrypCqQP0HwDH1P6txTrDQYjYH4LGKHmw7jP6ejzsgsBFmRKuUBtxDFnzNv0Y2BEk5YCnagoJ7sCIm-MP-eV3JWl7uFLVYJT_HwjFgFHf3HD423E9kJM-T0rfqyDpmES9LGIgfaw1uGL6SjXr4t-DcXdYr2yPsOXoB0m1RwQFdib6lk/w400-h255/PXL_20250929_145136693.jpg" width="400" /></a>
+
+    <h2 style="clear: none; text-align: left;">Aim The Antennas At The Distant Lowest Drone Altitude</h2><div><div>Continuing from the previous discussion of punch-out direction, this particular mission has antennas on a tripod on the car roof. I experienced blurred FPV feed when the patch antenna was aimed at the dive target sky level during a trial before the mission. The actual mission result video shows less blurring when the patch antenna aims at the ground level of the dive target. It is well known that long-distance signal degradation first occurs near the ground, and that the signal is always much stronger in the sky. So, the antenna needs to aim at the ground.</div></div><div><br /></div>
+    <h4 style="clear: none; text-align: left;">SMA Connector Kit</h4><div>
+    
+    
+    
+    The connector kit is needed for both high-altitude and tripod-mount VRX aims. As shown in the picture below, the top clamp of the tripod is too wide, obstructing the space between the two lollipop antennas, so the SMA connectors act as stalks, raising the lollipop antennas above the obstruction.&nbsp;The connectors for the corresponding stalks are listed in the following table.</div>
+    <table border="1"><tbody><tr><td></td><td>Straight</td><td>Bent</td></tr>
+      <tr><td>In use&nbsp; (mating feature viewed<br />from VRX upward toward <br />lollipop antenna)<br /><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoMHnOEurAQwS8-R9WOPNdb5JXWMdZdDeC3gNR_3R5kKZTUv9r48xRUYAT_0bzFKCm0Ffnhv-gdvuHmytxanNFKE2GkBxejBXpTpQEG2gAbKpO1NxGM4ld7YitfL1BNrpIaj-KMNSyGRHEwVqjBH0fhTA8uLioXbz84Zo90Sec1yNs2ePbZGu2L1fdgVc/s500/718ch9z4aUL._SY500_.jpg" style="clear: right; margin-bottom: 0em; margin-left: 0em;"><img border="0" data-original-height="500" data-original-width="331" height="320" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoMHnOEurAQwS8-R9WOPNdb5JXWMdZdDeC3gNR_3R5kKZTUv9r48xRUYAT_0bzFKCm0Ffnhv-gdvuHmytxanNFKE2GkBxejBXpTpQEG2gAbKpO1NxGM4ld7YitfL1BNrpIaj-KMNSyGRHEwVqjBH0fhTA8uLioXbz84Zo90Sec1yNs2ePbZGu2L1fdgVc/w212-h320/718ch9z4aUL._SY500_.jpg" width="212" /></a><br />The connector kit includes 18<br />exact connectors. 3 are needed<br />to make 2 straight stalks, and<br />another 3 (not overlapping with<br />the former 3) are needed to<br />make 2 bent stalks. Both the<br />straight and bent sets of stalks<br />raise the lollipop antennas above<br />the obstruction of&nbsp;tripod clamp.</td><td><table border="1"><tbody>
+        <tr><td>First antenna:<br />RP-SMA extension<div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAUnioV5AHWAZj_oHuXb5eGgn1ztXO9PBC66piO0CXoGu8IvWqYsB7wVa1NwJ68UFPwADpSSltSrxOngTiUgTn1J-lf0qKmkZZbYzlSU9OadO5vDbOqVpDpru5vHjJxYpOkWzhc3VQb95akDJtkj_fyGKtriiz0e62Mi7b7JzUacZgU0VKM2AVfrgvwXo/s509/51SZUd9sOSL._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="509" height="164" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAUnioV5AHWAZj_oHuXb5eGgn1ztXO9PBC66piO0CXoGu8IvWqYsB7wVa1NwJ68UFPwADpSSltSrxOngTiUgTn1J-lf0qKmkZZbYzlSU9OadO5vDbOqVpDpru5vHjJxYpOkWzhc3VQb95akDJtkj_fyGKtriiz0e62Mi7b7JzUacZgU0VKM2AVfrgvwXo/w168-h164/51SZUd9sOSL._SY500_.jpg" width="168" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhpJTKEG70kWtvNytbbMd99Q1tkDBN_FjvDHhI6oB2pinefZwEoCPBNiVC_528XsI9nrZStX1wsbdQiUf2slALey9ke8S2co7F2yN-oNUkID0jmq2ock9f4PC5wPAbhkjuRCUgXtgLx8Gd9Br0o7wLsO7YAoQBWu9JgVfCdX3EclwspFDc-pjfJTBFGnU/s533/51P8sq4R+RL._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="533" height="163" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhpJTKEG70kWtvNytbbMd99Q1tkDBN_FjvDHhI6oB2pinefZwEoCPBNiVC_528XsI9nrZStX1wsbdQiUf2slALey9ke8S2co7F2yN-oNUkID0jmq2ock9f4PC5wPAbhkjuRCUgXtgLx8Gd9Br0o7wLsO7YAoQBWu9JgVfCdX3EclwspFDc-pjfJTBFGnU/w173-h163/51P8sq4R+RL._SY500_.jpg" width="173" /></a></div></td></tr>
+        <tr><td>Second antenna:<br />RP-SMA-female-to-SMA-female<br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMIKBQl3Vny0vS96bv3hzR2uqESAWURhpO3QsVf4PO-zN8djUdNdptkSUwnyIUHYv-p5F9PPV-yhMFiQCLH19rBFvipq7jYFtQzK-mOjCOWySIwvSsqKY2cN0yEvC8iFlkhGEKYv5F2B2ou0_zM5kH0jT3VISwf718YCgvG_eUcVyOcVey4pne4lXVxkU/s530/61uFXcpf6SL._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="530" height="162" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjMIKBQl3Vny0vS96bv3hzR2uqESAWURhpO3QsVf4PO-zN8djUdNdptkSUwnyIUHYv-p5F9PPV-yhMFiQCLH19rBFvipq7jYFtQzK-mOjCOWySIwvSsqKY2cN0yEvC8iFlkhGEKYv5F2B2ou0_zM5kH0jT3VISwf718YCgvG_eUcVyOcVey4pne4lXVxkU/w171-h162/61uFXcpf6SL._SY500_.jpg" width="171" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQoBIaQsgqCthJ_tg01MOiG12BoMC9pXrztbrL9JVN775yZjCwgBpj6Ch-IIBcDfZabUD4f9cZi9y28MQF8qJxNJ34Yf1DvNi4cy9b1YeyPu7lfw_kH_8MxV_YL36tGCUHWT3YSs6YJBiJPihyOPClJOZhhGvMnE7B6JoTbQ2huVm_KXPQK7xjBggniIE/s500/613Yo5EH4LL._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="496" height="171" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQoBIaQsgqCthJ_tg01MOiG12BoMC9pXrztbrL9JVN775yZjCwgBpj6Ch-IIBcDfZabUD4f9cZi9y28MQF8qJxNJ34Yf1DvNi4cy9b1YeyPu7lfw_kH_8MxV_YL36tGCUHWT3YSs6YJBiJPihyOPClJOZhhGvMnE7B6JoTbQ2huVm_KXPQK7xjBggniIE/w169-h171/613Yo5EH4LL._SY500_.jpg" width="169" /></a></div>combined with SMA-male-to-RP-SMA-male<br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNhveJI3X-PGruJpTgegmHY5mt9O5q10pfkUjROYKTFvJSiDD0TuvL5kNYXRiP4PdDPMDUHkM9FBco6OvgioQVE5YxjFH-wzeerP0sBVCO-t63zOmMj7pNsOIyjoJRDGybgkDoYruImpHnMLVfuH0WnRK8V9No9gtthv7Q7WZFv2ztVeFj_3Eoe1M6LMU/s525/51-nkJqyXdL._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="525" height="164" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNhveJI3X-PGruJpTgegmHY5mt9O5q10pfkUjROYKTFvJSiDD0TuvL5kNYXRiP4PdDPMDUHkM9FBco6OvgioQVE5YxjFH-wzeerP0sBVCO-t63zOmMj7pNsOIyjoJRDGybgkDoYruImpHnMLVfuH0WnRK8V9No9gtthv7Q7WZFv2ztVeFj_3Eoe1M6LMU/w172-h164/51-nkJqyXdL._SY500_.jpg" width="172" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-p1QVcLfdT-Js7IRjn9gjDS4W_AXFOnjt5pNC2-m6Z8R8W5wAx8552BtndDHbtfOpZ1nxO7tzvSUZ3zRoy0g2K7YHNPPMGcEbO7bMz97ti71b60UMHTlZ2g7CzgSFNTHFRYOu3eV9JebpHHAWV5JsyzWlgAyUh0_eQWFUFUoqH1DJ-Co-DNA6-fbsfYA/s500/516qqzZGl4L._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="490" height="171" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi-p1QVcLfdT-Js7IRjn9gjDS4W_AXFOnjt5pNC2-m6Z8R8W5wAx8552BtndDHbtfOpZ1nxO7tzvSUZ3zRoy0g2K7YHNPPMGcEbO7bMz97ti71b60UMHTlZ2g7CzgSFNTHFRYOu3eV9JebpHHAWV5JsyzWlgAyUh0_eQWFUFUoqH1DJ-Co-DNA6-fbsfYA/w168-h171/516qqzZGl4L._SY500_.jpg" width="168" /></a></div></td></tr>
+        </tbody></table></td><td><table border="1"><tbody>
+        <tr><td>First antenna:<br />RP-SMA extension bend<br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTLUbyZg-fzrE_E660ow5RzrfS1XHQrsi03TyIg_6KK0qet6GRuaGc4La_k75mSlrkROLVQ_m5rOB8ZHeq3QAq5t5GyZCKsYODjvJQbETcBlTOlgLkvx-3xYytf-N4tG9L2fBQ6UnEWxm8dPT4voJeYLYri_c-DdiCX_o914HQ4l1O_lcQPqx0SwbDdKA/s500/51YV6+ud2oL._SY500_%20(1).jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="492" height="171" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTLUbyZg-fzrE_E660ow5RzrfS1XHQrsi03TyIg_6KK0qet6GRuaGc4La_k75mSlrkROLVQ_m5rOB8ZHeq3QAq5t5GyZCKsYODjvJQbETcBlTOlgLkvx-3xYytf-N4tG9L2fBQ6UnEWxm8dPT4voJeYLYri_c-DdiCX_o914HQ4l1O_lcQPqx0SwbDdKA/w168-h171/51YV6+ud2oL._SY500_%20(1).jpg" width="168" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0oz-I6GVRhniWLaC74He-DGJT3LYWNYbXrdSPMEGmFjCmLG9cURFPYo3JcPmrzRH8n5C8gN7s9OrrbTuef_Tz49OEZI4A23PZ3OnxJCkmGpH6zcOT9LWJ3t8AEaZ4-2ta9oZmW3Kz2GgBttnyiXUnYgn5DiXhh0KtO-TIpdaoJBzinH4iMeqqs2_gXtM/s500/51wxrsyHDaL._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="451" height="170" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj0oz-I6GVRhniWLaC74He-DGJT3LYWNYbXrdSPMEGmFjCmLG9cURFPYo3JcPmrzRH8n5C8gN7s9OrrbTuef_Tz49OEZI4A23PZ3OnxJCkmGpH6zcOT9LWJ3t8AEaZ4-2ta9oZmW3Kz2GgBttnyiXUnYgn5DiXhh0KtO-TIpdaoJBzinH4iMeqqs2_gXtM/w154-h170/51wxrsyHDaL._SY500_.jpg" width="154" /></a></div></td></tr>
+        <tr><td>Second antenna:<br />RP-SMA-female-to-SMA-male<br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEvMqz-Mjm3R0q6EwGOfsrqrcmv8a-ma4DklTCXCkJS7kaOprh491uBeRZd8yVggz-3W_UgRlRX5MF17ftZZtN4ac9V2MyrSJkE8epjUQSOfDdeJs2mNeu8dSP_bgRdCu4O-1I8Q8FU3JfnHfLPr0Nh4t3ThjcvPRjZhgj5TzOnAxpoY83cwI2kaO9nuc/s500/51mlJCse8mL._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="473" height="169" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEvMqz-Mjm3R0q6EwGOfsrqrcmv8a-ma4DklTCXCkJS7kaOprh491uBeRZd8yVggz-3W_UgRlRX5MF17ftZZtN4ac9V2MyrSJkE8epjUQSOfDdeJs2mNeu8dSP_bgRdCu4O-1I8Q8FU3JfnHfLPr0Nh4t3ThjcvPRjZhgj5TzOnAxpoY83cwI2kaO9nuc/w159-h169/51mlJCse8mL._SY500_.jpg" width="159" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsqIvzed9GBcdW7heEyexskMX8EcY-92dVr-h3Ln3HRorlXr6g0W9fCJpjW8uuPOC-HmQRXveH5WODdTdrqU99pfD6alcY9tKLVPejqzZgmQFC94H2ErfXxIx7ZRI2xODnTBTSWNouIR8DKGMYFGkLihl3CZaYcoQ7SzSkT-Iukw7zd1M8jBytUVyDeOs/s526/51c10RClRZL._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="526" height="166" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsqIvzed9GBcdW7heEyexskMX8EcY-92dVr-h3Ln3HRorlXr6g0W9fCJpjW8uuPOC-HmQRXveH5WODdTdrqU99pfD6alcY9tKLVPejqzZgmQFC94H2ErfXxIx7ZRI2xODnTBTSWNouIR8DKGMYFGkLihl3CZaYcoQ7SzSkT-Iukw7zd1M8jBytUVyDeOs/w175-h166/51c10RClRZL._SY500_.jpg" width="175" /></a></div>combined with SMA-female-to-RP-SMA-male<br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG5ByHte_LWcWfK9LXB3_GLja7C2n0L7nUwsWricrzNlwLv04nXp6hRynq2skkKFqFEUNmxaAotR4zHhU_HTva0CVn5PMGXJy9vSU4R3esiKpkDXrcYtdvVM33LBPASrKisLGfviuqFVcKZsXjzIU0yNIqNjpTmrqAe33DOwcRyED-rbAujeLGtW0DpXY/s500/51ZGE8PdoRL._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="488" height="169" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG5ByHte_LWcWfK9LXB3_GLja7C2n0L7nUwsWricrzNlwLv04nXp6hRynq2skkKFqFEUNmxaAotR4zHhU_HTva0CVn5PMGXJy9vSU4R3esiKpkDXrcYtdvVM33LBPASrKisLGfviuqFVcKZsXjzIU0yNIqNjpTmrqAe33DOwcRyED-rbAujeLGtW0DpXY/w165-h169/51ZGE8PdoRL._SY500_.jpg" width="165" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgALkKALQb9XzqogKt0pjglztq48xdeno9weit_c0W_gogWvp827TBjdiOZRSMbo53kVAbp_Jk14bIrahlHp18bVQ_lUBkwtn8Jb7FlAHOlu5Xt2Yt_U-mv-8pILQQmDx21uMOzRMIdwxnsR02IgJtNjuVTd2M4E76R9T8Q6JZw14vUta2QT12Oos1xpsk/s500/511d0Vt0b6L._SY500_.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="500" data-original-width="488" height="169" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgALkKALQb9XzqogKt0pjglztq48xdeno9weit_c0W_gogWvp827TBjdiOZRSMbo53kVAbp_Jk14bIrahlHp18bVQ_lUBkwtn8Jb7FlAHOlu5Xt2Yt_U-mv-8pILQQmDx21uMOzRMIdwxnsR02IgJtNjuVTd2M4E76R9T8Q6JZw14vUta2QT12Oos1xpsk/w165-h169/511d0Vt0b6L._SY500_.jpg" width="165" /></a></div></td></tr>
+        </tbody></table>
+        </td></tr>
+      <tr><td>For storage (single element<br />stalk on the right)&nbsp;When storing<br />the stalks, to avoid the effort of <br />identifying and reassembling <br />from 18 connectors, the 2 sets <br />of connectors are recombined<br />within their own set in this row.<br /><br /></td><td><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVwawgK3docC9G5b4Q9VsxATMkfxGUPBcrUE5KNeQEn-7yqbKfFJo4dAixNbu47_SfCbrN2TrywlOK05TdKH-Df7mbtFzpQhW9pdUYiWXtacnxOnTnOXlVzT0PmkmT9SlWI3VG17rHv5ujb0sOcz2vuutaHNY5mFd5FQ_xCbOu5ef1-pNS_hIr5dzxHH4/s1468/PXL_20260516_140357654~4.jpg" style="margin-left: 1em; margin-right: 1em; text-align: center;"><img border="0" data-original-height="673" data-original-width="1468" height="147" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVwawgK3docC9G5b4Q9VsxATMkfxGUPBcrUE5KNeQEn-7yqbKfFJo4dAixNbu47_SfCbrN2TrywlOK05TdKH-Df7mbtFzpQhW9pdUYiWXtacnxOnTnOXlVzT0PmkmT9SlWI3VG17rHv5ujb0sOcz2vuutaHNY5mFd5FQ_xCbOu5ef1-pNS_hIr5dzxHH4/s320/PXL_20260516_140357654~4.jpg" width="320" /></a></td><td><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMm9xTcxVxTzIqVYyEl8x8oZhOUxKmT0jDJQz4D7n3_ECpoPhKLCmwQttu3QvSn9FLBBzBSwtDsdqY2HHyYax1UKN19Z0mpVZRJ1LICeyGpDB57sfgo7RDOYooIELLq5siEitPVwQPubL0O53tNirJz8pUl49Ri4bnfW5he8qJaHBEuqTtHkYm-ENQ-aQ/s1430/PXL_20260516_164456539~3.jpg" style="margin-left: 1em; margin-right: 1em; text-align: center;"><img border="0" data-original-height="679" data-original-width="1430" height="152" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiMm9xTcxVxTzIqVYyEl8x8oZhOUxKmT0jDJQz4D7n3_ECpoPhKLCmwQttu3QvSn9FLBBzBSwtDsdqY2HHyYax1UKN19Z0mpVZRJ1LICeyGpDB57sfgo7RDOYooIELLq5siEitPVwQPubL0O53tNirJz8pUl49Ri4bnfW5he8qJaHBEuqTtHkYm-ENQ-aQ/s320/PXL_20260516_164456539~3.jpg" width="320" /></a></td></tr>
+      </tbody></table>
+    
+    
+    <div><br /></div><div>Another use of the connector kit, when the VRX's patch antenna faces the sky for high-altitude aiming, as shown in the previous section, is to rotate the lollipop antennas vertically (to point the blind spot toward the sky, which the patch antennas handle), thereby strengthening horizontal radiation reception.</div><div><br /></div><h2 id="weather" style="text-align: left;">Free General Weather App To Predict Wind And UAV Forecast For Wind Profile</h2><div>The UAV Forecast is less accurate than general weather apps for planning a few days ahead.</div><div>The following 3 pictures show that, 1.5 days ahead of a Saturday, the general forecast predicted a windy Saturday morning, while the UAV Forecast predicted a calm Saturday morning.&nbsp;</div><div class="separator" style="clear: both; text-align: center;">
+    
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWDu3XF6BuTMrKBfzTEjLlevxwLq1_9y0pD60VV5g7oM5Kx7VMZR07yDpTMX1Bxq5ijNnOeU7cSK5XnPBbpYNCwpf7HnCV3l7EqLs43RufEwNxKQHIJOtfhc9sbV5FalRSoyC_DgRrXk-gWnkb26LEiQHLN9y3CJE9NEM-Frq8m4by2KHHRX8TRaqntKM/s2220/Screenshot_20250822-000227%20(1).png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="614" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhWDu3XF6BuTMrKBfzTEjLlevxwLq1_9y0pD60VV5g7oM5Kx7VMZR07yDpTMX1Bxq5ijNnOeU7cSK5XnPBbpYNCwpf7HnCV3l7EqLs43RufEwNxKQHIJOtfhc9sbV5FalRSoyC_DgRrXk-gWnkb26LEiQHLN9y3CJE9NEM-Frq8m4by2KHHRX8TRaqntKM/w299-h614/Screenshot_20250822-000227%20(1).png" width="299" /></a>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxsxL2lbyVcoPTtdpySY6BCWAwpKZOE1i3aIukNL2gursnOrdMCNsimDhDwrgMnYoXy_mxPOragrB9fBQOLCSzmJlNsD7Joaa0VV46WqNzdxw9_7AluTYE5IxgRK2LC_mX1Q1xExP1UutsLdyMofkgDjpw1mPf06wG_qem_zCSqtsWRBFw0w4TeGHM9zQ/s2220/Screenshot_20250822-000242.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="615" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxsxL2lbyVcoPTtdpySY6BCWAwpKZOE1i3aIukNL2gursnOrdMCNsimDhDwrgMnYoXy_mxPOragrB9fBQOLCSzmJlNsD7Joaa0VV46WqNzdxw9_7AluTYE5IxgRK2LC_mX1Q1xExP1UutsLdyMofkgDjpw1mPf06wG_qem_zCSqtsWRBFw0w4TeGHM9zQ/w299-h615/Screenshot_20250822-000242.png" width="299" /></a>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuXsENkcJ3U9ZE9htG7mmO3ny7B8FBN1bR0LKfR_xe6bqLr7Zled2j5q83PCCjbzA_SNrz8FmbeBT2RdjoACg4ECZzJueEj91vHaclXgLM9EmBsrFmPnp7ZXUnmdwdSikUiV2VnzkxAqSLgxlAS0XV2YXdRhJvZAwRPIXDjrsA8J6Jmjmp4G2wifwDjpw/s2220/Screenshot_20250822-000542%20(1).png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="617" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuXsENkcJ3U9ZE9htG7mmO3ny7B8FBN1bR0LKfR_xe6bqLr7Zled2j5q83PCCjbzA_SNrz8FmbeBT2RdjoACg4ECZzJueEj91vHaclXgLM9EmBsrFmPnp7ZXUnmdwdSikUiV2VnzkxAqSLgxlAS0XV2YXdRhJvZAwRPIXDjrsA8J6Jmjmp4G2wifwDjpw/w300-h617/Screenshot_20250822-000542%20(1).png" width="300" /></a></div>And the actual Saturday morning, 7AM, was windy, as shown in the following. The UAV Forecast revised its wind speed to 200% of the forecast.</div><div class="separator" style="clear: both; text-align: center;">
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDsMJcMyBREW5Jo84q9od-T0o4VTAIGXTfiepIIxtDRT8GiVAYIr3lIqWhEQYcR-dYleY5t4nWgnDHwYZztgL02dJmG5g9fXJcHdkN7RsMVu7NFFirQUX10EN0xB2dlLQTBMKA8DGejDGkywnaQEfptnuc9uv3MblK7H-drLMceQAzQF6vdOZrx1ss0Lc/s2220/Screenshot_20250823-071922.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="609" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDsMJcMyBREW5Jo84q9od-T0o4VTAIGXTfiepIIxtDRT8GiVAYIr3lIqWhEQYcR-dYleY5t4nWgnDHwYZztgL02dJmG5g9fXJcHdkN7RsMVu7NFFirQUX10EN0xB2dlLQTBMKA8DGejDGkywnaQEfptnuc9uv3MblK7H-drLMceQAzQF6vdOZrx1ss0Lc/w296-h609/Screenshot_20250823-071922.png" width="296" /></a>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLJ_730TXhbQEK_lBCyD-mOjl_qZ0wgj_MHxQHDSz5xK0N6ouMTp2FFXOFgfijIsY9-L0a80dls0OhDvMy2VOy79iR8OriIOJ5I9KNFq55Ry-hYJGsvsJsg171OS7ShAzNMx3bq6A9kMbyHRNnO8rO8bD_e4GjMddLW3e8NZ7Wf5V35ED9A9Qjc_CW6qU/s2220/Screenshot_20250823-071930.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="609" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLJ_730TXhbQEK_lBCyD-mOjl_qZ0wgj_MHxQHDSz5xK0N6ouMTp2FFXOFgfijIsY9-L0a80dls0OhDvMy2VOy79iR8OriIOJ5I9KNFq55Ry-hYJGsvsJsg171OS7ShAzNMx3bq6A9kMbyHRNnO8rO8bD_e4GjMddLW3e8NZ7Wf5V35ED9A9Qjc_CW6qU/w296-h609/Screenshot_20250823-071930.png" width="296" /></a>
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb4j5bKwW8LRZgAEMoJSZRTE3P1YNNEneOJesd-3uOUz4vXgzyllMSmC7eYHdNGxUrYlPuDbu8pgHHZmrQ8G03glTZ9HnIs7wOcOy-7IT178_sRQMkoWNQ0u4Cizj63O3dPiDXeNqfpoKyqd7kaADzzN5CnCjYOpOxlMLh4BKavqUxam774f5YqhK5IoM/s2220/Screenshot_20250823-071758.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="617" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb4j5bKwW8LRZgAEMoJSZRTE3P1YNNEneOJesd-3uOUz4vXgzyllMSmC7eYHdNGxUrYlPuDbu8pgHHZmrQ8G03glTZ9HnIs7wOcOy-7IT178_sRQMkoWNQ0u4Cizj63O3dPiDXeNqfpoKyqd7kaADzzN5CnCjYOpOxlMLh4BKavqUxam774f5YqhK5IoM/w300-h617/Screenshot_20250823-071758.png" width="300" /></a></div><br /><div>However, UAV Forecast provides wind speeds on the ground and in the sky, sometimes a 500% difference between them.&nbsp; The example sunset time here shows that GWeather reported a wind speed of 8mph, while UAV Forecast reported wind speeds of 5-6mph on the ground and 32-33mph in the sky.&nbsp;</div><div class="separator" style="clear: both; text-align: center;">
+      
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsxUCkoJMY07LhAZwr4gI0sM_RGIzPR8v0axGO0ybMBEepLxLWdDNIEFtqIEDrcRKT-B7EfNJ5AYXS_1kRpKb6xbVp5iRRqi6P3QMVJhkNg_CX4A3a4PGDcQY1StHEY2A9hCKtHhFNatFlS2JB_I9OKfJPb9ZZZRU4VgjJbYcvvD_WS6SVQBeBWtxEPDY/s2220/Screenshot_20250726-203846.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="612" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsxUCkoJMY07LhAZwr4gI0sM_RGIzPR8v0axGO0ybMBEepLxLWdDNIEFtqIEDrcRKT-B7EfNJ5AYXS_1kRpKb6xbVp5iRRqi6P3QMVJhkNg_CX4A3a4PGDcQY1StHEY2A9hCKtHhFNatFlS2JB_I9OKfJPb9ZZZRU4VgjJbYcvvD_WS6SVQBeBWtxEPDY/w298-h612/Screenshot_20250726-203846.png" width="298" /></a>
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUSXQKbqeEMKOQiwC5YwEOqQ25ZlAlCebIISg05PhyphenhyphentGW3sRvlhC3HYE0r0JAcpkvCEdfFHdWEu-d3anu9v4emtVbuq-LnbMWkw5aNWh0mm1RW3q6mSHIblcxAbT9CzFu65bRSoSJkptqzJRz4VtgVEg6xO1gSkuagtuiNtYetPbaDPA_QupVUgM8967Q/s2220/20mph%20sky%20wind%20dunstable%20Screenshot_20250726-210311.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="613" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUSXQKbqeEMKOQiwC5YwEOqQ25ZlAlCebIISg05PhyphenhyphentGW3sRvlhC3HYE0r0JAcpkvCEdfFHdWEu-d3anu9v4emtVbuq-LnbMWkw5aNWh0mm1RW3q6mSHIblcxAbT9CzFu65bRSoSJkptqzJRz4VtgVEg6xO1gSkuagtuiNtYetPbaDPA_QupVUgM8967Q/w299-h613/20mph%20sky%20wind%20dunstable%20Screenshot_20250726-210311.png" width="299" /></a>
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaCZgHLJDRw4zhCHVSfl7gcmqmiWJXFMJw1TSOXhiEENC0-LOnCvw_AKe7IMuwHyKifT3_-ZYeKNsiLwzFoyn3k6VZGcXQKu4DHEzzouQz19j1-P6CXhbsjUowh9SxAKrMy1cicnB62AVMK2YVlVsku8DrBiHcMN6C6wZIxFViR2fnf4jcAvPGsIL3JW4/s2220/20mph%20sky%20wind%20Nashua%20Screenshot_20250726-210207.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="615" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaCZgHLJDRw4zhCHVSfl7gcmqmiWJXFMJw1TSOXhiEENC0-LOnCvw_AKe7IMuwHyKifT3_-ZYeKNsiLwzFoyn3k6VZGcXQKu4DHEzzouQz19j1-P6CXhbsjUowh9SxAKrMy1cicnB62AVMK2YVlVsku8DrBiHcMN6C6wZIxFViR2fnf4jcAvPGsIL3JW4/w299-h615/20mph%20sky%20wind%20Nashua%20Screenshot_20250726-210207.png" width="299" /></a></div><div>
+        <table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="410" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-XHnEV_YWKTU.jpg" style="padding: 0em;" width="778" /><div style="font-size: 0.8em; margin-top: -0.5em;">https://archive.org/download/yt-XHnEV_YWKTU/yt-XHnEV_YWKTU.mp4<br />https://archive.org/download/yt-XHnEV_YWKTU/yt-XHnEV_YWKTU.ia.mp4</div></td></tr></tbody></table>
+        The mission at that sunset time tested whether the production build's cusped airfoil stalls in red warning windy conditions with a stipulated 8-degree collective pitch angle. The real, actual wind speed (nearly windless) on the ground matched UAV Forecast's report when I stepped outside the car to deploy the craft. The mission video on the right, between 0:00 and 0:12, shows a high down-pitch attitude keeping the craft in place, confirming that the wind in the sky was indeed quite strong, as reported by UAV Forecat.</div><div class="separator" style="clear: both; text-align: center;">
+        
+        
+
+</div>The production build's cusped Joukowsky airfoil was verified without a stall in red warning wind conditions using UAV Forecast. The verification mission could not be done with the general weather GWeather app.<br /><div><br /></div><div>Nonetheless, the general weather app often, but not always, can predict a calm, wind reversal time several days ahead with an accuracy of within 1.5 hours. UAV Forecast misses the time by 200% to the accuracy of the Google Weather app. The following is an example of predicting a wind reversal three days ahead for Wednesday at 11:00 AM.&nbsp;</div><div class="separator" style="clear: both; text-align: center;">
+      <table><tbody><tr><td>
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1-MpLJmXPN2oQT617PgIpNsl1OJ1c86e4aM5EXynSbve0Qx4q2TilREs_htMw5bQATuDIkINCb5ENT-4y9cPlmz-1BoxEK0x_nimIvN2Kt9to1Wo67eF3tH2EShCUILPwb5EBxKDRvGpjks5oTEHC5IwKCKoWGAHhU518M6iSemH80aYSC91ztORaZpU/s2220/Screenshot_20250824-191017.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1-MpLJmXPN2oQT617PgIpNsl1OJ1c86e4aM5EXynSbve0Qx4q2TilREs_htMw5bQATuDIkINCb5ENT-4y9cPlmz-1BoxEK0x_nimIvN2Kt9to1Wo67eF3tH2EShCUILPwb5EBxKDRvGpjks5oTEHC5IwKCKoWGAHhU518M6iSemH80aYSC91ztORaZpU/w281-h576/Screenshot_20250824-191017.png" width="277" /></a></td><td>
+      <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzSRgpOOzrA9lAHkTk5CXKnyTu6k2XZgqUJoKM8Oh03VHVgqZ-L1dMGHoObp6nuSMwXFLHwSTZNhlPcGXp4p5HtIfT1_HSkHhGh3qHw5syPk7Tdn9uFyNKOsU2Q-9ewh1aESwgkkkH3yLyZqPnHWzvfleWi3bCLgqx9fdL7ef2u6kyWxhrDngwzRDkwgU/s2220/Screenshot_20250824-191028.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="578" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzSRgpOOzrA9lAHkTk5CXKnyTu6k2XZgqUJoKM8Oh03VHVgqZ-L1dMGHoObp6nuSMwXFLHwSTZNhlPcGXp4p5HtIfT1_HSkHhGh3qHw5syPk7Tdn9uFyNKOsU2Q-9ewh1aESwgkkkH3yLyZqPnHWzvfleWi3bCLgqx9fdL7ef2u6kyWxhrDngwzRDkwgU/w280-h575/Screenshot_20250824-191028.png" width="277" /></a></td><td><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe0DrjbzxH2g3kKixbg58pC8lH8jI68VzbWHbdk1Azd9pMc1uwOFnZMKjFr8uL71C27gzTIA8IlwWJE-Ky3yPw5ntc-tosZp_LU6D03uwKRJNrIPPnFSJSWEhPla6GjtZaIyb92ZOGgs7ct-dlahTDdyg_JC4bBWZwcgaUtpsAmaoqbajuAnPgnlh6tms/s2220/Screenshot_20250824-191310.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhe0DrjbzxH2g3kKixbg58pC8lH8jI68VzbWHbdk1Azd9pMc1uwOFnZMKjFr8uL71C27gzTIA8IlwWJE-Ky3yPw5ntc-tosZp_LU6D03uwKRJNrIPPnFSJSWEhPla6GjtZaIyb92ZOGgs7ct-dlahTDdyg_JC4bBWZwcgaUtpsAmaoqbajuAnPgnlh6tms/w287-h588/Screenshot_20250824-191310.png" width="277" /></a></div></td><td><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFZ1cDeakTi_7zouS6O1d75XtQjl2QAziB9txBDbJvFflJvR36gc_yxkBlaKTeBNFcPjWaHSajfuCxG_Xbr1TSn6LGnOxt8XGGd3lVRkllTvc5GcC61xpZCKLM6mFKn2dq0vr40OwMOUNTaFoGD5N_fWZljrliwKWjarZ3qrB_rA5hq5nR1-whFmPY620/s2220/Screenshot_20250824-191208.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiFZ1cDeakTi_7zouS6O1d75XtQjl2QAziB9txBDbJvFflJvR36gc_yxkBlaKTeBNFcPjWaHSajfuCxG_Xbr1TSn6LGnOxt8XGGd3lVRkllTvc5GcC61xpZCKLM6mFKn2dq0vr40OwMOUNTaFoGD5N_fWZljrliwKWjarZ3qrB_rA5hq5nR1-whFmPY620/w288-h590/Screenshot_20250824-191208.png" width="277" /></a></td></tr></tbody></table>
+        
+        </div>The actual Wednesday wind calmed at 11 AM, and the reversal occurred at 12 noon, as follows.<div><div class="separator" style="clear: both; text-align: center;">
+          <table><tbody><tr><td>
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgctmgrz2vetE4dfCOgJN0EkzXeKjsmtkEq-GGJSt50mKrXav15DFSO6ZarZ4WR55587c7BEQnda00sSqltQcuJNRJJ1N1G-ZpKW4oea4vRPW9dvgwPBVeonTNYAgH50s95KcckWO9tbfWU1XAFl33jIb5Jf3sV8N9OB7m0SVOjAslj6BUvMCYRPJI0hJ8/s2220/Screenshot_20250827-110041.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgctmgrz2vetE4dfCOgJN0EkzXeKjsmtkEq-GGJSt50mKrXav15DFSO6ZarZ4WR55587c7BEQnda00sSqltQcuJNRJJ1N1G-ZpKW4oea4vRPW9dvgwPBVeonTNYAgH50s95KcckWO9tbfWU1XAFl33jIb5Jf3sV8N9OB7m0SVOjAslj6BUvMCYRPJI0hJ8/w312-h640/Screenshot_20250827-110041.png" width="277" /></a></td><td>
+          
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzgOk15f3SWUxy0kJzncuTXxO6aPAXsQIqEHqo_QQeqUlxdalkGsuL2jGJXP2SlL9YZzyptqsa6jbJTY2ocGgvngWhAqDWD7ZANzJYrXlyRpR27EYyf2HR4Xr3O8nftMNOWIQIutC0NEZU2wfY4uDE4aJPf_aRkjOJFns_4bGOxHciM5iMZQO2zBogTgI/s2220/Screenshot_20250827-110046.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhzgOk15f3SWUxy0kJzncuTXxO6aPAXsQIqEHqo_QQeqUlxdalkGsuL2jGJXP2SlL9YZzyptqsa6jbJTY2ocGgvngWhAqDWD7ZANzJYrXlyRpR27EYyf2HR4Xr3O8nftMNOWIQIutC0NEZU2wfY4uDE4aJPf_aRkjOJFns_4bGOxHciM5iMZQO2zBogTgI/w312-h640/Screenshot_20250827-110046.png" width="277" /></a></td><td>
+          
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzKnW3WCLZ-EJiQ6Wgr-DMR1OTMi7q8a-CceblNu7TT63yV3ySamPTZGoVptSqUrcZwCYoigLRkO3zS3658ZPODsLgjQ3aHVqTNbLKZ8Kq6WSWoK5NcDAbnM32P12gHIVqdfFfIZg9owALokipgmdze5vkSrGJE7jBQPSEcz4Hvqii0miGPp-yHlaVgU/s2220/Screenshot_20250827-102943.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzKnW3WCLZ-EJiQ6Wgr-DMR1OTMi7q8a-CceblNu7TT63yV3ySamPTZGoVptSqUrcZwCYoigLRkO3zS3658ZPODsLgjQ3aHVqTNbLKZ8Kq6WSWoK5NcDAbnM32P12gHIVqdfFfIZg9owALokipgmdze5vkSrGJE7jBQPSEcz4Hvqii0miGPp-yHlaVgU/w312-h640/Screenshot_20250827-102943.png" width="277" /></a></td><td>
+          
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcBAci3D9n1JC2AxvNNPAfPpBVGUjxzPyvKe3rt2nx2mNz9NjWzSje_Mpzn4AYrL1BMkuMZ0AseIMoch3fhjxxjrxEmeQE11L4z7ml_TmW7mtZOjEjTfl66yoOh0fAC-ho53wAmASvZc9sTI9EnSMZhp-SC1p7EFDDRtc9PoBw7-k8FbxZ3SC0_9jzmO4/s2220/Screenshot_20250827-115547.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="568" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcBAci3D9n1JC2AxvNNPAfPpBVGUjxzPyvKe3rt2nx2mNz9NjWzSje_Mpzn4AYrL1BMkuMZ0AseIMoch3fhjxxjrxEmeQE11L4z7ml_TmW7mtZOjEjTfl66yoOh0fAC-ho53wAmASvZc9sTI9EnSMZhp-SC1p7EFDDRtc9PoBw7-k8FbxZ3SC0_9jzmO4/w312-h640/Screenshot_20250827-115547.png" width="277" /></a></td></tr></tbody></table>
+          
+          </div><div><div>
+          <table><tbody><tr><td>
+          <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKCgf3cX8HzkD1GynutXs4twB1Bs_x9iXZ3jPdjYi3IKBeYJEAMxDqh1-yX6mqys9zXn-M5tEwaIWyvbyj0g3NFJIajbW22ut3WnCu3XfcfSjL-IDyzcHg2BQO-zeOBB0c0wDgXE1HRgecV-6xg4TgOzuQwxmud92lUDvgsWc79OgI_exSdaL0sJgSo0c/s2220/Screenshot_20250824-191118.png" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2220" data-original-width="1080" height="477" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKCgf3cX8HzkD1GynutXs4twB1Bs_x9iXZ3jPdjYi3IKBeYJEAMxDqh1-yX6mqys9zXn-M5tEwaIWyvbyj0g3NFJIajbW22ut3WnCu3XfcfSjL-IDyzcHg2BQO-zeOBB0c0wDgXE1HRgecV-6xg4TgOzuQwxmud92lUDvgsWc79OgI_exSdaL0sJgSo0c/w233-h477/Screenshot_20250824-191118.png" width="233" /></a><br /></td><td>
+            <iframe allowfullscreen="" frameborder="0" height="476" mozallowfullscreen="true" src="https://archive.org/embed/walksnail-all-stock-antennas-capable-25-mbps-25ms-1km-out.-blade-fusion-180-250g-betaflight-4.5" webkitallowfullscreen="true" width="845"></iframe><br /></td></tr></tbody></table>
+          
+ The calm wind and near low tide allowed the proximity mission in the video on the right.  <br /><br /></div><div><div><table border="0" style="clear: right; float: right; margin-bottom: 0; margin-left: 1em; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="225" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-n13Sn5sTiD8.jpg" width="415" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-n13Sn5sTiD8/yt-n13Sn5sTiD8.mp4</td></tr></tbody></table></div><div><h2>Electronic calibration to fix aborted/diminished dive</h2><div>&nbsp;The example on the right is of diminished dive happened with 1495us center pitch PWM output. The full deflection of the stick is 720 degrees per second. The 5us from center 1500us is 5 / 500 x 720 x 0.25(exp) x 6(sec) = 10.8 degrees tilted dive at the bottom of the dive. And this tilting is also very obvious when tethered hovering in hand.</div></div></div>
+<h2 id="z1fc100hz" style="clear: both;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6p4sFZyKHjL5LGUC2UwdtaQLwq7479W38Nk187_j5vIVqDfRFQDF7ybq5qU81dTv5k-3HWFvra-PgN3jbF39MpWrUf-fxrJY_GiXj93B4EO43FGzZSvcBYkn3UnVDE-AhZd-OCbNbcyWWvRwPeCMHBUzq7sg6X3-LMa1Xrec6lJD1tIyqAAuZ5BWJkLU/s2834/PXL_20260515_125700622~2.jpg" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" data-original-height="2270" data-original-width="2834" height="459" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6p4sFZyKHjL5LGUC2UwdtaQLwq7479W38Nk187_j5vIVqDfRFQDF7ybq5qU81dTv5k-3HWFvra-PgN3jbF39MpWrUf-fxrJY_GiXj93B4EO43FGzZSvcBYkn3UnVDE-AhZd-OCbNbcyWWvRwPeCMHBUzq7sg6X3-LMa1Xrec6lJD1tIyqAAuZ5BWJkLU/w572-h459/PXL_20260515_125700622~2.jpg" width="572" /></a>Video Receiver Setup</h2><div>The Povasee 5000 can power the Walksnail VRX for 25 minutes (without video recording) with only 2% battery discharge (from 100% to 98%), as shown in the following picture. The year-round battery jump power bank requires sun shielding to prevent overheating in the summer with a piece of white letter-sized paper, as pictured on the here.<a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0mmmIs-ijDdU-5QH4DE-i3IdNLBgSL4hAJOseVSKHih5aHC2DGuosA5mWpvGsZQM9AI4QdzfcV2-_egASgHxnpFPPf4kIF9K05o1R5dAD02aTThvnfwOdvQeZOkMAeKwlxZtBCaAabHdlmAvOalRY0lmWOxWpRyZ1TI1-Jcho3bl9tk56KAqlBzZw5YY/s2860/PXL_20260515_124636850~3.jpg" style="clear: right; margin-bottom: 1em; margin-left: 1em; text-align: center;"><img border="0" data-original-height="2575" data-original-width="2860" height="288" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0mmmIs-ijDdU-5QH4DE-i3IdNLBgSL4hAJOseVSKHih5aHC2DGuosA5mWpvGsZQM9AI4QdzfcV2-_egASgHxnpFPPf4kIF9K05o1R5dAD02aTThvnfwOdvQeZOkMAeKwlxZtBCaAabHdlmAvOalRY0lmWOxWpRyZ1TI1-Jcho3bl9tk56KAqlBzZw5YY/s320/PXL_20260515_124636850~3.jpg" width="320" /></a></div><div class="separator" style="clear: both; text-align: left;"><br /></div><div class="separator" style="clear: both; text-align: left;">&nbsp;The letter-sized paper is large enough to also shield the VRX, as discussed in the previous section.&nbsp;As a video demonstration here with alternative Talentcell 6000USB, antennas are inside the car with no obvious signal degradation by the windshield, which is made of glass and PVB plastic material that are not known to block WiFi signals with far lower frequencies than infrared (which is known to be blocked by glass and PVB). This setup is used by all mission videos in all chapters of this blog unless otherwise explicitly stated.</div><div class="separator" style="clear: both; text-align: left;"><br /></div><div class="separator" style="clear: both; text-align: center;">
+  <iframe height="576" src="https://www.youtube.com/embed/-cVgYWp8dsQ" width="1024"></iframe>
+  <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="508" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt--cVgYWp8dsQ.jpg" width="903" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt--cVgYWp8dsQ/yt--cVgYWp8dsQ.mp4</td></tr></tbody></table></div><div><br /></div><div><br /></div><div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEaWlQ3KUdGmju5JWLPpi7Pqky3lB6CAnFPYmtJ3n9hZmKxqYUK29cRhcLv4sdZpM1EH6ewTjOovDpkUgFmWd5lDoLaa_lyIB9zkcIbrb1qKFBAxg3nWKDQKIsqmJnKvGO_qMrUXhcf10T7VYs7zO3q0k1ieaC5VMH6-CghwasQ47Wg8AZlw7HsENdhkw/s1995/PXL_20241207_010954255.png" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em; text-align: right;"><img border="0" data-original-height="1995" data-original-width="1864" height="637" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEaWlQ3KUdGmju5JWLPpi7Pqky3lB6CAnFPYmtJ3n9hZmKxqYUK29cRhcLv4sdZpM1EH6ewTjOovDpkUgFmWd5lDoLaa_lyIB9zkcIbrb1qKFBAxg3nWKDQKIsqmJnKvGO_qMrUXhcf10T7VYs7zO3q0k1ieaC5VMH6-CghwasQ47Wg8AZlw7HsENdhkw/w594-h637/PXL_20241207_010954255.png" width="594" /></a>The gaming monitor automatically adjusts its refresh rate to the highest the VRX can generate, as pictured here. There is no obvious way to change this, which is a good thing because you always get a consistent low delay. You can't mess up even if you want to.</div><div><br /><br /></div><div class="separator" style="clear: both; text-align: left;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRq5QCX6l5wTKuzTHO13lD7e0Gs3L7ybfTNyr6Q8ta21LxU6CKEKwXqUyuBIYwHT2bi6T3XcnbUF8L4Il4qSWznHnYVB-F6FOiFefY1hE9HruWUwftaTqu8ohOqKnztdicOAGZI_5djqYeAFN19BqwYSUt4IWC8dxgqyEuz8pRssOVrGqeTn3HBafp1rU/s1260/Screenshot%202024-09-30%2002.20.45.png" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em; text-align: center;"><img border="0" data-original-height="972" data-original-width="1260" height="584" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRq5QCX6l5wTKuzTHO13lD7e0Gs3L7ybfTNyr6Q8ta21LxU6CKEKwXqUyuBIYwHT2bi6T3XcnbUF8L4Il4qSWznHnYVB-F6FOiFefY1hE9HruWUwftaTqu8ohOqKnztdicOAGZI_5djqYeAFN19BqwYSUt4IWC8dxgqyEuz8pRssOVrGqeTn3HBafp1rU/w756-h584/Screenshot%202024-09-30%2002.20.45.png" width="756" /></a>The brand-new VRX cost is here. However, it is much cheaper when you purchase it as part of a combo with a VTX. And our spreadsheet accounting uses the cheaper combo price and splits the low price into its component parts, as is practiced in the <a href="https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html" rel="nofollow" target="_blank">parts discussion chapter</a>.</div><div><br /><div class="separator" style="clear: both; text-align: left;"><div><h2>FPV Feed Mission Path Tracking</h2><div><div class="separator" style="clear: both;">The raw FPV DVR recorded mp4 of the tail-spin crash with fishbowl optical illusion is saved at googledrive <a href="https://drive.google.com/file/d/1IchzErZsqhmW0qukS_ZLuJz3CpO4A27t">https://drive.google.com/file/d/1IchzErZsqhmW0qukS_ZLuJz3CpO4A27t</a> .<br /><div>When viewed in Android MX Player or the FPV headset, the last 3 frames used to track down the wreckage is not available frame-by-frame. A laptop or Chromebook with Avidemux.AppImage is needed to step in the last 3 frames.&nbsp;<br /></div><div><br /></div></div></div></div><h2>Avsaase/walksnail-osd-tool From Github&nbsp;</h2><div>Compatible with Chromebook for crash GPS searching with frame-by-frame video of a crash.</div><div><br /></div><h2>Anthwlock/untrunc From Github</h2><div>Compatible with Chromebook for crash-interrupted VRX .mp4 file un-corrupting. The code is based on original ponchio/untrunc that has bug compatibility with Chromebook.&nbsp;</div><div><br /></div><pre>  248  git clone --recurse-submodules https://github.com/ponchio/untrunc
+  249  cd untrunc
+  250  vim ../untrunc-master/README.md 
+  251  ls
+  252  cd libav/
+  253  ls
+  254  ./configure 
+  255  sudo apt install yasm wget
+  256  ./configure 
+  257  make FF_VER=3.3.9
+  258  vim ../untrunc-master/README.md 
+  259  cd ../
+  260  vim ../untrunc-master/README.md 
+  261  grep g++ ../untrunc-master/README.md 
+  262  vim ../untrunc-master/README.md 
+  263  g++ -o untrunc -I./libav file.cpp main.cpp track.cpp atom.cpp codec_*.cpp codecstats.cpp codec.cpp mp4.cpp log.cpp </pre><pre>-L./libav/libavformat -lavformat -L./libav/libavcodec -lavcodec -L./libav/libavresample -lavresample -L./libav/libavutil </pre><pre>-lavutil -lpthread -lz -std=c++11</pre><pre>  264  sudo cp untrunc /usr/local/bin
+  265  which untrunc
+  266  untrunc
+  305  cd ../../
+  306  cd MyFiles/Downloads/
+  307  untrunc ./AvatarS0086.mp4 ./AvatarS0087.mp4
+  </pre></div><div class="separator" style="clear: both; text-align: left;"><h2>In-Car Battery Charging</h2><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7pQWbGe-fCWa1kqi_fvfLrBJeqJp1NMlTnjzcVK5dCEsrcBQJk5FXNGa4HoY2muvm0fk62OndfTj1R7aR5tG-Ha9erQRBbtK7Gfhj7CUBm9QG78ppLNsJ3aOQf7O4z-IrUxNeY5CCUQ70ggVK3r-SNBWwQiaTIsKjxKKmAsbDMaDwlwvsyNHpgeugQLI/s3004/PXL_20250611_162158804.jpg" style="clear: right; float: right; margin-bottom: 1em; margin-left: 1em;"><img border="0" data-original-height="1424" data-original-width="3004" height="304" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7pQWbGe-fCWa1kqi_fvfLrBJeqJp1NMlTnjzcVK5dCEsrcBQJk5FXNGa4HoY2muvm0fk62OndfTj1R7aR5tG-Ha9erQRBbtK7Gfhj7CUBm9QG78ppLNsJ3aOQf7O4z-IrUxNeY5CCUQ70ggVK3r-SNBWwQiaTIsKjxKKmAsbDMaDwlwvsyNHpgeugQLI/w640-h304/PXL_20250611_162158804.jpg" width="640" /></a></div><span style="text-align: center;">Fight batteries should be warmed/cooled with car vent before charging in cold/hot temperatures.&nbsp;</span>When the car engine is offline, the car battery voltage has a slight drop, so the aviation battery charger needs to be set to output below 1 amp to prevent low low-voltage cut-off during charging. The charger wires are hung by velcro stripes without a sticky backing.&nbsp;</div><div>The alternative TalentCell power bank YB1206000-USB has overheating protection. Keep it on the dashboard and plug it in year-round. If it is overheated by the sun, wait until it cools down to power on.</div></div></div></div></div><h2 style="text-align: left;">Power Bank Povasee 5000 As A Safety/Security Device</h2><div>Povasee 5000 performs well as a jump starter. After jump-starting a mid-sized car that required 2 attempts, the battery charge dropped to about 60%. At 54% charge, the 14.8V voltage was still sufficient for the ground station video system, as shown in the picture below.</div><div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuIErxrpRyH8xA8RrmxsyDpoHwouTmwJgPAutxF2S3cczxfC0fbfanMo0ombYi9zbKI29rS2ULBp5NsdsQZ_aPnvLDF2vZkQDjZicmF-QOec59rX13QJoy8jYyu_S0IUtv3wwSuYjQmwGCypmIA_8cljP-HmgJDo_ZF8vN1b040QO2UmLdvXbIDoKSjuQ/s3024/PXL_20251218_222006199~2.jpg" style="clear: right; margin-bottom: 1em; margin-left: 1em; text-align: center;"><img border="0" data-original-height="2456" data-original-width="3024" height="727" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuIErxrpRyH8xA8RrmxsyDpoHwouTmwJgPAutxF2S3cczxfC0fbfanMo0ombYi9zbKI29rS2ULBp5NsdsQZ_aPnvLDF2vZkQDjZicmF-QOec59rX13QJoy8jYyu_S0IUtv3wwSuYjQmwGCypmIA_8cljP-HmgJDo_ZF8vN1b040QO2UmLdvXbIDoKSjuQ/w895-h727/PXL_20251218_222006199~2.jpg" width="895" /></a></div><div><br /></div><div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizPmCDLYkJ6qSc978scytiP9CEa-tAohpvmHyZm8DB9qARC2aqk6qbhE5wqJlV_gIzcAbpWB4vl6kB65quXKKjnpSS2m8fkoFoqx1LvhpMwPitIdFvQpXWZWyaAOZBFSR10fuQByOZki_Kd3bOYMjWWtCuKaNk6an5QQvJnWuGa9ev-idQvrmWT_8NTzE/s3345/PXL_20260122_132403870~2.jpg" style="clear: right; float: right; margin-bottom: 0em; margin-left: 0em; text-align: center;"><img border="0" data-original-height="3345" data-original-width="2217" height="604" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizPmCDLYkJ6qSc978scytiP9CEa-tAohpvmHyZm8DB9qARC2aqk6qbhE5wqJlV_gIzcAbpWB4vl6kB65quXKKjnpSS2m8fkoFoqx1LvhpMwPitIdFvQpXWZWyaAOZBFSR10fuQByOZki_Kd3bOYMjWWtCuKaNk6an5QQvJnWuGa9ev-idQvrmWT_8NTzE/w400-h604/PXL_20260122_132403870~2.jpg" width="400" /></a>The Povasee 5000 is compact and lightweight at a nominal 88.8Wh; no questions are asked when boarding an airline, as shown on the right. Charging a personal computer/phone at a public USB outlet is generally considered a security no-no. But the power bank can be charged from USB outlets without security concerns.&nbsp;</div><div><br /></div><div>During international travel, power adaptors for one country often fail to fit another country's power outlets due to physical incompatibility. The power bank solves this problem as a security firewall. As shown in the picture, the outlet cables are plugged into the Povasee 5000 year-round, so you never forget to bring them. In the previous Video Receiver Setup section, the barrel-to-USB-C adaptor was seen with Velcro attached to the power cord when not in use for the same fail-proof purpose.<br /><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQAzMXiLbkUbeUgMbttiWhQHOdZYF8Ocsa-KOqdL434utNtNDu3NJv3_NGX0JFZ_errH8OP-9e_9Yc4bNwdA1sjqkHblxajg-j2v-N9rrg70dtDjLVVh3ZvUCH2vshwqiJIRcMaxRRAkqpCI_pQIMIEXJtA_fpM3bRs3AC7-MB5o-n4x1JX-5EMWQ2glM/s2766/PXL_20260518_064415855~2%20(2).jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1454" data-original-width="2766" height="291" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQAzMXiLbkUbeUgMbttiWhQHOdZYF8Ocsa-KOqdL434utNtNDu3NJv3_NGX0JFZ_errH8OP-9e_9Yc4bNwdA1sjqkHblxajg-j2v-N9rrg70dtDjLVVh3ZvUCH2vshwqiJIRcMaxRRAkqpCI_pQIMIEXJtA_fpM3bRs3AC7-MB5o-n4x1JX-5EMWQ2glM/w555-h291/PXL_20260518_064415855~2%20(2).jpg" width="555" /></a></div><div>&nbsp;</div><div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMZ1WClj8sL1vDqAIWIVn14k63yHc1s0-EL3W1mNX5fi24ggmL_trvzZFX3ZVyueJNgrrYRQylLIHZOUoNU5PvkWRK6jZkggRo4za9UDtP_3az7a3sbshcQWkLGXKPZm0A2vpgzeYBJ-h9REv90FS21Lc7HTvkffrtXHLQoLq0HzuPFrM64Bg9jj1JN6Y/s2730/PXL_20260518_064241964~2.jpg" style="clear: right; float: right; margin-bottom: 0em; margin-left: 0em;"><img border="0" data-original-height="1280" data-original-width="2730" height="150" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMZ1WClj8sL1vDqAIWIVn14k63yHc1s0-EL3W1mNX5fi24ggmL_trvzZFX3ZVyueJNgrrYRQylLIHZOUoNU5PvkWRK6jZkggRo4za9UDtP_3az7a3sbshcQWkLGXKPZm0A2vpgzeYBJ-h9REv90FS21Lc7HTvkffrtXHLQoLq0HzuPFrM64Bg9jj1JN6Y/s320/PXL_20260518_064241964~2.jpg" width="320" /></a></div>The Chromebook Plus, with a nominal 50Wh capacity, can be charged to 80% in 1.5 hours with the Povasee 5000, almost as fast as a PD maximized outlet. This also indicates that the Povasee 5000's actual capacity is about half its nominal capacity, near 44.4 Wh. <br />As shown in the picture above and on the right, for periodic inspection of the battery condition, the casing of the power bank can be opened with a standard Philips #2 screw driver and prying from the headlight seam. The headlight cover can be stored in the interior space, along with a plastic bag to hold the removed screws. <br />The extra interior space suggests that the original design of the power bank likely used a 4S 6 Ah battery pack, yielding a total energy of 4*6 Ah*3.7 V = 88.8 Wh, as in the specs. The manufacturer likely halved the battery pack, resulting in an actual capacity of 44.4 Wh.</div><div><div>I have tested the Povasee 5000 under the sun over summer to see its heat protection behave correctly.</div></div><h4 style="text-align: left;">Choose USB-charging-oriented power tools</h4><div><div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghb4EfcHR6Ml9YYS62_6izJsAcZK9Qc93idoLr3pbQ2Sz9P2vw-DInofk3JEV1QGR7jYR57OSHQQK2DSrhFUpbzzWDT4YWZ0KxEULFxZKTT12iAOB5j1Ne1iVlGuHtVD3vJdgc_UZ8RwQ5QPtifUj20KqhnJuDm4eRNujKOj3Os-uWkiUuFKf7_8h2vr4/s1742/PXL_20260521_161811646~2.jpg" style="clear: right; float: right; margin-bottom: 0em; margin-left: 0em; text-align: center;"><img border="0" data-original-height="1742" data-original-width="1035" height="877" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghb4EfcHR6Ml9YYS62_6izJsAcZK9Qc93idoLr3pbQ2Sz9P2vw-DInofk3JEV1QGR7jYR57OSHQQK2DSrhFUpbzzWDT4YWZ0KxEULFxZKTT12iAOB5j1Ne1iVlGuHtVD3vJdgc_UZ8RwQ5QPtifUj20KqhnJuDm4eRNujKOj3Os-uWkiUuFKf7_8h2vr4/w520-h877/PXL_20260521_161811646~2.jpg" width="520" /></a>The USB-to-barrel cable/adaptor kit cannot charge the 8-volt Hypertough rotary tool battery, despite the official product charger being labeled as compatible, as pictured on the right. When I used the Adafruit USB-to-9V 1A adaptor with a powerful wall USB outlet, the adapter's display flickered continuously while the battery indicated continuous charging.&nbsp;</div><div><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl_-bzBBQEAHfHMK3eqYgoKUA4gEQcvBGVmPzOsEXKs9fqxSjeNI7pXWFtUJSq7WXIIb2Fmlnpjzkz6JwRLCBjB7wUZatPsZj0-o58vzk18qoPDKvwhQRBOKr-Uzo396aXb9LFz7Ft0wg9HD-Fqm0AHf0VySV_tULWMPDQFvNAuKBD1eprHKnx-HJhgU4/s1610/PXL_20260516_155612213~2.jpg" style="margin-left: 0em; margin-right: 0em; text-align: center;"><img border="0" data-original-height="1610" data-original-width="890" height="560" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjl_-bzBBQEAHfHMK3eqYgoKUA4gEQcvBGVmPzOsEXKs9fqxSjeNI7pXWFtUJSq7WXIIb2Fmlnpjzkz6JwRLCBjB7wUZatPsZj0-o58vzk18qoPDKvwhQRBOKr-Uzo396aXb9LFz7Ft0wg9HD-Fqm0AHf0VySV_tULWMPDQFvNAuKBD1eprHKnx-HJhgU4/w310-h560/PXL_20260516_155612213~2.jpg" width="310" /></a><br />The transient current at the moment of plugging in likely exceeds 1A at 9V and 2.4A at 5V. When using the Povasee 5000 as the USB power source for 9V, the 8-volt rotary tool's indicator flickers, indicating an unstable charge. When using the Povasee 5000 as the USB power source for 5V, the indicator is stable, but there is no charge after an overnight test.</div></div><div><br /></div><div><div><div class="separator" style="clear: both; text-align: center;">
+    
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGxdXbpZ2IonqDIvx5wgUgx0CvJFj4qmj29jpja5Lq7iirv9ntVgf3aI02HcaXojxL1yUHLD2cEIgU7Ztk_xFHZjJCC3cBwbNDwzwK4Xjq2SaeLEgTgTqRChL11jiqg8S4f422KQrGc9U9uYSWazUmSm434S3gMckeOUrCziwmeY9TP3c-t-3Z1XQghXY/s3425/PXL_20260530_152932062~2.jpg" style="clear: right; float: right; margin-bottom: 0em; margin-left: 0em;"><img border="0" data-original-height="3064" data-original-width="1515" height="780" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhGxdXbpZ2IonqDIvx5wgUgx0CvJFj4qmj29jpja5Lq7iirv9ntVgf3aI02HcaXojxL1yUHLD2cEIgU7Ztk_xFHZjJCC3cBwbNDwzwK4Xjq2SaeLEgTgTqRChL11jiqg8S4f422KQrGc9U9uYSWazUmSm434S3gMckeOUrCziwmeY9TP3c-t-3Z1XQghXY/w284-h640/PXL_20260530_152932062~2.jpg" width="346" /></a>
+    
+    </div></div><div>The picture here includes 2 Arzopa cables, each with a gray organizer Velcro band. One goes from the Anker female USB-C outlet to the Povasee power input USB-C port. This cable is a PD+QC3 cable, and Anker does provide the maximum current QC3 can negotiate with Povasee. So charging the Povasee is much faster with the Anker adapter than with regular USB-A-to-USB-C outlets. But there is little risk of draining the car battery with this charging setup because the Povasee is plugged in year-round and stays at 100% charge, not actively draining the battery. And even when it does drain the car battery dry, it is a jump starter right there.</div><div><br /></div><div>The second Arzopa cable connects the Povasee high-output port to the Arzopa monitor or to anything that needs charging. And it is charging a 12-Volt Hypertough rotary tool battery in the picture.  The power bank's 15V barrel output cannot charge the 8-Volt Hypertough rotary tool's battery. It instantly destroys the tool battery's internal charging circuit upon plugging in, producing a white smoke plume. The official charger for the 12-Volt Hypertough is 5V/2A.</div><div><br /></div><div>It is vitally important not to power up the car's battery in this setup, as the Povasee 5000 does not provide any power output while charging. To be absolutely safe, you can unplug the PD USB-C charging cable from Anker, but that undermines the assurance of an always-charged power bank, because immediately after a bad crash of the drone, you likely want to drive off the accident site and forget to re-plug the PD USB-C cable into the Anker charger.<br /><br />Also shown in the picture is the charging of a toothbrush battery (with a glowing green rim). The alternative TalentCell performs just as well and with correct thermal protection behavior, as shown in video here.<table border="0" style="margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="255" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-toyu2ZbVq5o.jpg" style="padding: 0em;" width="425" /><div style="font-size: 0.8em; margin-top: -0.5em;">https://archive.org/download/yt-toyu2ZbVq5o/yt-toyu2ZbVq5o.mp4</div></td></tr></tbody></table></div><div>12-Volt Hypertough rotary tool accessories kit is pictured here.</div><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYf0agQvBTavA7dsjsdea9ZxnwvMxVBhby2avTOO9uvxtw1PWdPjfEoraO0SuddgSPjtUMlnm2eE_KJIn1ZIq9fxLsHZXHLRzG-fXCD3lFZrKf0mZSaS520iSPvAm17XSkPRMHshyphenhyphen-RNZYRGl6ssEAIu99_GcpMjIJWmobRagL2DvzuTVMF38udZmTE9U/s3338/PXL_20260530_183955387~4.jpg" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1552" data-original-width="3338" height="542" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYf0agQvBTavA7dsjsdea9ZxnwvMxVBhby2avTOO9uvxtw1PWdPjfEoraO0SuddgSPjtUMlnm2eE_KJIn1ZIq9fxLsHZXHLRzG-fXCD3lFZrKf0mZSaS520iSPvAm17XSkPRMHshyphenhyphen-RNZYRGl6ssEAIu99_GcpMjIJWmobRagL2DvzuTVMF38udZmTE9U/w1164-h542/PXL_20260530_183955387~4.jpg" width="1164" /></a></div><br /><div><br /></div><div></div></div>
+
+<h2 style="text-align: left;">USB-To-Barrel Cable/Adaptor Kit</h2>
+<div>The adaptor kit includes a USB-C (oblong silver) tip that works with a 12-18-volt fluctuating power bank, as seen in the previous section.&nbsp;&nbsp;</div><div><div>As shown in the following 2 video comparisons of powering the Pinecil soldering iron, the 5.5x2.5mm (white) tip delivers maximum power from a power bank for high-current tools, such as a soldering iron, and is almost indistinguishable from a PD maximized outlet. When the Povasee power bank powers the Pinecil small soldering iron, it retains 90% of the heating speed of the PD charging adaptor for the Chromebook Plus. The soldering iron stand is made from a large paper clip, shown in the video below.</div><div>
+  <iframe allowfullscreen="" class="BLOG_video_class" height="477" src="https://www.youtube.com/embed/0cw58kV2PKo" width="886" youtube-src-id="0cw58kV2PKo">
+      </iframe>&nbsp;
+  <table border="0" style="display: inline; margin-bottom: 0; margin-left: 0; margin-right: 0; margin-top: 0; margin: 0px;"><tbody><tr><td><img height="453" src="https://raw.githubusercontent.com/jcg1541/raspberrypi/master/preview-screenshots/yt-qKb0nSNa8ac.jpg" width="862" /></td></tr><tr><td style="font-size: 0.8em; margin-top: 0px;">https://archive.org/download/yt-qKb0nSNa8ac/yt-qKb0nSNa8ac.mp4</td></tr></tbody></table>
+  </div><div><br />Continuously discharge the Povasee 5000 to keep it awake while using it with the Pinecil soldering iron, as discussed in the previous section, with a toothbrush battery. This is because the Pinecil soldering iron uses a PID governor to periodically reheat the iron, with idle intervals of more than 5 seconds, and the Povasee 5000 times out its power outlets and itself after 5 seconds of idle. I have also tested using a phone to continuously discharge the power bank. The toothbrush's battery automatically shuts off when it is fully charged, so an alternative power source is needed.</div></div><div><br /></div><div><div class="separator" style="clear: both;">
+    
+    <h2>Walksnail 1S Lite USB Adapter Compatible With HD V2 Cameras.</h2><div>As long as the plug is aligned with the socket to the left most pin when viewing from the right side of the craft toward the left side of the craft.</div><div><br /></div></div><h2>TODO: Carrying Box 17.5 Inches Long, 3 Inches Thick</h2><div class="separator" style="clear: both; text-align: center;">Cut the cardboard by the green line and the seam line pointed by the arrow, cutting the box in half while keeping a lid.<br />
+        <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcCm7TXFqX9oJ4Re37FhzAba2j18pYeSPOpupID9J6-nTqDEUfYiuvliydGbi9Ho1mFTrM3mNVBeV-9l0lkvhTbNQFKraVq-ggvW4C2VJPexhepQ5S5WZ6IiZ9s47xthlD7FS75MFfZCm1ELanQDhlrOEWl5SUp2m28EIl7lni8-XMI_NiT-7hWa39NQk/s2920/PXL_20241218_190751042~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1862" data-original-width="2920" height="278" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjcCm7TXFqX9oJ4Re37FhzAba2j18pYeSPOpupID9J6-nTqDEUfYiuvliydGbi9Ho1mFTrM3mNVBeV-9l0lkvhTbNQFKraVq-ggvW4C2VJPexhepQ5S5WZ6IiZ9s47xthlD7FS75MFfZCm1ELanQDhlrOEWl5SUp2m28EIl7lni8-XMI_NiT-7hWa39NQk/w437-h278/PXL_20241218_190751042~2.jpg" width="437" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvqbVbI49izTHGBucE5XAcpBsF90sGScmR9HFWM1XnMIKQE0SsEg0HbOn9eEwtVxzuDQuNAD3beKfIAD72fTehZmyQ-02RmoR1mz01YrdJ2eWEsUHBsteZe0qkQlUl8FqEmVv3Be1n6q7FhMPIEZaeho9bSaTZYCbK1aUwPB0CO0-OO-hKcATOuKnbFKw/s2908/PXL_20241218_190736941~3.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1844" data-original-width="2908" height="278" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhvqbVbI49izTHGBucE5XAcpBsF90sGScmR9HFWM1XnMIKQE0SsEg0HbOn9eEwtVxzuDQuNAD3beKfIAD72fTehZmyQ-02RmoR1mz01YrdJ2eWEsUHBsteZe0qkQlUl8FqEmVv3Be1n6q7FhMPIEZaeho9bSaTZYCbK1aUwPB0CO0-OO-hKcATOuKnbFKw/w438-h278/PXL_20241218_190736941~3.jpg" width="438" /></a>
+        <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhr66Q_XWhRwMjptU8Q8HBB0urssh79OAgfSmFrGiVnSSh0TgdaVjjh0Sy5NJHM4D-uD99fCZ4gFoeFSSKV-yg3c3RfraAK3OTAlkV1zHhalvTDznQE3-iVS-PdveXTTdRxCVlib-vmvOCyw6fFUMS0D_MToGDc_4-A3Pgc_88A8IIkCsnIW8evglWbALk/s2741/PXL_20241218_192800794~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1057" data-original-width="2741" height="168" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhr66Q_XWhRwMjptU8Q8HBB0urssh79OAgfSmFrGiVnSSh0TgdaVjjh0Sy5NJHM4D-uD99fCZ4gFoeFSSKV-yg3c3RfraAK3OTAlkV1zHhalvTDznQE3-iVS-PdveXTTdRxCVlib-vmvOCyw6fFUMS0D_MToGDc_4-A3Pgc_88A8IIkCsnIW8evglWbALk/w438-h168/PXL_20241218_192800794~2.jpg" width="438" /></a>
+        <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh14PJpZB4A-MsJmf-g0RJx4TlG2Q0UMK9hf2i6pv2XGE5fmMFjcDDAq3U-O7SW5QcMBTRs4ew5gNLpzyj-X84B1emKNvF5ie-kJsiAgOAbau2mvGgxyX-xwxkDx_O9RiJyKOKWXAXSKUD0NxmKa2lMsMys93ErG3axqyHVwYtK14Hb3-NdHh2k_3I5YtM/s2934/PXL_20241218_192815046~2.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1140" data-original-width="2934" height="169" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh14PJpZB4A-MsJmf-g0RJx4TlG2Q0UMK9hf2i6pv2XGE5fmMFjcDDAq3U-O7SW5QcMBTRs4ew5gNLpzyj-X84B1emKNvF5ie-kJsiAgOAbau2mvGgxyX-xwxkDx_O9RiJyKOKWXAXSKUD0NxmKa2lMsMys93ErG3axqyHVwYtK14Hb3-NdHh2k_3I5YtM/w437-h169/PXL_20241218_192815046~2.jpg" width="437" /></a></div><div class="separator" style="clear: both; text-align: left;">The landing skid needs to be trimmed of the 4mm diameter skids themselves, keeping only the stand to narrow down the landing rig to 3 1/4 inches. The box's specification says the inner thickness is 3 inches, but at the inner bottom crease, the inner and outer walls are squeezed together, giving extra room for the tip of the stand legs.&nbsp;<br /><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw8hnHSUf6gyz40SeFmS8mPnHnRAES2jqceMe1nhbFOf5jehXtgqPevPYcjBegxii7B7pKPEYoOD71UZZNbgS79-az_GyABpf8DIdXf7B13Xh5ijo7tC3R3xYR2N-chMUNLzDj7CnkIi8ByEAAYQkKD8D6xwBgpqWIFlmgeD5xb_nxPItyvQq3_wk1pws/s2301/PXL_20261216_051436558~3%20(1)~4.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1510" data-original-width="2301" height="210" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw8hnHSUf6gyz40SeFmS8mPnHnRAES2jqceMe1nhbFOf5jehXtgqPevPYcjBegxii7B7pKPEYoOD71UZZNbgS79-az_GyABpf8DIdXf7B13Xh5ijo7tC3R3xYR2N-chMUNLzDj7CnkIi8ByEAAYQkKD8D6xwBgpqWIFlmgeD5xb_nxPItyvQq3_wk1pws/s320/PXL_20261216_051436558~3%20(1)~4.jpg" width="320" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6T1ecQXOYjM08FGtwEHI4bAtXzhrqZFkXTPkMJJDLDYPJoL1cwzqdF_ie6XBtLSFhHwqudOnU0UNu_ZDtp8xqGCMTFbVC9u8B6i7PX8ktiUuQwhAXOo0eR8eBz1gtJOqwYIvo8OuMPNhFwhu66K32SqV7_6eI2u9eArhtzjuS7XQwvKSXyk_fMJ0ncsg/s2544/PXL_20261216_132133274~3.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="2202" data-original-width="2544" height="209" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6T1ecQXOYjM08FGtwEHI4bAtXzhrqZFkXTPkMJJDLDYPJoL1cwzqdF_ie6XBtLSFhHwqudOnU0UNu_ZDtp8xqGCMTFbVC9u8B6i7PX8ktiUuQwhAXOo0eR8eBz1gtJOqwYIvo8OuMPNhFwhu66K32SqV7_6eI2u9eArhtzjuS7XQwvKSXyk_fMJ0ncsg/w242-h209/PXL_20261216_132133274~3.jpg" width="242" /></a><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIXojMrC23XCERumGMRVs4xF7k6jmnP9XMVrgeambF4j1abBvsvhqnHMshy6fpCDOuuzDkpsgoXIpBX8Jur4eUbhvL1l5HuVgKw9F_Dj09rQpRXeplOHRE2PQgCILg1mps4Q2tp-b2qzi7D_JxenTViXY2fj6xGQf46DJbmVfDUqhfMFc4yhMDE7M680w/s2341/PXL_20261216_051625869~5.jpg" style="margin-left: 0em; margin-right: 0em;"><img border="0" data-original-height="1547" data-original-width="2341" height="211" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIXojMrC23XCERumGMRVs4xF7k6jmnP9XMVrgeambF4j1abBvsvhqnHMshy6fpCDOuuzDkpsgoXIpBX8Jur4eUbhvL1l5HuVgKw9F_Dj09rQpRXeplOHRE2PQgCILg1mps4Q2tp-b2qzi7D_JxenTViXY2fj6xGQf46DJbmVfDUqhfMFc4yhMDE7M680w/s320/PXL_20261216_051625869~5.jpg" width="320" /></a></div><br />
+  
+  <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjawBISle6tnZzXe2g5zbKFGeUYQuKVRi4NaZleX4huqav4wZzcMN9mOkZ_2gX-RZ6F58fc6WaPqqGir8BzdOMpyh6Bblqb6iQJmDF4uG51rw1k6eWbgus0A77tG6ukDz7ivOu9KKQY8bCOQhnCndg5YY1xll7ZESFayiUb40DQKUJ68Twgp13QvUNgQuc/s610/stratos200_tailfin.png" style="clear: right; float: right; margin-left: 0em; margin-right: 0em; text-align: left;"><img border="0" data-original-height="263" data-original-width="610" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjawBISle6tnZzXe2g5zbKFGeUYQuKVRi4NaZleX4huqav4wZzcMN9mOkZ_2gX-RZ6F58fc6WaPqqGir8BzdOMpyh6Bblqb6iQJmDF4uG51rw1k6eWbgus0A77tG6ukDz7ivOu9KKQY8bCOQhnCndg5YY1xll7ZESFayiUb40DQKUJ68Twgp13QvUNgQuc/s1600/stratos200_tailfin.png" /></a>However, that reduced 3.5mm height lowers the tail motor by 3.5*41/14=10mm, which requires XL Stratos200 tail-fin geometry that raises the tail motor. The geometry of the Stratos200 tail fin overlaid with the current production build is pictured here. It has about 10 mm of rise from the tail boom axis, but that can be adjusted by changing the drilling of the aft zip tie upper hole on the Stratos200 tail fin. The front concentric hole with the production build is already pre-drilled on the Stratos200.&nbsp;<br /><br /></div><div class="separator" style="clear: both; text-align: left;">&nbsp;</div></div>
+<div style='clear: both;'></div>
+</div>
+<div class='post-footer'>
+<div class='post-footer-line post-footer-line-1'>
+<span class='post-author vcard'>
+</span>
+<span class='post-timestamp'>
+at
+<meta content='https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html' itemprop='url'/>
+<a class='timestamp-link' href='https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html' rel='bookmark' title='permanent link'><abbr class='published' itemprop='datePublished' title='2018-10-27T22:09:00-07:00'>October 27, 2018</abbr></a>
+</span>
+<span class='post-comment-link'>
+</span>
+<span class='post-icons'>
+<span class='item-control blog-admin pid-719402160'>
+<a href='https://www.blogger.com/post-edit.g?blogID=2280375022478929221&postID=5160907688420513605&from=pencil' title='Edit Post'>
+<img alt='' class='icon-action' height='18' src='https://resources.blogblog.com/img/icon18_edit_allbkg.gif' width='18'/>
+</a>
+</span>
+</span>
+<div class='post-share-buttons goog-inline-block'>
+<a class='goog-inline-block share-button sb-email' href='https://www.blogger.com/share-post/2280375022478929221/5160907688420513605?https=true&target=email' target='_blank' title='Email This'><span class='share-button-link-text'>Email This</span></a><a class='goog-inline-block share-button sb-blog' href='https://www.blogger.com/share-post/2280375022478929221/5160907688420513605?https=true&target=blog' onclick='window.open(this.href, "_blank", "height=270,width=475"); return false;' target='_blank' title='BlogThis!'><span class='share-button-link-text'>BlogThis!</span></a><a class='goog-inline-block share-button sb-twitter' href='https://www.blogger.com/share-post/2280375022478929221/5160907688420513605?https=true&target=twitter' target='_blank' title='Share to X'><span class='share-button-link-text'>Share to X</span></a><a class='goog-inline-block share-button sb-facebook' href='https://www.blogger.com/share-post/2280375022478929221/5160907688420513605?https=true&target=facebook' onclick='window.open(this.href, "_blank", "height=430,width=640"); return false;' target='_blank' title='Share to Facebook'><span class='share-button-link-text'>Share to Facebook</span></a><a class='goog-inline-block share-button sb-pinterest' href='https://www.blogger.com/share-post/2280375022478929221/5160907688420513605?https=true&target=pinterest' target='_blank' title='Share to Pinterest'><span class='share-button-link-text'>Share to Pinterest</span></a>
+</div>
+</div>
+<div class='post-footer-line post-footer-line-2'>
+<span class='post-labels'>
+</span>
+</div>
+<div class='post-footer-line post-footer-line-3'>
+<span class='post-location'>
+</span>
+</div>
+</div>
+</div>
+<div class='comments' id='comments'>
+<a name='comments'></a>
+</div>
+</div>
+
+        </div></div>
+      
+</div>
+<div class='blog-pager' id='blog-pager'>
+<span id='blog-pager-newer-link'>
+<a class='blog-pager-newer-link' href='https://nocomputerbutphone.blogspot.com/2019/09/unwinding-t-motor-4004.html' id='Blog1_blog-pager-newer-link' title='Newer Post'>Newer Post</a>
+</span>
+<span id='blog-pager-older-link'>
+<a class='blog-pager-older-link' href='https://nocomputerbutphone.blogspot.com/2018/10/oxy-210-blade-characteristics.html' id='Blog1_blog-pager-older-link' title='Older Post'>Older Post</a>
+</span>
+<a class='home-link' href='https://nocomputerbutphone.blogspot.com/'>Home</a>
+</div>
+<div class='clear'></div>
+<div class='post-feeds'>
+</div>
+</div></div>
+</div>
+</div>
+<div class='column-left-outer'>
+<div class='column-left-inner'>
+<aside>
+</aside>
+</div>
+</div>
+<div class='column-right-outer'>
+<div class='column-right-inner'>
+<aside>
+</aside>
+</div>
+</div>
+</div>
+<div style='clear: both'></div>
+<!-- columns -->
+</div>
+<!-- main -->
+</div>
+</div>
+<div class='main-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+<footer>
+<div class='footer-outer'>
+<div class='footer-cap-top cap-top'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+<div class='fauxborder-left footer-fauxborder-left'>
+<div class='fauxborder-right footer-fauxborder-right'></div>
+<div class='region-inner footer-inner'>
+<div class='foot no-items section' id='footer-1'></div>
+<table border='0' cellpadding='0' cellspacing='0' class='section-columns columns-2'>
+<tbody>
+<tr>
+<td class='first columns-cell'>
+<div class='foot section' id='footer-2-1'><div class='widget Profile' data-version='1' id='Profile1'>
+<h2>Networking Technical Insights With CCIE #18497, Emeritus</h2>
+<div class='widget-content'>
+<dl class='profile-datablock'>
+<dt class='profile-data'>
+<a class='profile-name-link g-profile' href='https://www.blogger.com/profile/07999495349338068039' rel='author' style='background-image: url(//www.blogger.com/img/logo-16.png);'>
+jcg1541
+</a>
+</dt>
+</dl>
+<a class='profile-link' href='https://www.blogger.com/profile/07999495349338068039' rel='author'>View my complete profile</a>
+<div class='clear'></div>
+</div>
+</div><div class='widget BlogArchive' data-version='1' id='BlogArchive1'>
+<h2>Blog Archive</h2>
+<div class='widget-content'>
+<div id='ArchiveList'>
+<div id='BlogArchive1_ArchiveList'>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2014/'>
+2014
+</a>
+<span class='post-count' dir='ltr'>(8)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2014/10/'>
+October
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2014/11/'>
+November
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2014/12/'>
+December
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2015/'>
+2015
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2015/11/'>
+November
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2016/'>
+2016
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2016/01/'>
+January
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2017/'>
+2017
+</a>
+<span class='post-count' dir='ltr'>(5)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2017/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2017/07/'>
+July
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2017/12/'>
+December
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate expanded'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy toggle-open'>
+
+        &#9660;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/'>
+2018
+</a>
+<span class='post-count' dir='ltr'>(8)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/06/'>
+June
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/08/'>
+August
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/09/'>
+September
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate expanded'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy toggle-open'>
+
+        &#9660;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2018/10/'>
+October
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+<ul class='posts'>
+<li><a href='https://nocomputerbutphone.blogspot.com/2018/10/oxy-210-blade-characteristics.html'>Blade 180 - Oxy 210 Rotor Characteristics</a></li>
+<li><a href='https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html'>Ground Station Setup For Converged AIoT Kit</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2019/'>
+2019
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2019/09/'>
+September
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2020/'>
+2020
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2020/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2020/07/'>
+July
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2021/'>
+2021
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2021/04/'>
+April
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/'>
+2022
+</a>
+<span class='post-count' dir='ltr'>(5)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/04/'>
+April
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/06/'>
+June
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/10/'>
+October
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2022/12/'>
+December
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/'>
+2023
+</a>
+<span class='post-count' dir='ltr'>(11)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/02/'>
+February
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/03/'>
+March
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2023/12/'>
+December
+</a>
+<span class='post-count' dir='ltr'>(7)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/'>
+2024
+</a>
+<span class='post-count' dir='ltr'>(10)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/02/'>
+February
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/03/'>
+March
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/04/'>
+April
+</a>
+<span class='post-count' dir='ltr'>(3)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/05/'>
+May
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2024/09/'>
+September
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2025/'>
+2025
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2025/03/'>
+March
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2025/10/'>
+October
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2026/'>
+2026
+</a>
+<span class='post-count' dir='ltr'>(2)</span>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2026/01/'>
+January
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+<ul class='hierarchy'>
+<li class='archivedate collapsed'>
+<a class='toggle' href='javascript:void(0)'>
+<span class='zippy'>
+
+        &#9658;&#160;
+      
+</span>
+</a>
+<a class='post-count-link' href='https://nocomputerbutphone.blogspot.com/2026/06/'>
+June
+</a>
+<span class='post-count' dir='ltr'>(1)</span>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<div class='clear'></div>
+</div>
+</div><div class='widget FeaturedPost' data-version='1' id='FeaturedPost1'>
+<div class='post-summary'>
+<h3><a href='https://nocomputerbutphone.blogspot.com/2026/06/engineering-aiot-with-npu-chip-sdk.html'>Gemini Engineering AIoT With NPU Manufacturer Vivante SDK</a></h3>
+</div>
+<style type='text/css'>
+    .image {
+      width: 100%;
+    }
+  </style>
+<div class='clear'></div>
+</div></div>
+</td>
+<td class='columns-cell'>
+<div class='foot section' id='footer-2-2'><div class='widget PopularPosts' data-version='1' id='PopularPosts1'>
+<h2>Popular Posts</h2>
+<div class='widget-content popular-posts'>
+<ul>
+<li>
+<div class='item-content'>
+<div class='item-thumbnail'>
+<a href='https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html' target='_blank'>
+<img alt='' border='0' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDX-NpSmMBGWIXKf5rxnzOG4ZEd_VnG-7381aQR6Rh5jnD8fqKfMqhoCpkKAzcbgFqeogbF2R8fzjGjqoIDPZsxZuWbpslQDC6JUN_E753jPDy7TNK4-oolw-LdcJrqzjS-sagJkfvJnqKO0SHmpKvuqiL38iuJF6P87Z0nkBbqTnAoXU9fDlCsgqI7Ik/w72-h72-p-k-no-nu/PXL_20260730_215316211~3.jpg'/>
+</a>
+</div>
+<div class='item-title'><a href='https://nocomputerbutphone.blogspot.com/2017/12/converged-drone-developers-platform.html'>Converged AIoT Developer Kit</a></div>
+<div class='item-snippet'>In my AIoT research, I put a utility drone motor and a racing drone motor onto a helicopter just to see what would happen. It entered a vert...</div>
+</div>
+<div style='clear: both;'></div>
+</li>
+<li>
+<div class='item-content'>
+<div class='item-thumbnail'>
+<a href='https://nocomputerbutphone.blogspot.com/2018/08/converged-drone-at-edge-of-space.html' target='_blank'>
+<img alt='' border='0' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhNA128EVkdZ1vXre8VUhdYuHAKWzlv6B27wGeW1x8BAG6yE_NkcN84ZgCAnhovi6y7cI9r6pDzKsUzARQKDTvepQiqJNJXGayNIZYQ6QLfNtjGNla7a3OyLo2nJgImvABTAn38DvFC8bTW_laC93_x5w6dPNJNsgwiGkP8EqtvOge31SmW6jAAMQyB9yY/w72-h72-p-k-no-nu/PXL_20250727_215332390~2%20(1).jpg'/>
+</a>
+</div>
+<div class='item-title'><a href='https://nocomputerbutphone.blogspot.com/2018/08/converged-drone-at-edge-of-space.html'>Converge AIoT Kit Near The Edge Of Space, Figuratively</a></div>
+<div class='item-snippet'>Disclaimer: Please check with local authorities before a mission. This blog is not responsible for any injuries or damages caused by buildin...</div>
+</div>
+<div style='clear: both;'></div>
+</li>
+<li>
+<div class='item-content'>
+<div class='item-thumbnail'>
+<a href='https://nocomputerbutphone.blogspot.com/2020/04/iot-platform-endurance.html' target='_blank'>
+<img alt='' border='0' src='https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_tW5Hh1kDXZqm7g3R9Bh4T3tPfQ8ynJW3DCAQlsKOzTeLe__sOBcuvwmE8sAWuLhlXp4XzJsnRX0TjSCo1L91xLsY9VQ6c6S4Wtm0YbNFAD9ZggFyOJgEHNRnlxiZZAhAZ-JBSJWDkUfm450ld1HPwFMtxS79XP65AYMghkw0XLevtySHRj=w72-h72-p-k-no-nu'/>
+</a>
+</div>
+<div class='item-title'><a href='https://nocomputerbutphone.blogspot.com/2020/04/iot-platform-endurance.html'>Converged AIoT Kit Endurance Optimization By Gemini AI</a></div>
+<div class='item-snippet'>               The entire series of this topic has 9 blogs:                 Converged AIoT Developer       Kit  | Build Notes  | Operating N...</div>
+</div>
+<div style='clear: both;'></div>
+</li>
+</ul>
+<div class='clear'></div>
+</div>
+</div><div class='widget PageList' data-version='1' id='PageList1'>
+<div class='widget-content'>
+<ul>
+<li>
+<a href='https://www.mpls-phone.com'>www.mpls-phone.com</a>
+</li>
+</ul>
+<div class='clear'></div>
+</div>
+</div><div class='widget BlogSearch' data-version='1' id='BlogSearch1'>
+<h2 class='title'>Search This Blog</h2>
+<div class='widget-content'>
+<div id='BlogSearch1_form'>
+<form action='https://nocomputerbutphone.blogspot.com/search' class='gsc-search-box' target='_top'>
+<table cellpadding='0' cellspacing='0' class='gsc-search-box'>
+<tbody>
+<tr>
+<td class='gsc-input'>
+<input autocomplete='off' class='gsc-input' name='q' size='10' title='search' type='text' value=''/>
+</td>
+<td class='gsc-search-button'>
+<input class='gsc-search-button' title='search' type='submit' value='Search'/>
+</td>
+</tr>
+</tbody>
+</table>
+</form>
+</div>
+</div>
+<div class='clear'></div>
+</div>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- outside of the include in order to lock Attribution widget -->
+<div class='foot section' id='footer-3' name='Footer'><div class='widget Attribution' data-version='1' id='Attribution1'>
+<div class='widget-content' style='text-align: center;'>
+Simple theme. Powered by <a href='https://www.blogger.com' target='_blank'>Blogger</a>.
+</div>
+<div class='clear'></div>
+</div></div>
+</div>
+</div>
+<div class='footer-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</footer>
+<!-- content -->
+</div>
+</div>
+<div class='content-cap-bottom cap-bottom'>
+<div class='cap-left'></div>
+<div class='cap-right'></div>
+</div>
+</div>
+</div>
+<script type='text/javascript'>
+    window.setTimeout(function() {
+        document.body.className = document.body.className.replace('loading', '');
+      }, 10);
+  </script>
+
+<script type="text/javascript" src="https://www.blogger.com/static/v1/widgets/2569955319-widgets.js"></script>
+<script type='text/javascript'>
+window['__wavt'] = 'AOHn_-2JCKrpI5xIVCAZN0dEPrdf:1797686879536';_WidgetManager._Init('//www.blogger.com/rearrange?blogID\x3d2280375022478929221','//nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html','2280375022478929221');
+_WidgetManager._SetDataContext([{'name': 'blog', 'data': {'blogId': '2280375022478929221', 'title': 'Phones, Networks, And The Red Pill', 'url': 'https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html', 'canonicalUrl': 'https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html', 'homepageUrl': 'https://nocomputerbutphone.blogspot.com/', 'searchUrl': 'https://nocomputerbutphone.blogspot.com/search', 'canonicalHomepageUrl': 'https://nocomputerbutphone.blogspot.com/', 'blogspotFaviconUrl': 'https://nocomputerbutphone.blogspot.com/favicon.ico', 'bloggerUrl': 'https://www.blogger.com', 'hasCustomDomain': false, 'httpsEnabled': true, 'enabledCommentProfileImages': true, 'gPlusViewType': 'FILTERED_POSTMOD', 'adultContent': false, 'analyticsAccountNumber': '', 'encoding': 'UTF-8', 'locale': 'en', 'localeUnderscoreDelimited': 'en', 'languageDirection': 'ltr', 'isPrivate': false, 'isMobile': false, 'isMobileRequest': false, 'mobileClass': '', 'isPrivateBlog': false, 'isDynamicViewsAvailable': true, 'feedLinks': '\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22Phones, Networks, And The Red Pill - Atom\x22 href\x3d\x22https://nocomputerbutphone.blogspot.com/feeds/posts/default\x22 /\x3e\n\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/rss+xml\x22 title\x3d\x22Phones, Networks, And The Red Pill - RSS\x22 href\x3d\x22https://nocomputerbutphone.blogspot.com/feeds/posts/default?alt\x3drss\x22 /\x3e\n\x3clink rel\x3d\x22service.post\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22Phones, Networks, And The Red Pill - Atom\x22 href\x3d\x22https://www.blogger.com/feeds/2280375022478929221/posts/default\x22 /\x3e\n\n\x3clink rel\x3d\x22alternate\x22 type\x3d\x22application/atom+xml\x22 title\x3d\x22Phones, Networks, And The Red Pill - Atom\x22 href\x3d\x22https://nocomputerbutphone.blogspot.com/feeds/5160907688420513605/comments/default\x22 /\x3e\n', 'meTag': '', 'adsenseHostId': 'ca-host-pub-1556223355139109', 'adsenseHasAds': false, 'adsenseAutoAds': false, 'boqCommentIframeForm': true, 'loginRedirectParam': '', 'view': '', 'dynamicViewsCommentsSrc': '//www.blogblog.com/dynamicviews/4224c15c4e7c9321/js/comments.js', 'dynamicViewsScriptSrc': '//www.blogblog.com/dynamicviews/6bfe1aef030c77de', 'plusOneApiSrc': 'https://apis.google.com/js/platform.js', 'disableGComments': true, 'interstitialAccepted': false, 'sharing': {'platforms': [{'name': 'Get link', 'key': 'link', 'shareMessage': 'Get link', 'target': ''}, {'name': 'Facebook', 'key': 'facebook', 'shareMessage': 'Share to Facebook', 'target': 'facebook'}, {'name': 'BlogThis!', 'key': 'blogThis', 'shareMessage': 'BlogThis!', 'target': 'blog'}, {'name': 'X', 'key': 'twitter', 'shareMessage': 'Share to X', 'target': 'twitter'}, {'name': 'Pinterest', 'key': 'pinterest', 'shareMessage': 'Share to Pinterest', 'target': 'pinterest'}, {'name': 'Email', 'key': 'email', 'shareMessage': 'Email', 'target': 'email'}], 'disableGooglePlus': true, 'googlePlusShareButtonWidth': 0, 'googlePlusBootstrap': '\x3cscript type\x3d\x22text/javascript\x22\x3ewindow.___gcfg \x3d {\x27lang\x27: \x27en\x27};\x3c/script\x3e'}, 'hasCustomJumpLinkMessage': false, 'jumpLinkMessage': 'Read more', 'pageType': 'item', 'postId': '5160907688420513605', 'postImageThumbnailUrl': 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXPbG2QC9ZQ0K4kv0HLJ_l-wN3F9qQARYvIpYerDjHL8l6u7Uy4ILqJrlkdOlOdI9qXpEn_UHcdIwmqNSXhzc1XPTqf1dat88iTnPcTfVkHrs9tGF-thwXW6eaeQF2XfDfv2W62AwtLBQ/s72-w468-c-h292/untitled.png', 'postImageUrl': 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXPbG2QC9ZQ0K4kv0HLJ_l-wN3F9qQARYvIpYerDjHL8l6u7Uy4ILqJrlkdOlOdI9qXpEn_UHcdIwmqNSXhzc1XPTqf1dat88iTnPcTfVkHrs9tGF-thwXW6eaeQF2XfDfv2W62AwtLBQ/w468-h292/untitled.png', 'pageName': 'Ground Station Setup For Converged AIoT Kit', 'pageTitle': 'Phones, Networks, And The Red Pill: Ground Station Setup For Converged AIoT Kit'}}, {'name': 'features', 'data': {}}, {'name': 'messages', 'data': {'edit': 'Edit', 'linkCopiedToClipboard': 'Link copied to clipboard!', 'ok': 'Ok', 'postLink': 'Post Link'}}, {'name': 'template', 'data': {'name': 'Simple', 'localizedName': 'Simple', 'isResponsive': false, 'isAlternateRendering': false, 'isCustom': false, 'variant': 'pale', 'variantId': 'pale'}}, {'name': 'view', 'data': {'classic': {'name': 'classic', 'url': '?view\x3dclassic'}, 'flipcard': {'name': 'flipcard', 'url': '?view\x3dflipcard'}, 'magazine': {'name': 'magazine', 'url': '?view\x3dmagazine'}, 'mosaic': {'name': 'mosaic', 'url': '?view\x3dmosaic'}, 'sidebar': {'name': 'sidebar', 'url': '?view\x3dsidebar'}, 'snapshot': {'name': 'snapshot', 'url': '?view\x3dsnapshot'}, 'timeslide': {'name': 'timeslide', 'url': '?view\x3dtimeslide'}, 'isMobile': false, 'title': 'Ground Station Setup For Converged AIoT Kit', 'description': 'Common household laptops/Chromebooks/phones/pads working as ground stations are not discussed. The entire series of this topic has 9 blogs: ...', 'featuredImage': 'https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXPbG2QC9ZQ0K4kv0HLJ_l-wN3F9qQARYvIpYerDjHL8l6u7Uy4ILqJrlkdOlOdI9qXpEn_UHcdIwmqNSXhzc1XPTqf1dat88iTnPcTfVkHrs9tGF-thwXW6eaeQF2XfDfv2W62AwtLBQ/w468-h292/untitled.png', 'url': 'https://nocomputerbutphone.blogspot.com/2018/10/ground-station-build-notes-for.html', 'type': 'item', 'isSingleItem': true, 'isMultipleItems': false, 'isError': false, 'isPage': false, 'isPost': true, 'isHomepage': false, 'isArchive': false, 'isLabelSearch': false, 'postId': 5160907688420513605}}]);
+_WidgetManager._RegisterWidget('_NavbarView', new _WidgetInfo('Navbar1', 'navbar', document.getElementById('Navbar1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_HeaderView', new _WidgetInfo('Header1', 'header', document.getElementById('Header1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_BlogView', new _WidgetInfo('Blog1', 'main', document.getElementById('Blog1'), {'cmtInteractionsEnabled': false, 'lightboxEnabled': true, 'lightboxModuleUrl': 'https://www.blogger.com/static/v1/jsbin/4273508613-lbx.js', 'lightboxCssUrl': 'https://www.blogger.com/static/v1/v-css/828616780-lightbox_bundle.css'}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_ProfileView', new _WidgetInfo('Profile1', 'footer-2-1', document.getElementById('Profile1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_BlogArchiveView', new _WidgetInfo('BlogArchive1', 'footer-2-1', document.getElementById('BlogArchive1'), {'languageDirection': 'ltr', 'loadingMessage': 'Loading\x26hellip;'}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_FeaturedPostView', new _WidgetInfo('FeaturedPost1', 'footer-2-1', document.getElementById('FeaturedPost1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_PopularPostsView', new _WidgetInfo('PopularPosts1', 'footer-2-2', document.getElementById('PopularPosts1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_PageListView', new _WidgetInfo('PageList1', 'footer-2-2', document.getElementById('PageList1'), {'title': '', 'links': [{'isCurrentPage': false, 'href': 'https://www.mpls-phone.com', 'title': 'www.mpls-phone.com'}], 'mobile': false, 'showPlaceholder': true, 'hasCurrentPage': false}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_BlogSearchView', new _WidgetInfo('BlogSearch1', 'footer-2-2', document.getElementById('BlogSearch1'), {}, 'displayModeFull'));
+_WidgetManager._RegisterWidget('_AttributionView', new _WidgetInfo('Attribution1', 'footer-3', document.getElementById('Attribution1'), {}, 'displayModeFull'));
+</script>
+</body>
+</html>
